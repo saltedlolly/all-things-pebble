@@ -8,19 +8,46 @@ hide:
 [← All Pebble Developers](../developers.md)
 
 <div class="dev-header" markdown>
-
+<img class="dev-avatar" src="https://github.com/selbereth.png?size=128" alt="" width="64" height="64" loading="lazy" onerror="this.remove()">
 <div class="dev-intro" markdown>
 
 # selbereth
 
-*1 watchface · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface and 2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/selbereth_7d9d408100aab8892fcd8324)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/selbereth_7d9d408100aab8892fcd8324) · [GitHub (selbereth)](https://github.com/selbereth)
 
 </div>
+</div>
+
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="space trader" data-released="2026-11-26" data-updated="2026-11-26">
+<a class="app-shot" href="https://apps.repebble.com/928caef77f4b41ba94c4e4b8" data-search-exclude><img src="../images/apps/928caef77f4b41ba94c4e4b8.png" alt="Space Trader" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-928caef77f4b41ba94c4e4b8"><a href="https://apps.repebble.com/928caef77f4b41ba94c4e4b8">Space Trader</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
+<a class="app-source" href="https://github.com/selbereth/space-trader-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
+<p class="app-desc">Space Trader is a menu-driven trading game. Buy low and sell high across 8 star systems and finish 100 days with the highest net worth you can. Trade 8 goods with drifting prices, upgrade through…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="kingdom" data-released="2026-11-26" data-updated="2026-11-26">
+<a class="app-shot" href="https://apps.repebble.com/6e555d4e55b54f02ac6eeda9" data-search-exclude><img src="../images/apps/6e555d4e55b54f02ac6eeda9.png" alt="Kingdom" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6e555d4e55b54f02ac6eeda9"><a href="https://apps.repebble.com/6e555d4e55b54f02ac6eeda9">Kingdom</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/selbereth/kingdom-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
+<p class="app-desc">Kingdom is a menu-driven kingdom and colony sim. Each turn is a season, and you have 80 of them (20 years) to build a realm that lasts. Assign workers, set taxes, build, research a 12-tech tree…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="calendar face" data-released="2026-10-14" data-updated="2026-11-10">
 <a class="app-shot" href="https://apps.repebble.com/3a526a9d21df4b86b8e7be18" data-search-exclude><img src="../images/apps/3a526a9d21df4b86b8e7be18.png" alt="Calendar Face" loading="lazy"></a>
 <div class="app-info">

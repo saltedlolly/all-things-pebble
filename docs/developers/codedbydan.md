@@ -13,21 +13,21 @@ hide:
 
 # codedbydan
 
-*1 watchface · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
-Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/675dcdbea89c5300085e5402/1) · [GitHub (dan-hart)](https://github.com/dan-hart) · [Website (codedbydan.com)](https://codedbydan.com)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/codedbydan_675dcdbea89c5300085e5402) · [GitHub (dan-hart)](https://github.com/dan-hart) · [Website (codedbydan.com)](https://codedbydan.com)
 
 </div>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="super legible" data-released="2025-11-01" data-updated="2025-11-01">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/690677d87902190009387f04" data-search-exclude><img src="../images/apps/690677d87902190009387f04.png" alt="Super Legible" loading="lazy"></a>
+<div class="app-card" data-type="watchface" data-title="super legible" data-released="2025-11-01" data-updated="2026-11-24">
+<a class="app-shot" href="https://apps.repebble.com/690677d87902190009387f04" data-search-exclude><img src="../images/apps/690677d87902190009387f04.png" alt="Super Legible" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-690677d87902190009387f04"><a href="https://apps.rebble.io/en_US/application/690677d87902190009387f04">Super Legible</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1</span></h2>
+<h2 class="app-name" id="app-690677d87902190009387f04"><a href="https://apps.repebble.com/690677d87902190009387f04">Super Legible</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1</span></h2>
 <a class="app-source" href="https://github.com/dan-hart/pebble-superlegible-watchface" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2025-11-01</span> <span title="Latest release in the app store">Updated 2025-11-01</span> <span>Rebble App Store</span></div>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1550" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2025-11-01</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Super Legible - Maximum Readability for Your Pebble Experience unmatched legibility with a watch face designed for everyone. Super Legible features the Atkinson Hyperlegible font, created by the…</p>
 </div>

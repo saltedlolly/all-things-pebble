@@ -13,7 +13,7 @@ hide:
 
 # clbwhazzup
 
-*1 watchface and 1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/clbwhazzup_67d653cad943930009185721) · [GitHub (clbwhazzup)](https://github.com/clbwhazzup) · [Website (clbwhazzup.github.io)](https://clbwhazzup.github.io)
 

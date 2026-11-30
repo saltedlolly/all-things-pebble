@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · **I** · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*56 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*56 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -531,10 +531,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/a5543813bd14472f90ff7542" data-search-exclude><img src="../images/apps/a5543813bd14472f90ff7542.png" alt="Islet for AndroidAPS" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-a5543813bd14472f90ff7542"><a href="https://apps.repebble.com/a5543813bd14472f90ff7542">Islet for AndroidAPS</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-a5543813bd14472f90ff7542"><a href="https://apps.repebble.com/a5543813bd14472f90ff7542">Islet for AndroidAPS</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/petrepa/islet-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/petrepa.html" title="More from this developer">petrepa</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-26</span> <span title="Latest release in the app store">Updated 2026-09-26</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-26</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Diabetes watchface for AndroidAPS (AAPS) users. Shows glucose, trend arrow, delta, time since reading and insulin on board (IOB) straight from AndroidAPS on your phone. No Nightscout, xDrip+ or…</p>
 </div>

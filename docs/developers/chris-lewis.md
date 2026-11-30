@@ -13,7 +13,7 @@ hide:
 
 # Chris Lewis
 
-*32 watchfaces and 6 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*32 watchfaces and 6 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-lewis_5299cd30e627ce1147000099) · [GitHub (C-D-Lewis)](https://github.com/C-D-Lewis) · [Website (ninedof.wordpress.com)](http://ninedof.wordpress.com)
 
@@ -26,26 +26,37 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-lewis_5299cd3
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="muninn" data-released="2026-11-22" data-updated="2026-11-22">
-<a class="app-shot" href="https://apps.repebble.com/d3ab4ddaca8b400e8460c590" data-search-exclude><img src="../images/apps/d3ab4ddaca8b400e8460c590.png" alt="Muninn" loading="lazy"></a>
+<div class="app-card" data-type="watchapp" data-title="tube status" data-released="2013-12-04" data-updated="2026-11-26">
+<a class="app-shot" href="https://apps.repebble.com/529e8742d7894b189c000012" data-search-exclude><img src="../images/apps/529e8742d7894b189c000012.png" alt="Tube Status" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-d3ab4ddaca8b400e8460c590"><a href="https://apps.repebble.com/d3ab4ddaca8b400e8460c590">Muninn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-529e8742d7894b189c000012"><a href="https://apps.repebble.com/529e8742d7894b189c000012">Tube Status</a> <span class="app-version" title="Latest version" data-search-exclude>v3.16.0</span></h2>
 <a class="app-source" href="https://github.com/C-D-Lewis/pebble-dev" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1545" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Demo watchface for the Pebble plugin included with the Muninn watchapp. If there is enough sample data for calculated stats, they will be shown with this watchface.</p>
+<div class="app-dev">App · <a href="https://forum.rebble.io/t/277" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-04</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">See the line status of the London Underground from your wrist! Unofficial app using the TfL Unified API.</p>
 </div>
 </div>
-<div class="app-card" data-type="watchapp" data-title="muninn - battery wisdom" data-released="2025-11-29" data-updated="2026-11-21">
+<div class="app-card" data-type="watchapp" data-title="muninn - battery wisdom" data-released="2025-11-29" data-updated="2026-11-26">
 <a class="app-shot" href="https://apps.repebble.com/692b3821d7dcba000a809ba5" data-search-exclude><img src="../images/apps/692b3821d7dcba000a809ba5.png" alt="Muninn - Battery Wisdom" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-692b3821d7dcba000a809ba5"><a href="https://apps.repebble.com/692b3821d7dcba000a809ba5">Muninn - Battery Wisdom</a> <span class="app-version" title="Latest version" data-search-exclude>v1.52.0</span></h2>
+<h2 class="app-name" id="app-692b3821d7dcba000a809ba5"><a href="https://apps.repebble.com/692b3821d7dcba000a809ba5">Muninn - Battery Wisdom</a> <span class="app-version" title="Latest version" data-search-exclude>v1.53.0</span></h2>
 <a class="app-source" href="https://github.com/C-D-Lewis/pebble-dev" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/83" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-11-29</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-11-29</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Muninn is an extremely lightweight battery tracking and prediction app. It uses the Wakeup API (every 6 hours) instead of the Background Worker to monitor trends and provide insight without…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="muninn" data-released="2026-11-22" data-updated="2026-11-26">
+<a class="app-shot" href="https://apps.repebble.com/d3ab4ddaca8b400e8460c590" data-search-exclude><img src="../images/apps/d3ab4ddaca8b400e8460c590.png" alt="Muninn" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-d3ab4ddaca8b400e8460c590"><a href="https://apps.repebble.com/d3ab4ddaca8b400e8460c590">Muninn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/C-D-Lewis/pebble-dev" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1545" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Demo watchface for the Pebble plugin included with the Muninn watchapp. If there is enough sample data for calculated stats, they will be shown with this watchface.</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="beam up" data-released="2013-11-30" data-updated="2026-11-20">
@@ -79,17 +90,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-lewis_5299cd3
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-05-29</span> <span title="Latest release in the app store">Updated 2026-11-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Read the top 10 - 20 BBC News stories on your wrist. Categories available: Headlines, World, UK, Politics, Science &amp; Environment, Technology, Health, Education, Entertainment &amp; Arts. Also includes…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="tube status" data-released="2013-12-04" data-updated="2026-11-07">
-<a class="app-shot" href="https://apps.repebble.com/529e8742d7894b189c000012" data-search-exclude><img src="../images/apps/529e8742d7894b189c000012.png" alt="Tube Status" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-529e8742d7894b189c000012"><a href="https://apps.repebble.com/529e8742d7894b189c000012">Tube Status</a> <span class="app-version" title="Latest version" data-search-exclude>v3.15.0</span></h2>
-<a class="app-source" href="https://github.com/C-D-Lewis/pebble-dev" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App · <a href="https://forum.rebble.io/t/277" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-04</span> <span title="Latest release in the app store">Updated 2026-11-07</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">See the line status of the London Underground from your wrist! Unofficial app using the TfL Unified API.</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="void statues" data-released="2025-08-19" data-updated="2026-11-04">

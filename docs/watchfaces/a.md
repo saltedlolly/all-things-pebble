@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*142 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*144 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -306,6 +306,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-05-10</span> <span title="Latest release in the app store">Updated 2026-07-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Digital watchface that displays time, weather, and your next calendar event. Features - Large digital clock - Date display with day of the week - 7-day weather forecast - Current weather for today…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6922ed6c43254dce8f1582dd" data-search-exclude><img src="../images/apps/6922ed6c43254dce8f1582dd.png" alt="Agenda Arc" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6922ed6c43254dce8f1582dd"><a href="https://apps.repebble.com/6922ed6c43254dce8f1582dd">Agenda Arc</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.1</span></h2>
+<a class="app-source" href="https://github.com/matthewwardrop/agenda-arc-pebble.git" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/matthew-wardrop.html" title="More from this developer">Matthew Wardrop</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-27</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Your upcoming events on an arc.</p>
 </div>
 </div>
 <div class="app-card">
@@ -1422,10 +1433,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/7727666da5c84c259b3a70b3" data-search-exclude><img src="../images/apps/7727666da5c84c259b3a70b3.gif" alt="At A Glance" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-7727666da5c84c259b3a70b3"><a href="https://apps.repebble.com/7727666da5c84c259b3a70b3">At A Glance</a> <span class="app-version" title="Latest version" data-search-exclude>v1.7.2</span></h2>
+<h2 class="app-name" id="app-7727666da5c84c259b3a70b3"><a href="https://apps.repebble.com/7727666da5c84c259b3a70b3">At A Glance</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
 <a class="app-source" href="https://github.com/jhatax/at-a-glance" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/manoj-mehta.html" title="More from this developer">Manoj Mehta</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-08</span> <span title="Latest release in the app store">Updated 2026-10-31</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-08</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">__At A Glance__ is a Pebble watch face inspired by cockpit instrumentation. It displays information with minimal interpretation and consistent placement: time dominates, icons identify, numbers…</p>
 </div>
@@ -1571,6 +1582,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2015-05-08</span> <span title="Latest release in the app store">Updated 2025-11-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Pilots watchface with 24h dial.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/40dc39870fbc4ba6ab010704" data-search-exclude><img src="../images/apps/40dc39870fbc4ba6ab010704.png" alt="Aviator Classic" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-40dc39870fbc4ba6ab010704"><a href="https://apps.repebble.com/40dc39870fbc4ba6ab010704">Aviator Classic</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/imdaddymc/pebble-pilot-chrono" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/imdad-junejo.html" title="More from this developer">Imdad Junejo</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">A vintage aviator chronograph for the Pebble Round 2. White dial, steel bezel with a tachymeter ring, bold black numerals, a date window at 3 and three chronograph subdials. Subdials you can set…</p>
 </div>
 </div>
 </div>

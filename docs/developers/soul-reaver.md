@@ -13,7 +13,7 @@ hide:
 
 # Soul Reaver
 
-*1 watchface · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/soul-reaver_aee130a6bfe9815e977a0f84) · [GitHub (SoulReaver-SS)](https://github.com/SoulReaver-SS)
 
@@ -21,15 +21,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/soul-reaver_aee130a
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="flight radar" data-released="2026-11-23" data-updated="2026-11-23">
+<div class="app-card" data-type="watchface" data-title="flight radar" data-released="2026-11-23" data-updated="2026-11-27">
 <a class="app-shot" href="https://apps.repebble.com/057454964bc84d3f881d3edd" data-search-exclude><img src="../images/apps/057454964bc84d3f881d3edd.png" alt="Flight Radar" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-057454964bc84d3f881d3edd"><a href="https://apps.repebble.com/057454964bc84d3f881d3edd">Flight Radar</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.2</span></h2>
+<h2 class="app-name" id="app-057454964bc84d3f881d3edd"><a href="https://apps.repebble.com/057454964bc84d3f881d3edd">Flight Radar</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.1</span></h2>
 <a class="app-source" href="https://github.com/SoulReaver-SS/Pebble-flight-radar-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-23</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Live ADS-B air traffic around you on a dark map, right on your watchface. Built for the Pebble Time 2. • Centered on your phone&#x27;s GPS, or a city, airport, ZIP code or coordinates you choose •…</p>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-23</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Flight Radar shows live ADS-B air traffic around you on a dark map, styled after the Wingbits live map. Planes are colored by altitude and keep moving between updates. - Centered on your phone&#x27;s…</p>
 </div>
 </div>
 </div>

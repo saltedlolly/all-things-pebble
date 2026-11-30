@@ -13,7 +13,7 @@ hide:
 
 # Damien
 
-*1 watchface · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/damien_9e590d1210f686be16f16e63) · [GitHub (damosullivan)](https://github.com/damosullivan)
 

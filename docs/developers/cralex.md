@@ -13,7 +13,7 @@ hide:
 
 # Cralex
 
-*1 watchface and 1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/cralex_58d573726ca387f0250002a3) · [GitHub (Cralex)](https://github.com/Cralex)
 
@@ -26,13 +26,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/cralex_58d573726ca3
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="rss reader+" data-released="2026-11-20" data-updated="2026-11-23">
+<div class="app-card" data-type="watchapp" data-title="rss reader+" data-released="2026-11-20" data-updated="2026-11-25">
 <a class="app-shot" href="https://apps.repebble.com/6affee55566c710009ad4ca6" data-search-exclude><img src="../images/apps/6affee55566c710009ad4ca6.png" alt="RSS Reader+" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6affee55566c710009ad4ca6"><a href="https://apps.repebble.com/6affee55566c710009ad4ca6">RSS Reader+</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0</span></h2>
+<h2 class="app-name" id="app-6affee55566c710009ad4ca6"><a href="https://apps.repebble.com/6affee55566c710009ad4ca6">RSS Reader+</a> <span class="app-version" title="Latest version" data-search-exclude>v3.2</span></h2>
 <a class="app-source" href="https://github.com/Cralex/Pebble-RSS-Reader-Plus" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/1529" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-20</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-20</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">RSS Reader+ is an AI ASSISTED fork of the excellent Pebble RSS Reader by Jonathan Alland, adding support for new watches, new features, and new stability. Read articles from the built-in feeds or…</p>
 </div>

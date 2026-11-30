@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*50 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*51 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -47,10 +47,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6d6aa01b7ecb4cfea469a183" data-search-exclude><img src="../images/apps/6d6aa01b7ecb4cfea469a183.png" alt="Lapin Futé" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6d6aa01b7ecb4cfea469a183"><a href="https://apps.repebble.com/6d6aa01b7ecb4cfea469a183">Lapin Futé</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.4</span></h2>
+<h2 class="app-name" id="app-6d6aa01b7ecb4cfea469a183"><a href="https://apps.repebble.com/6d6aa01b7ecb4cfea469a183">Lapin Futé</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.5</span></h2>
 <a class="app-source" href="https://github.com/Anthodev/lapin-fute" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/anthodev.html" title="More from this developer">Anthodev</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-13</span> <span title="Latest release in the app store">Updated 2026-10-07</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-13</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Lapin Futé brings the next Île-de-France public transport arrivals to your Pebble. Save up to six favorite journeys across Métro, RER, Transilien, tram and bus services. Choose your departure…</p>
 </div>
@@ -108,6 +108,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-01</span> <span title="Latest release in the app store">Updated 2026-11-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
 <p class="app-desc">Layer Frenzy is a fast arcade game for makers: you are the print nozzle. A ghost outline of the target part appears on the bed — cube, pyramid, cup, vase, or boat. The nozzle sweeps each layer…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/cbe38f74149e4e698192a9da" data-search-exclude><img src="../images/apps/cbe38f74149e4e698192a9da.png" alt="LCD Racer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-cbe38f74149e4e698192a9da"><a href="https://apps.repebble.com/cbe38f74149e4e698192a9da">LCD Racer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/carcam/pebble-lcd-racer" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/carlos-carcam.html" title="More from this developer">Carlos (carcam)</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">LCD Racer brings back the pocket LCD games of the 80s: three lanes, oncoming traffic, and only your reflexes to keep you on the road. Dodge the cars coming down the road. Every car you pass scores…</p>
 </div>
 </div>
 <div class="app-card">
@@ -201,11 +212,11 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/42e5e2cf8c1e4dcdac540555" data-search-exclude><img src="../images/apps/42e5e2cf8c1e4dcdac540555.png" alt="Lichess TV" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-42e5e2cf8c1e4dcdac540555"><a href="https://apps.repebble.com/42e5e2cf8c1e4dcdac540555">Lichess TV</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-42e5e2cf8c1e4dcdac540555"><a href="https://apps.repebble.com/42e5e2cf8c1e4dcdac540555">Lichess TV</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/CATEIN/lichess-tv-for-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/catein.html" title="More from this developer">CATEIN</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-12</span> <span title="Latest release in the app store">Updated 2026-10-07</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-12</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
 <p class="app-desc">Watch live chess, on your wrist! Lichess TV streams a live game position to your watch as it happens: every move, both players&#x27; names, titles, and ratings, and clocks that count down in real time…</p>
 </div>
 </div>
@@ -518,12 +529,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/67ca8dc6d2acb301fae26de7" data-search-exclude><img src="../images/apps/67ca8dc6d2acb301fae26de7.png" alt="Lunar Crasher" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/67ca8dc6d2acb301fae26de7" data-search-exclude><img src="../images/apps/67ca8dc6d2acb301fae26de7.png" alt="Lunar Crasher" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-67ca8dc6d2acb301fae26de7"><a href="https://apps.rebble.io/en_US/application/67ca8dc6d2acb301fae26de7">Lunar Crasher</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
+<h2 class="app-name" id="app-67ca8dc6d2acb301fae26de7"><a href="https://apps.repebble.com/67ca8dc6d2acb301fae26de7">Lunar Crasher</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
 <a class="app-source" href="https://github.com/Jose-Amendola22/lunar-crasher" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/jossma.html" title="More from this developer">JossMa</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-03-07</span> <span title="Latest release in the app store">Updated 2025-03-07</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-03-07</span> <span title="Latest release in the app store">Updated 2025-03-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">A mock of lunar lander, this was done for the hackathon 002. I could add more levels and a more complex landing system, maybe for later</p>
 </div>

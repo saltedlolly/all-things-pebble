@@ -13,7 +13,7 @@ hide:
 
 # skuthus
 
-*1 watchface · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/531a55f7eb7a7763e5000112/1) · [GitHub (skuthus)](https://github.com/skuthus)
 

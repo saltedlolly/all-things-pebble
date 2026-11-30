@@ -13,7 +13,7 @@ hide:
 
 # nathanm95
 
-*1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/nathanm95_1e5330b4a5bb50cb1062b1d8) · [GitHub (nathanm95)](https://github.com/nathanm95)
 

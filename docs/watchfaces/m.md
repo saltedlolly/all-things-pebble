@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*199 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*199 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -795,12 +795,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3" data-search-exclude><img src="../images/apps/b406d87ebcd144ff9cd278a3.gif" alt="Metro WP8" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.8</span></h2>
+<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.0</span></h2>
 <a class="app-source" href="https://github.com/Moaske/PebbleMetroWP8" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/moaske.html" title="More from this developer">Moaske</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-10-09</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
-<p class="app-desc">Retro Windows Phone 8 watchface with the original Metro WP8 tiles design! 📱 4 Selectable Live Tiles! --- Supports Basalt (Time/Time Steel) and Emery (Time 2). Features: 🔶 Large clock and…</p>
+<p class="app-desc">Retro Windows Phone 8 watchface with the original Metro WP8 tiles design! 📱 5 Selectable Live Tiles! --- Supports Basalt (Time/Time Steel) and Emery (Time 2). Uses the new Plugin and Permissions…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1367,10 +1367,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52bb213af9846878c200015b" data-search-exclude><img src="../images/apps/52bb213af9846878c200015b.gif" alt="Modern" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.7</span></h2>
+<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.8</span></h2>
 <a class="app-source" href="https://github.com/zalewszczak/pebble-modern-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ukasz-zalewski.html" title="More from this developer">Łukasz Zalewski</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-11-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2</div>
 <p class="app-desc">NEW: Round support! Modern is back, built for another decade of pebbles. Now with latest bells and whistles: - weather info - astronomy info (moon phase, planets, meteor showers, ISS, Aurora KP…</p>
 </div>
@@ -2093,10 +2093,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/d3ab4ddaca8b400e8460c590" data-search-exclude><img src="../images/apps/d3ab4ddaca8b400e8460c590.png" alt="Muninn" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-d3ab4ddaca8b400e8460c590"><a href="https://apps.repebble.com/d3ab4ddaca8b400e8460c590">Muninn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-d3ab4ddaca8b400e8460c590"><a href="https://apps.repebble.com/d3ab4ddaca8b400e8460c590">Muninn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/C-D-Lewis/pebble-dev" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/chris-lewis.html" title="More from this developer">Chris Lewis</a> · <a href="https://forum.rebble.io/t/1545" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Demo watchface for the Pebble plugin included with the Muninn watchapp. If there is enough sample data for calculated stats, they will be shown with this watchface.</p>
 </div>

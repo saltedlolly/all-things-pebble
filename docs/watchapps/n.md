@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · **N** · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*46 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*47 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -25,10 +25,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/2c61c0e6622c46f9b4945843" data-search-exclude><img src="../images/apps/2c61c0e6622c46f9b4945843.png" alt="Named Timers" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-2c61c0e6622c46f9b4945843"><a href="https://apps.repebble.com/2c61c0e6622c46f9b4945843">Named Timers</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-2c61c0e6622c46f9b4945843"><a href="https://apps.repebble.com/2c61c0e6622c46f9b4945843">Named Timers</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/rohit-gohri/pebble-named-timer" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/rohit-gohri.html" title="More from this developer">Rohit Gohri</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Based on the official open-source Pebble Timer app, Named Timers adds timer labels for Pebble Time 2 and Pebble Round 2. Name timers via voice dictation, customizable presets, or two-way phone…</p>
 </div>
@@ -482,6 +482,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-10-15</span> <span title="Latest release in the app store">Updated 2016-01-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Check realtime/scheduled transit times for the Greater Cleveland Regional Transit Authority (GCRTA) on your watch. Save frequently uses stops as favorites for quick &amp; easy access. You can also…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/0649178ded374c97a165ac50" data-search-exclude><img src="../images/apps/0649178ded374c97a165ac50.png" alt="Now: Time Tracker" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-0649178ded374c97a165ac50"><a href="https://apps.repebble.com/0649178ded374c97a165ac50">Now: Time Tracker</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1</span></h2>
+<a class="app-source" href="https://uptonow.app" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/good-time-digital.html" title="More from this developer">Good Time Digital</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Track your day from your wrist. Now shows the categories from the Now app on your Android phone; press a category to start it, and whatever was running stops. Requires the Now: Time Tracker &amp;…</p>
 </div>
 </div>
 <div class="app-card">

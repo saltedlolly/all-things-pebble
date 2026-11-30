@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · **W** · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*78 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*80 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -179,10 +179,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5baaf5505dcf4454bdab0478" data-search-exclude><img src="../images/apps/5baaf5505dcf4454bdab0478.png" alt="WatchieTalkie2" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5baaf5505dcf4454bdab0478"><a href="https://apps.repebble.com/5baaf5505dcf4454bdab0478">WatchieTalkie2</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-5baaf5505dcf4454bdab0478"><a href="https://apps.repebble.com/5baaf5505dcf4454bdab0478">WatchieTalkie2</a> <span class="app-version" title="Latest version" data-search-exclude>v1.10.0</span></h2>
 <a class="app-source" href="https://github.com/sgitaize/Pebble-WatchieTalkie" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sgitaize.html" title="More from this developer">sgitaize</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-28</span> <span title="Latest release in the app store">Updated 2026-10-21</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-28</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Walkie-talkie for your Pebble – with text. Pick a friend, press SELECT, speak: your words arrive as a text message on their watch. End-to-end encrypted, open source, and you can run your own…</p>
 </div>
@@ -487,12 +487,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf" data-search-exclude><img src="../images/apps/bef46f4d7aba46eaa0628ebf.png" alt="WindSock" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.7.0</span></h2>
+<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
 <a class="app-source" href="https://github.com/Moaske/PebbleWindsock" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/moaske.html" title="More from this developer">Moaske</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-08-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
-<p class="app-desc">WindSock is a basic location based wind Forecast app that I made mainly for my drone flying. But I&#x27;d imagine it being useful for many outdoor activities 🚁⛵😎 Watch: 🔶 Main screen shows current wind…</p>
+<p class="app-desc">WindSock is a basic location based wind Forecast app that I made mainly for my drone flying. But I&#x27;d imagine it being useful for many outdoor activities 🚁⛵😎 WATCH: 🔷 Main screen with location…</p>
 </div>
 </div>
 <div class="app-card">
@@ -592,6 +592,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-11-02</span> <span title="Latest release in the app store">Updated 2015-03-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Workmate lets you preview and manage Gmail messages, see your Google Calendar events, and manage your Google Tasks.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce" data-search-exclude><img src="../images/apps/c000e1fd8c424cf79ae4e8ce.png" alt="Workout Exporter" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c000e1fd8c424cf79ae4e8ce"><a href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce">Workout Exporter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.0</span></h2>
+<a class="app-source" href="https://github.com/alarmatwork/pebble-workout-export" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/alar-maerand.html" title="More from this developer">Alar Mäerand</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Tool to export/sync your Pebble Workouts to https://intervals.icu and Strava * Strava now requires subscription to use API</p>
 </div>
 </div>
 <div class="app-card">
@@ -779,6 +790,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-08</span> <span title="Latest release in the app store">Updated 2026-06-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Discord on your wrist! Browse your servers, follow chats, and send a reply with your voice, right from Pebble Time 2. Heads up, Wristcord is a selfbot; by using it you accept that selfbotting is…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/147285f9690644639092f069" data-search-exclude><img src="../images/apps/147285f9690644639092f069.png" alt="WristFrame" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-147285f9690644639092f069"><a href="https://apps.repebble.com/147285f9690644639092f069">WristFrame</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/lanrat/WristFrame" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/vorsk.html" title="More from this developer">vorsk</a> · <a href="https://forum.rebble.io/t/1554" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Put your favorite photos on your wrist. WristFrame shows a photo full screen on your watch, and nothing else. - Holds up to 4 photos. Press Up and Down to switch between them. - Choose photos from…</p>
 </div>
 </div>
 <div class="app-card">

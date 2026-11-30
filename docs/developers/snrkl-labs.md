@@ -13,7 +13,7 @@ hide:
 
 # snrkl labs
 
-*3 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/snrkl-labs_4aece47c3cbfb14d594e6f1b) · [GitHub (snrkl-labs)](https://github.com/snrkl-labs)
 
@@ -21,11 +21,22 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/snrkl-labs_4aece47c
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>4</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="bigfirewatch dynamic" data-released="2026-11-24" data-updated="2026-11-24">
+<a class="app-shot" href="https://apps.repebble.com/bebba97cf158462aa7db80f5" data-search-exclude><img src="../images/apps/bebba97cf158462aa7db80f5.png" alt="BigFireWatch Dynamic" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.05.00</span></h2>
+<a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">A fire-lookout tower in the mountains, drawn in pixel art, that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. The tower shows your watch status…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="alarm rock" data-released="2026-07-03" data-updated="2026-08-18">
 <a class="app-shot" href="https://apps.repebble.com/07574105fbd2472e9055b82d" data-search-exclude><img src="../images/apps/07574105fbd2472e9055b82d.png" alt="Alarm Rock" loading="lazy"></a>
 <div class="app-info">

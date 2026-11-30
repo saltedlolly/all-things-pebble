@@ -13,7 +13,7 @@ hide:
 
 # John Metsn
 
-*3 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/john-metsn_bbd41e47283443f524575102) · [GitHub (JohnMetsn)](https://github.com/JohnMetsn)
 

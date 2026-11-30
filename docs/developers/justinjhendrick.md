@@ -13,7 +13,7 @@ hide:
 
 # justinjhendrick
 
-*14 watchfaces and 2 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*15 watchfaces and 2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/justinjhendrick_67f68b8a23b7a90009c87db5) · [GitHub (justinjhendrick)](https://github.com/justinjhendrick)
 
@@ -21,11 +21,33 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/justinjhendrick_67f
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>16</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>14</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>17</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>15</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="tempilation" data-released="2026-04-10" data-updated="2026-11-28">
+<a class="app-shot" href="https://apps.repebble.com/cfcf110c62e6483eba7ef85a" data-search-exclude><img src="../images/apps/cfcf110c62e6483eba7ef85a.png" alt="Tempilation" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-cfcf110c62e6483eba7ef85a"><a href="https://apps.repebble.com/cfcf110c62e6483eba7ef85a">Tempilation</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.1</span></h2>
+<a class="app-source" href="https://github.com/justinjhendrick/dashboard-pebble-watchface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-10</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Tempilation is a practical digital watchface with customizable colors and multiple modules to pick from. Designer: SocketMix Programmer: justinjhendrick Inspired by: Samsung Galaxy Basic Dashboard…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="pdx carpet" data-released="2026-11-25" data-updated="2026-11-25">
+<a class="app-shot" href="https://apps.repebble.com/2a5d2a9010594a969941e908" data-search-exclude><img src="../images/apps/2a5d2a9010594a969941e908.gif" alt="PDX Carpet" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-2a5d2a9010594a969941e908"><a href="https://apps.repebble.com/2a5d2a9010594a969941e908">PDX Carpet</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/justinjhendrick/pdx-carpet-pebble-watchface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-25</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Featuring the iconic carpet pattern from the Portland Airport. So Portlanders can bring a piece of home anywhere they go. Configurable: * Color Scheme * Vertical movement for hours and minutes (or…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="alien time keeper" data-released="2026-11-14" data-updated="2026-11-14">
 <a class="app-shot" href="https://apps.repebble.com/eb618e3fd6864662a5af8e16" data-search-exclude><img src="../images/apps/eb618e3fd6864662a5af8e16.gif" alt="Alien Time Keeper" loading="lazy"></a>
 <div class="app-info">
@@ -68,17 +90,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/justinjhendrick_67f
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-24</span> <span title="Latest release in the app store">Updated 2026-10-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Crescent Clock is a lunar phase tracker with large digital time overlaid on an image of the moon that waxes and wanes Features: * Date included as a row across the bottom * Updates once per…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="tempilation" data-released="2026-04-10" data-updated="2026-10-13">
-<a class="app-shot" href="https://apps.repebble.com/cfcf110c62e6483eba7ef85a" data-search-exclude><img src="../images/apps/cfcf110c62e6483eba7ef85a.png" alt="Tempilation" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-cfcf110c62e6483eba7ef85a"><a href="https://apps.repebble.com/cfcf110c62e6483eba7ef85a">Tempilation</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
-<a class="app-source" href="https://github.com/justinjhendrick/dashboard-pebble-watchface" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-10</span> <span title="Latest release in the app store">Updated 2026-10-13</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Tempilation is a practical digital watchface with customizable colors and multiple modules to pick from. Designer: SocketMix Programmer: justinjhendrick Inspired by: Samsung Galaxy Basic Dashboard…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="buzz in x minutes" data-released="2026-07-27" data-updated="2026-10-10">

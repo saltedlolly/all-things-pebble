@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · **T** · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*267 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*268 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -135,10 +135,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v4.9.0</span></h2>
+<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.0.0</span></h2>
 <a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-10-31</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
 </div>
@@ -366,10 +366,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/cfcf110c62e6483eba7ef85a" data-search-exclude><img src="../images/apps/cfcf110c62e6483eba7ef85a.png" alt="Tempilation" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-cfcf110c62e6483eba7ef85a"><a href="https://apps.repebble.com/cfcf110c62e6483eba7ef85a">Tempilation</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-cfcf110c62e6483eba7ef85a"><a href="https://apps.repebble.com/cfcf110c62e6483eba7ef85a">Tempilation</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.1</span></h2>
 <a class="app-source" href="https://github.com/justinjhendrick/dashboard-pebble-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/justinjhendrick.html" title="More from this developer">justinjhendrick</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-10</span> <span title="Latest release in the app store">Updated 2026-10-13</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-10</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Tempilation is a practical digital watchface with customizable colors and multiple modules to pick from. Designer: SocketMix Programmer: justinjhendrick Inspired by: Samsung Galaxy Basic Dashboard…</p>
 </div>
@@ -498,10 +498,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/83a45005b95f438590f63b26" data-search-exclude><img src="../images/apps/83a45005b95f438590f63b26.png" alt="Terminal Dogma" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-83a45005b95f438590f63b26"><a href="https://apps.repebble.com/83a45005b95f438590f63b26">Terminal Dogma</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.21</span></h2>
+<h2 class="app-name" id="app-83a45005b95f438590f63b26"><a href="https://apps.repebble.com/83a45005b95f438590f63b26">Terminal Dogma</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.23</span></h2>
 <a class="app-source" href="https://github.com/AndreasThinks/terminal-dogma" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/andreas-varotsis.html" title="More from this developer">Andreas Varotsis</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-06</span> <span title="Latest release in the app store">Updated 2026-10-17</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-06</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Terminal Dogma is a NERV-inspired Pebble Time 2 (Emery) watchface with a MAGI-style HUD and live battery, phone-link, health, steps and weather status. Shake to open a three-hour heart-rate graph…</p>
 </div>
@@ -1807,10 +1807,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bc78f7a29a094b3fad53cc22" data-search-exclude><img src="../images/apps/bc78f7a29a094b3fad53cc22.png" alt="Timely 2" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bc78f7a29a094b3fad53cc22"><a href="https://apps.repebble.com/bc78f7a29a094b3fad53cc22">Timely 2</a> <span class="app-version" title="Latest version" data-search-exclude>v6.0.1</span></h2>
+<h2 class="app-name" id="app-bc78f7a29a094b3fad53cc22"><a href="https://apps.repebble.com/bc78f7a29a094b3fad53cc22">Timely 2</a> <span class="app-version" title="Latest version" data-search-exclude>v6.6</span></h2>
 <a class="app-source" href="https://github.com/Andrew129260/Timely-2" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/andrew129260.html" title="More from this developer">Andrew129260</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-01</span> <span title="Latest release in the app store">Updated 2026-11-01</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-01</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">I have kept the original spirit of the original with a few twists. 1.) I have added the ability to sync the phone battery life as a option. If you disable the feature, it will show the classic…</p>
 </div>
@@ -2913,6 +2913,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-01-16</span> <span title="Latest release in the app store">Updated 2026-03-23</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Type is an open source, minimalist watchface for Pebble, built for legibility and clean aesthetics. Features: – Inter Typography: Uses the Inter typeface for a modern, refined look. – High…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/5f7e20f1030c4970b4aef66a" data-search-exclude><img src="../images/apps/5f7e20f1030c4970b4aef66a.png" alt="TypeDial" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5f7e20f1030c4970b4aef66a"><a href="https://apps.repebble.com/5f7e20f1030c4970b4aef66a">TypeDial</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
+<a class="app-source" href="https://github.com/dan-hart/TypeDial" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/dan-hart.html" title="More from this developer">Dan Hart</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-25</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">TypeDial combines analog hands with large, readable Atkinson Hyperlegible digits that follow the hour and minute hands. Customize digit placement and size, use 12- or 24-hour time, and turn…</p>
 </div>
 </div>
 <div class="app-card">

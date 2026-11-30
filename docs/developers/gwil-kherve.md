@@ -13,7 +13,7 @@ hide:
 
 # Gwil Kherve
 
-*3 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/gwil-kherve_ec189197541a4844acaa923a) · [GitHub (gkerherve)](https://github.com/gkerherve)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/gwil-kherve_ec18919
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="kmusic" data-released="2026-11-20" data-updated="2026-11-23">
+<a class="app-shot" href="https://apps.repebble.com/a065110c3ab34985ba767ddc" data-search-exclude><img src="../images/apps/a065110c3ab34985ba767ddc.png" alt="kMusic" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a065110c3ab34985ba767ddc"><a href="https://apps.repebble.com/a065110c3ab34985ba767ddc">kMusic</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.0</span></h2>
+<a class="app-source" href="https://github.com/gkerherve/kMusic" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-20</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Now playing on your Pebble: the album cover, song, artist and progress from YouTube Music, Spotify or any Android music app, with Pebble-style controls. REQUIRES THE FREE ANDROID COMPANION APP…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="kweather" data-released="2026-11-21" data-updated="2026-11-21">
 <a class="app-shot" href="https://apps.repebble.com/71a6837724b2446db6bbc2d6" data-search-exclude><img src="../images/apps/71a6837724b2446db6bbc2d6.png" alt="kWeather" loading="lazy"></a>
 <div class="app-info">
@@ -35,17 +46,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/gwil-kherve_ec18919
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-21</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Beautiful weather for your Pebble, drawn by hand. NOW: a big weather icon, the temperature, high and low, how it feels, and a bubble telling you when it will rain. RAIN AND TEMPERATURE: the next…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="kmusic" data-released="2026-11-20" data-updated="2026-11-21">
-<a class="app-shot" href="https://apps.repebble.com/a065110c3ab34985ba767ddc" data-search-exclude><img src="../images/apps/a065110c3ab34985ba767ddc.png" alt="kMusic" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-a065110c3ab34985ba767ddc"><a href="https://apps.repebble.com/a065110c3ab34985ba767ddc">kMusic</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.0</span></h2>
-<a class="app-source" href="https://github.com/gkerherve/kMusic" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-20</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Now playing on your Pebble: the album cover, song, artist and progress from YouTube Music, Spotify or any Android music app, with Pebble-style controls. REQUIRES THE FREE ANDROID COMPANION APP…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="khealth" data-released="2026-11-21" data-updated="2026-11-21">

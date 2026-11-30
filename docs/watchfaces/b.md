@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*183 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*183 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -914,6 +914,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/bebba97cf158462aa7db80f5" data-search-exclude><img src="../images/apps/bebba97cf158462aa7db80f5.png" alt="BigFireWatch Dynamic" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.05.00</span></h2>
+<a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/snrkl-labs.html" title="More from this developer">snrkl labs</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">A fire-lookout tower in the mountains, drawn in pixel art, that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. The tower shows your watch status…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5eda31d774a34edeb1c87a39" data-search-exclude><img src="../images/apps/5eda31d774a34edeb1c87a39.png" alt="BigInfo" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-5eda31d774a34edeb1c87a39"><a href="https://apps.repebble.com/5eda31d774a34edeb1c87a39">BigInfo</a> <span class="app-version" title="Latest version" data-search-exclude>v2.3.1</span></h2>
@@ -1257,10 +1268,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5502d67eaab67c67a50000c6" data-search-exclude><img src="../images/apps/5502d67eaab67c67a50000c6.gif" alt="Binary Watch" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5502d67eaab67c67a50000c6"><a href="https://apps.repebble.com/5502d67eaab67c67a50000c6">Binary Watch</a> <span class="app-version" title="Latest version" data-search-exclude>v4.6.4</span></h2>
+<h2 class="app-name" id="app-5502d67eaab67c67a50000c6"><a href="https://apps.repebble.com/5502d67eaab67c67a50000c6">Binary Watch</a> <span class="app-version" title="Latest version" data-search-exclude>v4.7.0</span></h2>
 <a class="app-source" href="https://github.com/delda/pebble-BinaryWatchFace" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/davide-dell-erba.html" title="More from this developer">Davide Dell&#x27;Erba</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-03-13</span> <span title="Latest release in the app store">Updated 2026-11-09</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-03-13</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A binary clock is a clock that displays the time in a binary format. The first row is for hours, the second for minutes. Configurable options: - Colors palette - Different shapes for dots …</p>
 </div>
@@ -1560,17 +1571,6 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-21</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round, Time</div>
 <p class="app-desc">🕒 Bold Typography &amp; 45° Long Shadows: Crisp American Captain digits, a centered circular colon, a date header (MONTH DD WDAY), and an optional bottom-left AM/PM indicator in 12-hour mode. 🎨 9…</p>
-</div>
-</div>
-<div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/0b25bf6379bd4e7195381b4a" data-search-exclude><img src="../images/apps/0b25bf6379bd4e7195381b4a.gif" alt="Bloom" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-0b25bf6379bd4e7195381b4a"><a href="https://apps.repebble.com/0b25bf6379bd4e7195381b4a">Bloom</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
-<a class="app-source" href="https://github.com/lukeslp/pebble-bloom-digits" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/ambient-time.html" title="More from this developer">Ambient Time</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-03</span> <span title="Latest release in the app store">Updated 2026-09-03</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
-<p class="app-desc">A new garden every minute. Varied flowers emerge from the center, grow outward every second, and reach the corners as the minute ends. Petal shapes, counts, scales, stems, arrangements, and color…</p>
 </div>
 </div>
 <div class="app-card">

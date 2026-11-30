@@ -13,7 +13,7 @@ hide:
 
 # Sforzando!
 
-*1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/56c21b13919c5ae50e00001a/1) · [GitHub (rbuckbailey)](https://github.com/rbuckbailey)
 

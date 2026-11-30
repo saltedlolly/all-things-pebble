@@ -13,7 +13,7 @@ hide:
 
 # Tuukka Ruhanen
 
-*2 watchfaces and 5 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 5 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tuukka-ruhanen_2a1ec999749817a461025038) · [GitHub (truhanen)](https://github.com/truhanen)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tuukka-ruhanen_2a1e
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="sae weather graph" data-released="2026-06-24" data-updated="2026-11-30">
+<a class="app-shot" href="https://apps.repebble.com/40ec229ff6dc4188841a514f" data-search-exclude><img src="../images/apps/40ec229ff6dc4188841a514f.png" alt="Sae Weather Graph" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-40ec229ff6dc4188841a514f"><a href="https://apps.repebble.com/40ec229ff6dc4188841a514f">Sae Weather Graph</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
+<a class="app-source" href="https://github.com/truhanen/pebble-sae-weather-graph" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-24</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Highly informative weather forecast graph for Pebble Time 2. The only weather app you&#x27;ll ever need! Sää [ˈs̠æː] is Finnish for weather. Sae is Finnish for rain. The app works globally. The graphs…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="another timer" data-released="2026-07-21" data-updated="2026-11-10">
 <a class="app-shot" href="https://apps.repebble.com/e4942ade58a44968bae74b35" data-search-exclude><img src="../images/apps/e4942ade58a44968bae74b35.png" alt="Another Timer" loading="lazy"></a>
 <div class="app-info">
@@ -57,17 +68,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tuukka-ruhanen_2a1e
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-18</span> <span title="Latest release in the app store">Updated 2026-11-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A readable &amp; configurable analog watchface, with bold hands for better low-light visibility. Supports plugins! The analog hands are the biggest component at the center, with the minute hand…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="sae weather graph" data-released="2026-06-24" data-updated="2026-09-02">
-<a class="app-shot" href="https://apps.repebble.com/40ec229ff6dc4188841a514f" data-search-exclude><img src="../images/apps/40ec229ff6dc4188841a514f.png" alt="Sae Weather Graph" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-40ec229ff6dc4188841a514f"><a href="https://apps.repebble.com/40ec229ff6dc4188841a514f">Sae Weather Graph</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
-<a class="app-source" href="https://github.com/truhanen/pebble-sae-weather-graph" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-24</span> <span title="Latest release in the app store">Updated 2026-09-02</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Highly informative weather forecast graph for Pebble Time 2. The only weather app you&#x27;ll ever need! Sää [ˈs̠æː] is Finnish for weather. Sae is Finnish for rain. The app works globally. The graphs…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="rain map" data-released="2026-08-26" data-updated="2026-08-27">

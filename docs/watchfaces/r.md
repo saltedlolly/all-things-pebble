@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · **R** · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*109 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*110 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -793,6 +793,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/a7797bb326db4106bbff51fb" data-search-exclude><img src="../images/apps/a7797bb326db4106bbff51fb.png" alt="Rolex: Relax" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a7797bb326db4106bbff51fb"><a href="https://apps.repebble.com/a7797bb326db4106bbff51fb">Rolex: Relax</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/ctrl-githero/Pebble-watchface-rolex-relax" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/caliperman.html" title="More from this developer">Caliperman</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Rolex: Relax — a Rolex-style parody watchface for Pebble. The crown on this dial broke off and floated away, and honestly, it looks better that way. Analog Datejust-style dial, white dial, baton…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/58de41a00dfc3225f200091c" data-search-exclude><img src="../images/apps/58de41a00dfc3225f200091c.png" alt="RolexMultiFace" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-58de41a00dfc3225f200091c"><a href="https://apps.rebble.io/en_US/application/58de41a00dfc3225f200091c">RolexMultiFace</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
@@ -1202,10 +1213,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/0e5ccc837bdc4fc18892de74" data-search-exclude><img src="../images/apps/0e5ccc837bdc4fc18892de74.png" alt="RWR" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-0e5ccc837bdc4fc18892de74"><a href="https://apps.repebble.com/0e5ccc837bdc4fc18892de74">RWR</a> <span class="app-version" title="Latest version" data-search-exclude>v1.7.0</span></h2>
+<h2 class="app-name" id="app-0e5ccc837bdc4fc18892de74"><a href="https://apps.repebble.com/0e5ccc837bdc4fc18892de74">RWR</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.1</span></h2>
 <a class="app-source" href="https://gitlab.com/larsfp/rebble-rwr" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/lars-falk-petersen.html" title="More from this developer">Lars Falk-Petersen</a> · <a href="https://forum.rebble.io/t/1441" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-18</span> <span title="Latest release in the app store">Updated 2026-10-31</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-18</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">&quot;Radar Warning Receiver&quot; watchface, for aviation geeks. Unfortunately the radar hardware is lacking in most Pebble models, so four random contacts representing time and date are shown. Colors…</p>
 </div>

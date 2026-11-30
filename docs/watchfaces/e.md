@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · **E** · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*64 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*64 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -518,14 +518,14 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/633f4c3b08ac4508aacbfe57" data-search-exclude><img src="../images/apps/633f4c3b08ac4508aacbfe57.gif" alt="Escape Time (Mandelbrot set watch face)" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/633f4c3b08ac4508aacbfe57" data-search-exclude><img src="../images/apps/633f4c3b08ac4508aacbfe57.gif" alt="Escape Time (Mandelbrot watch face)" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-633f4c3b08ac4508aacbfe57"><a href="https://apps.repebble.com/633f4c3b08ac4508aacbfe57">Escape Time (Mandelbrot set watch face)</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-633f4c3b08ac4508aacbfe57"><a href="https://apps.repebble.com/633f4c3b08ac4508aacbfe57">Escape Time (Mandelbrot watch face)</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/graus/escape-time-pebble-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/david-graus.html" title="More from this developer">David Graus</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">The time in four large digits, drawn from the Mandelbrot set itself. Every hour, Escape Time dives into the set: at :00 you see all of it, and every minute the view zooms 1.2x deeper and turns a…</p>
+<p class="app-desc">A watch face that zooms into a fractal, a little deeper every minute. The Mandelbrot set is a famous shape from mathematics: zoom in on its edge and it never runs out of detail, with spirals…</p>
 </div>
 </div>
 <div class="app-card">
@@ -694,14 +694,14 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105" data-search-exclude><img src="../images/apps/3a50c8d0d5444f4994cb7105.png" alt="Extinct Birds (1907)" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105" data-search-exclude><img src="../images/apps/3a50c8d0d5444f4994cb7105.png" alt="Extinct Birds" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3a50c8d0d5444f4994cb7105"><a href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105">Extinct Birds (1907)</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
+<h2 class="app-name" id="app-3a50c8d0d5444f4994cb7105"><a href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105">Extinct Birds</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
 <a class="app-source" href="https://github.com/Darachnid/extinct-birds-pebble-watchface" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/ac1rv.html" title="More from this developer">AC1RV</a></div>
+<div class="app-dev">by <a href="../developers/ac1rv.html" title="More from this developer">AC1RV</a> · <a href="https://forum.rebble.io/t/1553" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-22</span> <span title="Latest release in the app store">Updated 2026-10-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">A watchface featuring a different extinct bird each day, using historical illustrations from Extinct Birds (1907). Each bird is displayed with its common and scientific names. The illustration…</p>
+<p class="app-desc">A watchface displays a new extinct bird each day, using illustrations from Extinct Birds (1907). Each bird is displayed with its common and scientific names. The illustration changes automatically…</p>
 </div>
 </div>
 <div class="app-card">

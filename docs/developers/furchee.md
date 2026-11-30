@@ -13,7 +13,7 @@ hide:
 
 # Furchee
 
-*2 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/furchee_1bb35cbb1c9e9aa2b06fb7d0) · [GitHub (Furchee)](https://github.com/Furchee) · [Website (furchee.com)](https://furchee.com)
 
@@ -26,13 +26,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/furchee_1bb35cbb1c9
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="cheetah&#x27;s wordle" data-released="2026-08-23" data-updated="2026-09-26">
+<div class="app-card" data-type="watchapp" data-title="cheetah&#x27;s wordle" data-released="2026-08-23" data-updated="2026-11-30">
 <a class="app-shot" href="https://apps.repebble.com/f36098fd376a43f2965478cc" data-search-exclude><img src="../images/apps/f36098fd376a43f2965478cc.png" alt="Cheetah&#x27;s Wordle" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-f36098fd376a43f2965478cc"><a href="https://apps.repebble.com/f36098fd376a43f2965478cc">Cheetah&#x27;s Wordle</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.4</span></h2>
+<h2 class="app-name" id="app-f36098fd376a43f2965478cc"><a href="https://apps.repebble.com/f36098fd376a43f2965478cc">Cheetah&#x27;s Wordle</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.5</span></h2>
 <a class="app-source" href="https://github.com/Furchee/Furchee-s-Wordle" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/1274" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-23</span> <span title="Latest release in the app store">Updated 2026-09-26</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-23</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Furchee&#x27;s Wordle A fully working Wordle Game for the pebble smart watch! I made a better one because I like wordle. Tested the round screen versions using the emulator. Let me know if it doesn&#x27;t…</p>
 </div>

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · **R** · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*80 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*82 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -119,17 +119,6 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2016-03-28</span> <span title="Latest release in the app store">Updated 2016-04-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Control Vu+ Solo satelite receiver and Raspberry Pi Internetradio. See Github for more information (link to source code) Satellitenreceiver Vu+Solo und Internetradio steuern. Weitere Informationen…</p>
-</div>
-</div>
-<div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/6b3d339514db438588a361ce" data-search-exclude><img src="../images/apps/6b3d339514db438588a361ce.png" alt="RBN Spots" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6b3d339514db438588a361ce"><a href="https://apps.repebble.com/6b3d339514db438588a361ce">RBN Spots</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
-<a class="app-source" href="https://github.com/Darachnid/rbn-spots-pebble" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/ac1rv.html" title="More from this developer">AC1RV</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-24</span> <span title="Latest release in the app store">Updated 2026-10-24</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">RBN Spots is a ham radio app for checking Reverse Beacon Network spots on your wrist—who heard your callsign, how strong the report was, and where the skimmer is—before or after CW, contesting…</p>
 </div>
 </div>
 <div class="app-card">
@@ -385,6 +374,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b3d339514db438588a361ce" data-search-exclude><img src="../images/apps/6b3d339514db438588a361ce.png" alt="Reverse Beacon Network" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b3d339514db438588a361ce"><a href="https://apps.repebble.com/6b3d339514db438588a361ce">Reverse Beacon Network</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
+<a class="app-source" href="https://github.com/Darachnid/rbn-spots-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/ac1rv.html" title="More from this developer">AC1RV</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-24</span> <span title="Latest release in the app store">Updated 2026-10-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">This app for is for checking Reverse Beacon Network spots on your wrist—who heard your callsign, how strong the report was, and where the skimmer is—before or after CW, contesting, POTA, SOTA…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52e52eff97213707e0000595" data-search-exclude><img src="../images/apps/52e52eff97213707e0000595.png" alt="Revolution YachtTimer, StopWatch, Countdown, Yacht Timer" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-52e52eff97213707e0000595"><a href="https://apps.repebble.com/52e52eff97213707e0000595">Revolution YachtTimer, StopWatch, Countdown, Yacht Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v3.1</span></h2>
@@ -398,12 +398,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/c3e702834987434a8ec3d470" data-search-exclude><img src="../images/apps/c3e702834987434a8ec3d470.png" alt="ReVolver" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-c3e702834987434a8ec3d470"><a href="https://apps.repebble.com/c3e702834987434a8ec3d470">ReVolver</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-c3e702834987434a8ec3d470"><a href="https://apps.repebble.com/c3e702834987434a8ec3d470">ReVolver</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.1</span></h2>
 <a class="app-source" href="https://github.com/piotrserafin/ReVolver" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/piotr-serafin.html" title="More from this developer">Piotr Serafin</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-13</span> <span title="Latest release in the app store">Updated 2026-11-19</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-13</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">ReVolver — Remote Volvo controller for your Pebble. Control your Volvo from your wrist, through the official Volvo Connected Vehicle API. IMPORTANT (November 2026) ReVolver moved to Volvo&#x27;s new…</p>
+<p class="app-desc">🚗 ReVolver — Remote Volvo controller for your Pebble. Control your Volvo from your wrist, through the official Volvo Connected Vehicle API. ✨ FEATURES 🔒 Lock / unlock doors (unlock asks for…</p>
 </div>
 </div>
 <div class="app-card">
@@ -693,6 +693,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/c9ef57cafae2496b950b9797" data-search-exclude><img src="../images/apps/c9ef57cafae2496b950b9797.png" alt="Round Caddie" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c9ef57cafae2496b950b9797"><a href="https://apps.repebble.com/c9ef57cafae2496b950b9797">Round Caddie</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/imdaddymc/pebble-pilot-chrono" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/imdad-junejo.html" title="More from this developer">Imdad Junejo</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Golf GPS for the Pebble Round 2. Pick a nearby course and see the distance from where you stand to the front, centre and back of the green, hole by hole. - Course list from OpenStreetMap: nearby…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/68a759a7652aec0009f26c41" data-search-exclude><img src="../images/apps/68a759a7652aec0009f26c41.png" alt="Rozkład jazdy pociągów Polish Trains" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-68a759a7652aec0009f26c41"><a href="https://apps.repebble.com/68a759a7652aec0009f26c41">Rozkład jazdy pociągów Polish Trains</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
@@ -739,10 +750,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6affee55566c710009ad4ca6" data-search-exclude><img src="../images/apps/6affee55566c710009ad4ca6.png" alt="RSS Reader+" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6affee55566c710009ad4ca6"><a href="https://apps.repebble.com/6affee55566c710009ad4ca6">RSS Reader+</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0</span></h2>
+<h2 class="app-name" id="app-6affee55566c710009ad4ca6"><a href="https://apps.repebble.com/6affee55566c710009ad4ca6">RSS Reader+</a> <span class="app-version" title="Latest version" data-search-exclude>v3.2</span></h2>
 <a class="app-source" href="https://github.com/Cralex/Pebble-RSS-Reader-Plus" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/cralex.html" title="More from this developer">Cralex</a> · <a href="https://forum.rebble.io/t/1529" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-20</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-20</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">RSS Reader+ is an AI ASSISTED fork of the excellent Pebble RSS Reader by Jonathan Alland, adding support for new watches, new features, and new stability. Read articles from the built-in feeds or…</p>
 </div>
@@ -833,6 +844,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-04-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">This is a run / walk tracker for Pebble with a focus on simplicity. It doesn&#x27;t require a companion app but it does require a connection to a phone for GPS. The app shows the time, distance and…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/df51d55d06774252bd995f65" data-search-exclude><img src="../images/apps/df51d55d06774252bd995f65.png" alt="RunLog" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-df51d55d06774252bd995f65"><a href="https://apps.repebble.com/df51d55d06774252bd995f65">RunLog</a> <span class="app-version" title="Latest version" data-search-exclude>v4.1.0</span></h2>
+<a class="app-source" href="https://codeberg.org/beppi/pebble-runlog" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/beppi.html" title="More from this developer">beppi</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Record runs, walks, bike rides and hikes on Pebble Time 2 using your phone&#x27;s GPS. See distance, pace or cycling speed, ascent and heart rate on your wrist. Review routes and splits in the Pebble…</p>
 </div>
 </div>
 <div class="app-card">

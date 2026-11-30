@@ -13,7 +13,7 @@ hide:
 
 # Moaske
 
-*3 watchfaces and 4 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*3 watchfaces and 4 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/moaske_3f1bf0845ffec82a2a96f91c) · [GitHub (Moaske)](https://github.com/Moaske)
 
@@ -26,6 +26,50 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/moaske_3f1bf0845ffe
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="metro wp8" data-released="2026-08-07" data-updated="2026-11-30">
+<a class="app-shot" href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3" data-search-exclude><img src="../images/apps/b406d87ebcd144ff9cd278a3.gif" alt="Metro WP8" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.0</span></h2>
+<a class="app-source" href="https://github.com/Moaske/PebbleMetroWP8" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
+<p class="app-desc">Retro Windows Phone 8 watchface with the original Metro WP8 tiles design! 📱 5 Selectable Live Tiles! --- Supports Basalt (Time/Time Steel) and Emery (Time 2). Uses the new Plugin and Permissions…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="aqi monitor" data-released="2026-07-31" data-updated="2026-11-30">
+<a class="app-shot" href="https://apps.repebble.com/363491e5fad345dcbc8eb552" data-search-exclude><img src="../images/apps/363491e5fad345dcbc8eb552.png" alt="AQI Monitor" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-363491e5fad345dcbc8eb552"><a href="https://apps.repebble.com/363491e5fad345dcbc8eb552">AQI Monitor</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.1</span></h2>
+<a class="app-source" href="https://github.com/Moaske/PebbleAIQmonitor" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-31</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Air Quality and Pollen monitor for Pebble Time 2 (Emery) Uses my OpenMeteo plugin if installed (get it at the &#x27;website&#x27; link below or from the app&#x27;s settings) Features: 🔶 Main screen shows current…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="windsock" data-released="2026-07-23" data-updated="2026-11-29">
+<a class="app-shot" href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf" data-search-exclude><img src="../images/apps/bef46f4d7aba46eaa0628ebf.png" alt="WindSock" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
+<a class="app-source" href="https://github.com/Moaske/PebbleWindsock" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">WindSock is a basic location based wind Forecast app that I made mainly for my drone flying. But I&#x27;d imagine it being useful for many outdoor activities 🚁⛵😎 WATCH: 🔷 Main screen with location…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="scalemates" data-released="2026-09-05" data-updated="2026-11-23">
+<a class="app-shot" href="https://apps.repebble.com/938ab8920dc84e6ca776a751" data-search-exclude><img src="../images/apps/938ab8920dc84e6ca776a751.png" alt="Scalemates" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-938ab8920dc84e6ca776a751"><a href="https://apps.repebble.com/938ab8920dc84e6ca776a751">Scalemates</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.6</span></h2>
+<a class="app-source" href="https://github.com/Moaske/PebbleScalemates" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-05</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Scalemates profile viewer for having your Stash and Wishlist lists at hand when out and about ✈️on scalemodelling events 🛩️ or fairs. #ModelAircraft #ScaleModelling I know, pretty niche; you gotta…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="sense time" data-released="2026-08-18" data-updated="2026-10-29">
 <a class="app-shot" href="https://apps.repebble.com/9b7ac780780d485ba043c9d0" data-search-exclude><img src="../images/apps/9b7ac780780d485ba043c9d0.gif" alt="Sense Time" loading="lazy"></a>
 <div class="app-info">
@@ -48,17 +92,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/moaske_3f1bf0845ffe
 <p class="app-desc">Hackers &#x27;95 fan watch face featuring nine wallpapers from the movie 😎💾 Hack the planet!! Clock and date follow localisation settings and at bottom: steps, sleep and battery. (Time 2 / Emery only)…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="metro wp8" data-released="2026-08-07" data-updated="2026-10-09">
-<a class="app-shot" href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3" data-search-exclude><img src="../images/apps/b406d87ebcd144ff9cd278a3.gif" alt="Metro WP8" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.8</span></h2>
-<a class="app-source" href="https://github.com/Moaske/PebbleMetroWP8" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-10-09</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
-<p class="app-desc">Retro Windows Phone 8 watchface with the original Metro WP8 tiles design! 📱 4 Selectable Live Tiles! --- Supports Basalt (Time/Time Steel) and Emery (Time 2). Features: 🔶 Large clock and…</p>
-</div>
-</div>
 <div class="app-card" data-type="watchapp" data-title="fuelwatch" data-released="2026-09-13" data-updated="2026-10-09">
 <a class="app-shot" href="https://apps.repebble.com/3be6709f07634c0d9f9674a1" data-search-exclude><img src="../images/apps/3be6709f07634c0d9f9674a1.png" alt="FuelWatch" loading="lazy"></a>
 <div class="app-info">
@@ -68,39 +101,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/moaske_3f1bf0845ffe
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-13</span> <span title="Latest release in the app store">Updated 2026-10-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
 <p class="app-desc">A Pebble nearby fuel station finder for Europe with price check, which kindly and gratefully uses the ANWB© fuel prices api. Watch compatibilty: Basalt, Diorite, Emery and Flint. Features: ⛽ Main…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="scalemates" data-released="2026-09-05" data-updated="2026-09-06">
-<a class="app-shot" href="https://apps.repebble.com/938ab8920dc84e6ca776a751" data-search-exclude><img src="../images/apps/938ab8920dc84e6ca776a751.png" alt="Scalemates" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-938ab8920dc84e6ca776a751"><a href="https://apps.repebble.com/938ab8920dc84e6ca776a751">Scalemates</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.5</span></h2>
-<a class="app-source" href="https://github.com/Moaske/PebbleScalemates" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-05</span> <span title="Latest release in the app store">Updated 2026-09-06</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Scalemates profile viewer for having your Stash and Wishlist lists at hand when out and about ✈️on scalemodelling events 🛩️ or fairs. #ModelAircraft #ScaleModelling I know, pretty niche; you gotta…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="aqi monitor" data-released="2026-07-31" data-updated="2026-08-13">
-<a class="app-shot" href="https://apps.repebble.com/363491e5fad345dcbc8eb552" data-search-exclude><img src="../images/apps/363491e5fad345dcbc8eb552.png" alt="AQI Monitor" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-363491e5fad345dcbc8eb552"><a href="https://apps.repebble.com/363491e5fad345dcbc8eb552">AQI Monitor</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.4</span></h2>
-<a class="app-source" href="https://github.com/Moaske/PebbleAIQmonitor" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-31</span> <span title="Latest release in the app store">Updated 2026-08-13</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Air Quality and Pollen monitor for Pebble Time 2 (Emery) Features: 🔶 Main screen shows current PM2.5, PM10, NO2, Ozone (O3) polutant values as wel as Temperature in Celsius and UV Index for your…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="windsock" data-released="2026-07-23" data-updated="2026-08-12">
-<a class="app-shot" href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf" data-search-exclude><img src="../images/apps/bef46f4d7aba46eaa0628ebf.png" alt="WindSock" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.7.0</span></h2>
-<a class="app-source" href="https://github.com/Moaske/PebbleWindsock" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-08-12</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
-<p class="app-desc">WindSock is a basic location based wind Forecast app that I made mainly for my drone flying. But I&#x27;d imagine it being useful for many outdoor activities 🚁⛵😎 Watch: 🔶 Main screen shows current wind…</p>
 </div>
 </div>
 </div>

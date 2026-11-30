@@ -13,7 +13,7 @@ hide:
 
 # DocsLab
 
-*1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/docslab_bdf4d66220c264da13575ed1) · [GitHub (DocDPhD)](https://github.com/DocDPhD)
 

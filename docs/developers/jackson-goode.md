@@ -13,23 +13,39 @@ hide:
 
 # Jackson Goode
 
-*1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
-Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6a816f19871ea700089ad907/1) · [GitHub (jacksongoode)](https://github.com/jacksongoode) · [Website (jackson.gd)](https://jackson.gd/)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/jackson-goode_513a441c65729f2f1f3f04f2) · [GitHub (jacksongoode)](https://github.com/jacksongoode)
 
 </div>
+</div>
+
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>1</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="touchpebble" data-released="2026-08-16" data-updated="2026-08-16">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/6a8171dc8f5f320009d22c7e" data-search-exclude><img src="../images/apps/6a8171dc8f5f320009d22c7e.png" alt="Touchpebble" loading="lazy"></a>
+<div class="app-card" data-type="watchapp" data-title="touchpebble" data-released="2026-11-26" data-updated="2026-11-26">
+<a class="app-shot" href="https://apps.repebble.com/02178ce676c04e698b6d71bc" data-search-exclude><img src="../images/apps/02178ce676c04e698b6d71bc.png" alt="Touchpebble" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a8171dc8f5f320009d22c7e"><a href="https://apps.rebble.io/en_US/application/6a8171dc8f5f320009d22c7e">Touchpebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-02178ce676c04e698b6d71bc"><a href="https://apps.repebble.com/02178ce676c04e698b6d71bc">Touchpebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
 <a class="app-source" href="https://github.com/jacksongoode/touchpebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/1241" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-16</span> <span title="Latest release in the app store">Updated 2026-08-16</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Pebble watchapp that shows your Touchstone Climbing check-in QR on your watch, so you don&#x27;t have to pull out your phone.</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="homeface" data-released="2026-11-26" data-updated="2026-11-26">
+<a class="app-shot" href="https://apps.repebble.com/f8ae190510c04602abd4ff26" data-search-exclude><img src="../images/apps/f8ae190510c04602abd4ff26.png" alt="Homeface" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f8ae190510c04602abd4ff26"><a href="https://apps.repebble.com/f8ae190510c04602abd4ff26">Homeface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/jacksongoode/homeface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">The time, date, weather and a second time zone, anti-aliased for the Pebble Time 2. Dark or light theme, custom accent colour, and a bottom bar that can show home time, battery, steps, heart rate…</p>
 </div>
 </div>
 </div>

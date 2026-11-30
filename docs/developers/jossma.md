@@ -13,21 +13,21 @@ hide:
 
 # JossMa
 
-*1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
-Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6695b8f8440dbd00082fac2d/1) · [GitHub (Jose-Amendola22)](https://github.com/Jose-Amendola22)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/jossma_6695b8f8440dbd00082fac2d) · [GitHub (Jose-Amendola22)](https://github.com/Jose-Amendola22)
 
 </div>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
 <div class="app-card" data-type="watchapp" data-title="lunar crasher" data-released="2025-03-07" data-updated="2025-03-07">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/67ca8dc6d2acb301fae26de7" data-search-exclude><img src="../images/apps/67ca8dc6d2acb301fae26de7.png" alt="Lunar Crasher" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/67ca8dc6d2acb301fae26de7" data-search-exclude><img src="../images/apps/67ca8dc6d2acb301fae26de7.png" alt="Lunar Crasher" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-67ca8dc6d2acb301fae26de7"><a href="https://apps.rebble.io/en_US/application/67ca8dc6d2acb301fae26de7">Lunar Crasher</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
+<h2 class="app-name" id="app-67ca8dc6d2acb301fae26de7"><a href="https://apps.repebble.com/67ca8dc6d2acb301fae26de7">Lunar Crasher</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
 <a class="app-source" href="https://github.com/Jose-Amendola22/lunar-crasher" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-03-07</span> <span title="Latest release in the app store">Updated 2025-03-07</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-03-07</span> <span title="Latest release in the app store">Updated 2025-03-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">A mock of lunar lander, this was done for the hackathon 002. I could add more levels and a more complex landing system, maybe for later</p>
 </div>

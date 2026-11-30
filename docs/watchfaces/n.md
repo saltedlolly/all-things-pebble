@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · **N** · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*87 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*89 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -163,17 +163,6 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2025-11-11</span> <span title="Latest release in the app store">Updated 2026-02-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A recreation of the NDS BIOS clock screen, featuring time, date, bluetooth icon, and battery life.</p>
-</div>
-</div>
-<div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/ec086ce0bfe44c8abc0fed57" data-search-exclude><img src="../images/apps/ec086ce0bfe44c8abc0fed57.png" alt="Nearly Time" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-ec086ce0bfe44c8abc0fed57"><a href="https://apps.repebble.com/ec086ce0bfe44c8abc0fed57">Nearly Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.1</span></h2>
-<a class="app-source" href="https://github.com/lukeslp/pebble-anti-grid" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/ambient-time.html" title="More from this developer">Ambient Time</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-21</span> <span title="Latest release in the app store">Updated 2026-10-05</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
-<p class="app-desc">The hands are correct, the markers are sloppy. It&#x27;s irritating! And configurable. Configurably irritating! lukesteuber.com</p>
 </div>
 </div>
 <div class="app-card">
@@ -375,6 +364,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/59d142b6ce0146f0b3336c59" data-search-exclude><img src="../images/apps/59d142b6ce0146f0b3336c59.png" alt="Nexon" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-59d142b6ce0146f0b3336c59"><a href="https://apps.repebble.com/59d142b6ce0146f0b3336c59">Nexon</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/ProggroP/Nexon" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/kieselleger.html" title="More from this developer">Kieselleger</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-25</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Nexon is a clean analogue watchface with applied baton indices, an inner minute track and a date window at six. The dial carries the fictional maker&#x27;s mark Nexon Klarwerk. On Pebble Time 2 the…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52cb23ccb138287fc8000050" data-search-exclude><img src="../images/apps/52cb23ccb138287fc8000050.png" alt="NextTrain" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-52cb23ccb138287fc8000050"><a href="https://apps.repebble.com/52cb23ccb138287fc8000050">NextTrain</a> <span class="app-version" title="Latest version" data-search-exclude>v1</span></h2>
@@ -394,6 +394,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-14</span> <span title="Latest release in the app store">Updated 2026-10-19</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">NFL Live Scores for Pebble Stuck in a meeting? Can&#x27;t watch the game? Don&#x27;t worry - keep the score on your wrist. NFL Live Scores updates every minute straight from ESPN&#x27;s public scoreboard API, so…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/699a87eb6ebb487b866bd243" data-search-exclude><img src="../images/apps/699a87eb6ebb487b866bd243.png" alt="nfo" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-699a87eb6ebb487b866bd243"><a href="https://apps.repebble.com/699a87eb6ebb487b866bd243">nfo</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.0</span></h2>
+<a class="app-source" href="https://github.com/tylxr59/nfo" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/tylxr.html" title="More from this developer">tylxr</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">The time, in ANSI. nfo turns your Pebble Time 2 into an old warez-scene .nfo file: the hours and minutes are set in genuine ANSI fonts, stacked like a release group&#x27;s logo, with the date, battery…</p>
 </div>
 </div>
 <div class="app-card">
@@ -504,6 +515,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-11</span> <span title="Latest release in the app store">Updated 2026-11-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Step or Ded is a Pebble watchface that turns your daily steps into a virtual pet survival game. Your cat lives on your wrist — and it only survives if you keep moving. Each day, your cat reacts to…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/59de171d461a8da6ca0025f9" data-search-exclude><img src="../images/apps/59de171d461a8da6ca0025f9.png" alt="NineTime" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-59de171d461a8da6ca0025f9"><a href="https://apps.repebble.com/59de171d461a8da6ca0025f9">NineTime</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.0</span></h2>
+<a class="app-source" href="https://github.com/czandor/NineTime" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/andor-czafik.html" title="More from this developer">Andor Czafik</a> · <a href="https://forum.rebble.io/t/1479" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2017-10-11</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">⌚ NineTime is a free, customizable Pebble watchface by Andor Czafik. Its six original digital typefaces and three analog faces gave it its name. 🎨 Set colors and digital typefaces by digit, number…</p>
 </div>
 </div>
 <div class="app-card">

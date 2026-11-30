@@ -13,7 +13,7 @@ hide:
 
 # Alex Palson
 
-*1 app · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6b022e6b0b3aa90008b45971/1) · [GitHub (senorsunday)](https://github.com/senorsunday)
 

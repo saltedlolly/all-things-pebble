@@ -13,7 +13,7 @@ hide:
 
 # CATEIN
 
-*4 watchfaces and 3 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*6 watchfaces and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/catein_5451ddc920d58674e460e802) · [GitHub (CATEIN)](https://github.com/CATEIN)
 
@@ -21,19 +21,52 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/catein_5451ddc920d5
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>7</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>4</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>9</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>6</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="gbd-200-1" data-released="2026-11-22" data-updated="2026-11-22">
+<div class="app-card" data-type="watchapp" data-title="lichess tv" data-released="2026-08-12" data-updated="2026-11-29">
+<a class="app-shot" href="https://apps.repebble.com/42e5e2cf8c1e4dcdac540555" data-search-exclude><img src="../images/apps/42e5e2cf8c1e4dcdac540555.png" alt="Lichess TV" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-42e5e2cf8c1e4dcdac540555"><a href="https://apps.repebble.com/42e5e2cf8c1e4dcdac540555">Lichess TV</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/lichess-tv-for-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-12</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Watch live chess, on your wrist! Lichess TV streams a live game position to your watch as it happens: every move, both players&#x27; names, titles, and ratings, and clocks that count down in real time…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="flipper face" data-released="2026-11-28" data-updated="2026-11-29">
+<a class="app-shot" href="https://apps.repebble.com/5cab6917b6084121befaf5a6" data-search-exclude><img src="../images/apps/5cab6917b6084121befaf5a6.gif" alt="Flipper Face" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5cab6917b6084121befaf5a6"><a href="https://apps.repebble.com/5cab6917b6084121befaf5a6">Flipper Face</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/flipperface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">The Flipper Zero desktop as a Pebble watchface. Black pixels on an orange LCD, the status bar along the top, and the dolphin living its life underneath, with a big clock and the date below. - 22…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="wall clock" data-released="2026-11-28" data-updated="2026-11-28">
+<a class="app-shot" href="https://apps.repebble.com/0846838e411e4a0d8ad079d8" data-search-exclude><img src="../images/apps/0846838e411e4a0d8ad079d8.gif" alt="Wall Clock" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-0846838e411e4a0d8ad079d8"><a href="https://apps.repebble.com/0846838e411e4a0d8ad079d8">Wall Clock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/wall-clock" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">A simple metal wall clock hanging on your wrist, drawn in real 3D. Look at it from the side, from above or from below: the frame&#x27;s depth, the face set back inside it and the shadows on the wall…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="gbd-200-1" data-released="2026-11-22" data-updated="2026-11-24">
 <a class="app-shot" href="https://apps.repebble.com/127991529f7f45f1a8bccbe5" data-search-exclude><img src="../images/apps/127991529f7f45f1a8bccbe5.png" alt="GBD-200-1" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-127991529f7f45f1a8bccbe5"><a href="https://apps.repebble.com/127991529f7f45f1a8bccbe5">GBD-200-1</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-127991529f7f45f1a8bccbe5"><a href="https://apps.repebble.com/127991529f7f45f1a8bccbe5">GBD-200-1</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/CATEIN/gbd-200-1-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2</div>
 <p class="app-desc">GBD-200-1 — a G-SHOCK-style digital display, dot for dot, for Pebble Time 2 Inspired by the GBD-200&#x27;s main time screen. Every digit, letter and icon was traced dot by dot from photos of the real…</p>
 </div>
 </div>
@@ -57,17 +90,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/catein_5451ddc920d5
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-10-14</span> <span title="Latest release in the app store">Updated 2026-11-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round, Time</div>
 <p class="app-desc">The turret from Portal, on your wrist. Its eye is the clock. We’ve stuck one of those adorable little murder machines on your arm. Its big red eye is the clock. Twenty-four angry wedges, just like…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="lichess tv" data-released="2026-08-12" data-updated="2026-10-07">
-<a class="app-shot" href="https://apps.repebble.com/42e5e2cf8c1e4dcdac540555" data-search-exclude><img src="../images/apps/42e5e2cf8c1e4dcdac540555.png" alt="Lichess TV" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-42e5e2cf8c1e4dcdac540555"><a href="https://apps.repebble.com/42e5e2cf8c1e4dcdac540555">Lichess TV</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
-<a class="app-source" href="https://github.com/CATEIN/lichess-tv-for-pebble" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-12</span> <span title="Latest release in the app store">Updated 2026-10-07</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Watch live chess, on your wrist! Lichess TV streams a live game position to your watch as it happens: every move, both players&#x27; names, titles, and ratings, and clocks that count down in real time…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="one and only" data-released="2026-10-01" data-updated="2026-10-01">

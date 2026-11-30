@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*60 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*62 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -141,6 +141,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">CC0-1.0</span> <span title="First published in the app store">Released 2022-11-19</span> <span title="Latest release in the app store">Updated 2022-11-19</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Feeling bored? This little PebbleJS app uses the Bored API to suggest activities for you to do! Activities are selected based on the number of participants you choose. Created for Rebble Hackathon…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b0c0302c55c4f000acc897c" data-search-exclude><img src="../images/apps/6b0c0302c55c4f000acc897c.png" alt="Activity Reminer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b0c0302c55c4f000acc897c"><a href="https://apps.repebble.com/6b0c0302c55c4f000acc897c">Activity Reminer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<a class="app-source" href="https://github.com/s-titanium-74/pebble-activity-reminder" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/namka.html" title="More from this developer">Namka</a> · <a href="https://forum.rebble.io/t/1556" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Take movement breaks with Activity Reminder for Pebble Time 2. Start monitoring on your watch and get a vibration reminder when your Pebble Health step history shows that you haven&#x27;t moved enough…</p>
 </div>
 </div>
 <div class="app-card">
@@ -386,6 +397,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/1e486cf97e8d4072911473a1" data-search-exclude><img src="../images/apps/1e486cf97e8d4072911473a1.png" alt="Amp (unoffical)" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-1e486cf97e8d4072911473a1"><a href="https://apps.repebble.com/1e486cf97e8d4072911473a1">Amp (unoffical)</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
+<a class="app-source" href="https://github.com/numycode/amp-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/numycode.html" title="More from this developer">numycode</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Amp is an UNOFFICAL plugin + app that allows you to talk to Amp&#x27;s (ampcode.com) assistant called Puck that can control your threads, answer questions, and more on your wrist. Features: * Send…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/b0593b021ec14a9fb33207e5" data-search-exclude><img src="../images/apps/b0593b021ec14a9fb33207e5.png" alt="Anki-pebble" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-b0593b021ec14a9fb33207e5"><a href="https://apps.repebble.com/b0593b021ec14a9fb33207e5">Anki-pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
@@ -509,12 +531,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/363491e5fad345dcbc8eb552" data-search-exclude><img src="../images/apps/363491e5fad345dcbc8eb552.png" alt="AQI Monitor" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-363491e5fad345dcbc8eb552"><a href="https://apps.repebble.com/363491e5fad345dcbc8eb552">AQI Monitor</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.4</span></h2>
+<h2 class="app-name" id="app-363491e5fad345dcbc8eb552"><a href="https://apps.repebble.com/363491e5fad345dcbc8eb552">AQI Monitor</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.1</span></h2>
 <a class="app-source" href="https://github.com/Moaske/PebbleAIQmonitor" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/moaske.html" title="More from this developer">Moaske</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-31</span> <span title="Latest release in the app store">Updated 2026-08-13</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-31</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Air Quality and Pollen monitor for Pebble Time 2 (Emery) Features: 🔶 Main screen shows current PM2.5, PM10, NO2, Ozone (O3) polutant values as wel as Temperature in Celsius and UV Index for your…</p>
+<p class="app-desc">Air Quality and Pollen monitor for Pebble Time 2 (Emery) Uses my OpenMeteo plugin if installed (get it at the &#x27;website&#x27; link below or from the app&#x27;s settings) Features: 🔶 Main screen shows current…</p>
 </div>
 </div>
 <div class="app-card">

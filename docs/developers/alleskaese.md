@@ -13,7 +13,7 @@ hide:
 
 # AllesKaese
 
-*1 watchface · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alleskaese_03f3b735301f95b167b4f306) · [Codeberg (AllesKaese)](https://codeberg.org/AllesKaese)
 
@@ -21,13 +21,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alleskaese_03f3b735
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="slides of cheese" data-released="2026-09-12" data-updated="2026-09-12">
+<div class="app-card" data-type="watchface" data-title="slides of cheese" data-released="2026-09-12" data-updated="2026-11-24">
 <a class="app-shot" href="https://apps.repebble.com/386336634c1041d6967facdc" data-search-exclude><img src="../images/apps/386336634c1041d6967facdc.png" alt="Slides of Cheese" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-386336634c1041d6967facdc"><a href="https://apps.repebble.com/386336634c1041d6967facdc">Slides of Cheese</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-386336634c1041d6967facdc"><a href="https://apps.repebble.com/386336634c1041d6967facdc">Slides of Cheese</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://codeberg.org/AllesKaese/slides-of-cheese" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-12</span> <span title="Latest release in the app store">Updated 2026-09-12</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-12</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Slides of Time inspired watch-face made exactly for my use-case: An efficient watch-face without animations and less battery usage. Differences to Slides of Time - No startup animation: Getting…</p>
 </div>

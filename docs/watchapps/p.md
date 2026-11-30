@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · **P** · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*216 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*217 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -234,10 +234,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bc1c0d23d1994611bd94cbdd" data-search-exclude><img src="../images/apps/bc1c0d23d1994611bd94cbdd.png" alt="pebbenote" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bc1c0d23d1994611bd94cbdd"><a href="https://apps.repebble.com/bc1c0d23d1994611bd94cbdd">pebbenote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-bc1c0d23d1994611bd94cbdd"><a href="https://apps.repebble.com/bc1c0d23d1994611bd94cbdd">pebbenote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.1</span></h2>
 <a class="app-source" href="https://github.com/HakierGrzonzo/pebbenote" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/grzegorz-koperwas.html" title="More from this developer">Grzegorz Koperwas</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-25</span> <span title="Latest release in the app store">Updated 2026-11-10</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-25</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Dictation note app, that is a bit better thanks to LLM that organizes it into a Markdown list. You can ask it to ask sections, to always structure a note in some way, or to revert edits. You can…</p>
 </div>
@@ -881,6 +881,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/17029805a6d84b6295f32a36" data-search-exclude><img src="../images/apps/17029805a6d84b6295f32a36.png" alt="PebbleKey for Volvo" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-17029805a6d84b6295f32a36"><a href="https://apps.repebble.com/17029805a6d84b6295f32a36">PebbleKey for Volvo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
+<a class="app-source" href="https://github.com/alarmatwork/PebbleKey" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/alar-maerand.html" title="More from this developer">Alar Mäerand</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Control your Volvo from your wrist. Lock or unlock your car, or start the climate control, with a single long press of a button on your Pebble. No need to reach for your phone. You can also check…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d" data-search-exclude><img src="../images/apps/4ab5c72a6eb74d5581ebcf6d.gif" alt="PebbleKimai" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-4ab5c72a6eb74d5581ebcf6d"><a href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d">PebbleKimai</a> <span class="app-version" title="Latest version" data-search-exclude>v2.10.0</span></h2>
@@ -960,10 +971,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/ad4971e345854b909b73b1a9" data-search-exclude><img src="../images/apps/ad4971e345854b909b73b1a9.png" alt="PebbleNTN - Maps Nav Notification To Navigation" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-ad4971e345854b909b73b1a9"><a href="https://apps.repebble.com/ad4971e345854b909b73b1a9">PebbleNTN - Maps Nav Notification To Navigation</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.86</span></h2>
+<h2 class="app-name" id="app-ad4971e345854b909b73b1a9"><a href="https://apps.repebble.com/ad4971e345854b909b73b1a9">PebbleNTN - Maps Nav Notification To Navigation</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.88</span></h2>
 <a class="app-source" href="https://github.com/optio/PebbleNTN" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sacha.html" title="More from this developer">Sacha</a> · <a href="https://forum.rebble.io/t/1172" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-16</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-16</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Turn-by-turn directions from your phone&#x27;s navigation app, on your Pebble. PebbleNTN reads navigation notifications on your Android phone and shows the next turn, distance, street name and ETA on…</p>
 </div>
@@ -1598,10 +1609,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/789d24302fcd416ab4f68cf4" data-search-exclude><img src="../images/apps/789d24302fcd416ab4f68cf4.png" alt="PinHole" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-789d24302fcd416ab4f68cf4"><a href="https://apps.repebble.com/789d24302fcd416ab4f68cf4">PinHole</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.2</span></h2>
+<h2 class="app-name" id="app-789d24302fcd416ab4f68cf4"><a href="https://apps.repebble.com/789d24302fcd416ab4f68cf4">PinHole</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.3</span></h2>
 <a class="app-source" href="https://github.com/tylxr59/PinHole" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/tylxr.html" title="More from this developer">tylxr</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-26</span> <span title="Latest release in the app store">Updated 2026-07-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-26</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">PinHole lets you quickly check go2rtc camera snapshots from your Pebble Time 2. Use the hardware buttons to switch between up to six configured cameras, then press SELECT to refresh the current…</p>
 </div>
@@ -1609,10 +1620,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/67cd0880d2acb302d5ba8218" data-search-exclude><img src="../images/apps/67cd0880d2acb302d5ba8218.png" alt="Pinout" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-67cd0880d2acb302d5ba8218"><a href="https://apps.repebble.com/67cd0880d2acb302d5ba8218">Pinout</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
+<h2 class="app-name" id="app-67cd0880d2acb302d5ba8218"><a href="https://apps.repebble.com/67cd0880d2acb302d5ba8218">Pinout</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
 <a class="app-source" href="https://krei.lambdacreate.com/durrendal/Pinout" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/corrivatus.html" title="More from this developer">Corrivatus</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2025-03-09</span> <span title="Latest release in the app store">Updated 2025-03-09</span></div>
+<div class="app-dev">by <a href="../developers/corrivatus.html" title="More from this developer">Corrivatus</a> · <a href="https://forum.rebble.io/t/1548" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2025-03-09</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">Have you ever found yourself 30ft up a ladder tipping cables? Perhaps you just don&#x27;t remember which termination to make for an A side crossover cable? Wonder no longer, for you too can have these…</p>
 </div>
@@ -2346,12 +2357,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/914097cb3c8d4a5c8a9d198f" data-search-exclude><img src="../images/apps/914097cb3c8d4a5c8a9d198f.png" alt="PushTo Tool" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-914097cb3c8d4a5c8a9d198f"><a href="https://apps.repebble.com/914097cb3c8d4a5c8a9d198f">PushTo Tool</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.1</span></h2>
+<h2 class="app-name" id="app-914097cb3c8d4a5c8a9d198f"><a href="https://apps.repebble.com/914097cb3c8d4a5c8a9d198f">PushTo Tool</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.2</span></h2>
 <a class="app-source" href="https://github.com/ewsandor/Pebble-PushTo-Tool" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sandor-laboratories.html" title="More from this developer">Sandor Laboratories</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
-<p class="app-desc">Put a PushTo tool on your wrist for amateur astronomy. PushTo Tool provides live, high-contrast altitude and azimuth readings for locating objects with a Dobsonian telescope or another manual…</p>
+<p class="app-desc">A handy wrist-worn PushTo tool for amateur astronomy. Pebble PushTo Tool provides live, high-contrast altitude and azimuth readings to help you locate celestial objects with a Dobsonian or other…</p>
 </div>
 </div>
 <div class="app-card">

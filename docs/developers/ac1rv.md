@@ -13,7 +13,7 @@ hide:
 
 # AC1RV
 
-*4 watchfaces and 4 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*4 watchfaces and 4 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/ac1rv_6777264aa2b96c9dc917ffe3) · [GitHub (Darachnid)](https://github.com/Darachnid)
 
@@ -26,37 +26,37 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/ac1rv_6777264aa2b96
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="spider fam" data-released="2026-11-18" data-updated="2026-11-18">
-<a class="app-shot" href="https://apps.repebble.com/e186cdb5132b490f864351d1" data-search-exclude><img src="../images/apps/e186cdb5132b490f864351d1.png" alt="Spider Fam" loading="lazy"></a>
+<div class="app-card" data-type="watchface" data-title="spiders of north america" data-released="2026-11-18" data-updated="2026-11-18">
+<a class="app-shot" href="https://apps.repebble.com/e186cdb5132b490f864351d1" data-search-exclude><img src="../images/apps/e186cdb5132b490f864351d1.png" alt="Spiders of North America" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-e186cdb5132b490f864351d1"><a href="https://apps.repebble.com/e186cdb5132b490f864351d1">Spider Fam</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.3</span></h2>
+<h2 class="app-name" id="app-e186cdb5132b490f864351d1"><a href="https://apps.repebble.com/e186cdb5132b490f864351d1">Spiders of North America</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.3</span></h2>
 <a class="app-source" href="https://github.com/Darachnid/spider-fam" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-11-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Spider Fam is a field-guide watchface for Pebble Time 2: one illustration per spider family found in North America, with common and scientific names under the plate and the clock below. 71…</p>
+<p class="app-desc">Spiders of North America is a watchface that shows one new spider family each day. The watchface includes 71 spider families found in North America.</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="fresh water fishes of new england (1896)" data-released="2026-10-18" data-updated="2026-11-18">
-<a class="app-shot" href="https://apps.repebble.com/67628db68f614317b7826cb1" data-search-exclude><img src="../images/apps/67628db68f614317b7826cb1.png" alt="Fresh Water Fishes of New England (1896)" loading="lazy"></a>
+<div class="app-card" data-type="watchface" data-title="fresh water fishes of new england" data-released="2026-10-18" data-updated="2026-11-18">
+<a class="app-shot" href="https://apps.repebble.com/67628db68f614317b7826cb1" data-search-exclude><img src="../images/apps/67628db68f614317b7826cb1.png" alt="Fresh Water Fishes of New England" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-67628db68f614317b7826cb1"><a href="https://apps.repebble.com/67628db68f614317b7826cb1">Fresh Water Fishes of New England (1896)</a> <span class="app-version" title="Latest version" data-search-exclude>v0.6.1</span></h2>
+<h2 class="app-name" id="app-67628db68f614317b7826cb1"><a href="https://apps.repebble.com/67628db68f614317b7826cb1">Fresh Water Fishes of New England</a> <span class="app-version" title="Latest version" data-search-exclude>v0.6.1</span></h2>
 <a class="app-source" href="https://github.com/Darachnid/fish-of-new-england-pebble-watchface" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1552" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-18</span> <span title="Latest release in the app store">Updated 2026-11-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Fresh Water Fishes of New England (1896) A watchface featuring a different fish each day, using original public-domain illustrations from The Fresh Water Fishes of New England. Each fish is…</p>
+<p class="app-desc">Fresh Water Fishes of New England A watchface displays a new fish each day, using public-domain illustrations from The Fresh Water Fishes of New England (1896). Each fish is displayed with its…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchapp" data-title="rbn spots" data-released="2026-10-24" data-updated="2026-10-24">
-<a class="app-shot" href="https://apps.repebble.com/6b3d339514db438588a361ce" data-search-exclude><img src="../images/apps/6b3d339514db438588a361ce.png" alt="RBN Spots" loading="lazy"></a>
+<div class="app-card" data-type="watchapp" data-title="reverse beacon network" data-released="2026-10-24" data-updated="2026-10-24">
+<a class="app-shot" href="https://apps.repebble.com/6b3d339514db438588a361ce" data-search-exclude><img src="../images/apps/6b3d339514db438588a361ce.png" alt="Reverse Beacon Network" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6b3d339514db438588a361ce"><a href="https://apps.repebble.com/6b3d339514db438588a361ce">RBN Spots</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
+<h2 class="app-name" id="app-6b3d339514db438588a361ce"><a href="https://apps.repebble.com/6b3d339514db438588a361ce">Reverse Beacon Network</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
 <a class="app-source" href="https://github.com/Darachnid/rbn-spots-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-24</span> <span title="Latest release in the app store">Updated 2026-10-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">RBN Spots is a ham radio app for checking Reverse Beacon Network spots on your wrist—who heard your callsign, how strong the report was, and where the skimmer is—before or after CW, contesting…</p>
+<p class="app-desc">This app for is for checking Reverse Beacon Network spots on your wrist—who heard your callsign, how strong the report was, and where the skimmer is—before or after CW, contesting, POTA, SOTA…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="now playing art" data-released="2026-10-24" data-updated="2026-10-24">
@@ -70,15 +70,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/ac1rv_6777264aa2b96
 <p class="app-desc">Android only. Now Playing Art is a free, open-source Pebble Time 2 watchface with a small Android companion app. It shows full-screen album art from whatever is playing on your phone, plus time…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="extinct birds (1907)" data-released="2026-10-22" data-updated="2026-10-24">
-<a class="app-shot" href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105" data-search-exclude><img src="../images/apps/3a50c8d0d5444f4994cb7105.png" alt="Extinct Birds (1907)" loading="lazy"></a>
+<div class="app-card" data-type="watchface" data-title="extinct birds" data-released="2026-10-22" data-updated="2026-10-24">
+<a class="app-shot" href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105" data-search-exclude><img src="../images/apps/3a50c8d0d5444f4994cb7105.png" alt="Extinct Birds" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3a50c8d0d5444f4994cb7105"><a href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105">Extinct Birds (1907)</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
+<h2 class="app-name" id="app-3a50c8d0d5444f4994cb7105"><a href="https://apps.repebble.com/3a50c8d0d5444f4994cb7105">Extinct Birds</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
 <a class="app-source" href="https://github.com/Darachnid/extinct-birds-pebble-watchface" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1553" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-22</span> <span title="Latest release in the app store">Updated 2026-10-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">A watchface featuring a different extinct bird each day, using historical illustrations from Extinct Birds (1907). Each bird is displayed with its common and scientific names. The illustration…</p>
+<p class="app-desc">A watchface displays a new extinct bird each day, using illustrations from Extinct Birds (1907). Each bird is displayed with its common and scientific names. The illustration changes automatically…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="hf bands" data-released="2026-10-23" data-updated="2026-10-23">
@@ -111,7 +111,7 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/ac1rv_6777264aa2b96
 <div class="app-dev">App</div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-20</span> <span title="Latest release in the app store">Updated 2026-10-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Morse Bird A Free and Open Source Morse code keyer for Pebble Time 2 with an animated drinking bird. Morse Bird lets you send and decode Morse code using your Pebble Time 2&#x27;s physical buttons…</p>
+<p class="app-desc">A Free and Open Source Morse code keyer for Pebble with an animated drinking bird. Morse Bird lets you send and decode Morse code using your Pebble Time 2&#x27;s physical buttons. Features: - Paddle…</p>
 </div>
 </div>
 </div>

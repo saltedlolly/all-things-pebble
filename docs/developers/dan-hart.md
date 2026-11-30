@@ -13,19 +13,41 @@ hide:
 
 # Dan Hart
 
-*5 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*7 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/dan-hart_52fec0a4756d34a53a0004b6) · [GitHub (dan-hart)](https://github.com/dan-hart) · [GitHub (mizzoudan)](https://github.com/mizzoudan) · [Website (danhart.me)](http://danhart.me/)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/dan-hart_d49d29c0d42f77ffa65ce75d) · [GitHub (dan-hart)](https://github.com/dan-hart) · [GitHub (mizzoudan)](https://github.com/mizzoudan) · [Website (danhart.me)](http://danhart.me/)
 
 </div>
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>5</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>5</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>7</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>7</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="typedial" data-released="2026-11-25" data-updated="2026-11-25">
+<a class="app-shot" href="https://apps.repebble.com/5f7e20f1030c4970b4aef66a" data-search-exclude><img src="../images/apps/5f7e20f1030c4970b4aef66a.png" alt="TypeDial" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5f7e20f1030c4970b4aef66a"><a href="https://apps.repebble.com/5f7e20f1030c4970b4aef66a">TypeDial</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
+<a class="app-source" href="https://github.com/dan-hart/TypeDial" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-25</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">TypeDial combines analog hands with large, readable Atkinson Hyperlegible digits that follow the hour and minute hands. Customize digit placement and size, use 12- or 24-hour time, and turn…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="superlegible" data-released="2026-11-24" data-updated="2026-11-24">
+<a class="app-shot" href="https://apps.repebble.com/95524892423d4e7f95f28b15" data-search-exclude><img src="../images/apps/95524892423d4e7f95f28b15.png" alt="Superlegible" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-95524892423d4e7f95f28b15"><a href="https://apps.repebble.com/95524892423d4e7f95f28b15">Superlegible</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<a class="app-source" href="https://github.com/dan-hart/pebble-superlegible-watchface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A minimalist Pebble watchface focused on maximum readability using the Atkinson Hyperlegible font. Superlegible is open source under the GNU General Public License v3. You can use the Source Link…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="the hart" data-released="2016-01-20" data-updated="2017-03-16">
 <a class="app-shot" href="https://apps.repebble.com/569f256470f3698e29000024" data-search-exclude><img src="../images/apps/569f256470f3698e29000024.png" alt="The Hart" loading="lazy"></a>
 <div class="app-info">

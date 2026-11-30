@@ -13,7 +13,7 @@ hide:
 
 # Andreas Varotsis
 
-*1 watchface and 3 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/andreas-varotsis_021ad35e7c7a1d61ceaac484) · [GitHub (AndreasThinks)](https://github.com/AndreasThinks) · [Website (andreasthinks.github.io)](https://andreasthinks.github.io/hermes-wristbound/)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/andreas-varotsis_02
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="terminal dogma" data-released="2026-06-06" data-updated="2026-11-27">
+<a class="app-shot" href="https://apps.repebble.com/83a45005b95f438590f63b26" data-search-exclude><img src="../images/apps/83a45005b95f438590f63b26.png" alt="Terminal Dogma" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-83a45005b95f438590f63b26"><a href="https://apps.repebble.com/83a45005b95f438590f63b26">Terminal Dogma</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.23</span></h2>
+<a class="app-source" href="https://github.com/AndreasThinks/terminal-dogma" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-06</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Terminal Dogma is a NERV-inspired Pebble Time 2 (Emery) watchface with a MAGI-style HUD and live battery, phone-link, health, steps and weather status. Shake to open a three-hour heart-rate graph…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="hermes wristbound" data-released="2026-10-22" data-updated="2026-11-22">
 <a class="app-shot" href="https://apps.repebble.com/22984baa50dd4b68ba9a0945" data-search-exclude><img src="../images/apps/22984baa50dd4b68ba9a0945.png" alt="Hermes Wristbound" loading="lazy"></a>
 <div class="app-info">
@@ -46,17 +57,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/andreas-varotsis_02
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-18</span> <span title="Latest release in the app store">Updated 2026-11-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Sentinel is an experimental, on-watch wellness monitor for Pebble Time 2. Enable background monitoring once, then keep using your normal watchface. Sentinel attempts short overnight heart-rate and…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="terminal dogma" data-released="2026-06-06" data-updated="2026-10-17">
-<a class="app-shot" href="https://apps.repebble.com/83a45005b95f438590f63b26" data-search-exclude><img src="../images/apps/83a45005b95f438590f63b26.png" alt="Terminal Dogma" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-83a45005b95f438590f63b26"><a href="https://apps.repebble.com/83a45005b95f438590f63b26">Terminal Dogma</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.21</span></h2>
-<a class="app-source" href="https://github.com/AndreasThinks/terminal-dogma" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-06</span> <span title="Latest release in the app store">Updated 2026-10-17</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Terminal Dogma is a NERV-inspired Pebble Time 2 (Emery) watchface with a MAGI-style HUD and live battery, phone-link, health, steps and weather status. Shake to open a three-hour heart-rate graph…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="squire plus" data-released="2026-10-10" data-updated="2026-10-10">

@@ -13,7 +13,7 @@ hide:
 
 # Synt4x3rror
 
-*3 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/synt4x3rror_2fbbbbaba0572e11097cf198) · [GitHub (Synt4x3rror)](https://github.com/Synt4x3rror)
 

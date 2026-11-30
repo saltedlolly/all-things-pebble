@@ -13,7 +13,7 @@ hide:
 
 # Omegamoon
 
-*1 watchface · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/omegamoon_76461a8c9f6f04c090635dc7) · [GitHub (omegamoon)](https://github.com/omegamoon)
 

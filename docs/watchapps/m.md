@@ -8,16 +8,16 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*103 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*106 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/56341f9cab1061e3b700003d" data-search-exclude><img src="../images/apps/56341f9cab1061e3b700003d.gif" alt="Mad Eye Moody" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-56341f9cab1061e3b700003d"><a href="https://apps.repebble.com/56341f9cab1061e3b700003d">Mad Eye Moody</a> <span class="app-version" title="Latest version" data-search-exclude>v3.2</span></h2>
+<h2 class="app-name" id="app-56341f9cab1061e3b700003d"><a href="https://apps.repebble.com/56341f9cab1061e3b700003d">Mad Eye Moody</a> <span class="app-version" title="Latest version" data-search-exclude>v3.3</span></h2>
 <a class="app-source" href="https://github.com/SetPebble/mad-eye" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/setpebble.html" title="More from this developer">SetPebble</a> · <a href="https://forum.rebble.io/t/561" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-10-31</span> <span title="Latest release in the app store">Updated 2026-08-17</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-10-31</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">App that displays an eyeball that moves and blinks. Put it on a head strap for a fun costume prop! Top button: start animation Middle button: light on/off Bottom button: pause/resume Open Pebble…</p>
 </div>
@@ -496,6 +496,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/aaa6d001f0804661b582b085" data-search-exclude><img src="../images/apps/aaa6d001f0804661b582b085.gif" alt="Mica — AI Voice Assistant" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-aaa6d001f0804661b582b085"><a href="https://apps.repebble.com/aaa6d001f0804661b582b085">Mica — AI Voice Assistant</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.6</span></h2>
+<a class="app-source" href="https://github.com/rickyxu83/mica-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/ricky-xu.html" title="More from this developer">ricky xu</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Bring your own AI key. Replies on your wrist, in English &amp; Chinese. Mica is a voice AI assistant for Pebble Time 2. Ask by voice; the full reply is rendered on the watch, multi-turn. ARCHITECTURE…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/4e0ab343fe694b889ef1808d" data-search-exclude><img src="../images/apps/4e0ab343fe694b889ef1808d.png" alt="MIDI Recorder" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-4e0ab343fe694b889ef1808d"><a href="https://apps.repebble.com/4e0ab343fe694b889ef1808d">MIDI Recorder</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.4</span></h2>
@@ -716,6 +727,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb" data-search-exclude><img src="../images/apps/bcfb9e6ed2a648569ddc50bb.png" alt="MN Metro Bus" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-bcfb9e6ed2a648569ddc50bb"><a href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb">MN Metro Bus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<a class="app-source" href="https://github.com/drraccoony/pebbleMetro" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/drraccoon.html" title="More from this developer">DrRaccoon</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Live Metro Transit bus and train times for the Twin Cities, right on your wrist.Live Metro Transit bus and train times for the Twin Cities, right on your wrist. • Nearby: the closest stops to you…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/55f6642c701b34da31000041" data-search-exclude><img src="../images/apps/55f6642c701b34da31000041.png" alt="Mnemosyne Elixir" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-55f6642c701b34da31000041"><a href="https://apps.repebble.com/55f6642c701b34da31000041">Mnemosyne Elixir</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0</span></h2>
@@ -899,7 +921,7 @@ hide:
 <div class="app-dev">by <a href="../developers/ac1rv.html" title="More from this developer">AC1RV</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-20</span> <span title="Latest release in the app store">Updated 2026-10-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Morse Bird A Free and Open Source Morse code keyer for Pebble Time 2 with an animated drinking bird. Morse Bird lets you send and decode Morse code using your Pebble Time 2&#x27;s physical buttons…</p>
+<p class="app-desc">A Free and Open Source Morse code keyer for Pebble with an animated drinking bird. Morse Bird lets you send and decode Morse code using your Pebble Time 2&#x27;s physical buttons. Features: - Paddle…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1004,10 +1026,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/692b3821d7dcba000a809ba5" data-search-exclude><img src="../images/apps/692b3821d7dcba000a809ba5.png" alt="Muninn - Battery Wisdom" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-692b3821d7dcba000a809ba5"><a href="https://apps.repebble.com/692b3821d7dcba000a809ba5">Muninn - Battery Wisdom</a> <span class="app-version" title="Latest version" data-search-exclude>v1.52.0</span></h2>
+<h2 class="app-name" id="app-692b3821d7dcba000a809ba5"><a href="https://apps.repebble.com/692b3821d7dcba000a809ba5">Muninn - Battery Wisdom</a> <span class="app-version" title="Latest version" data-search-exclude>v1.53.0</span></h2>
 <a class="app-source" href="https://github.com/C-D-Lewis/pebble-dev" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/chris-lewis.html" title="More from this developer">Chris Lewis</a> · <a href="https://forum.rebble.io/t/83" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-11-29</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-11-29</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Muninn is an extremely lightweight battery tracking and prediction app. It uses the Wakeup API (every 6 hours) instead of the Background Worker to monitor trends and provide insight without…</p>
 </div>
@@ -1043,6 +1065,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2014-01-21</span> <span title="Latest release in the app store">Updated 2014-02-03</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Share what you are listening with the world from your wrist. Set your tweet template from the iOS app and share away! The templates can include a link from Last.FM.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/a807c41133ea48d6a109a2f7" data-search-exclude><img src="../images/apps/a807c41133ea48d6a109a2f7.png" alt="Music+" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a807c41133ea48d6a109a2f7"><a href="https://apps.repebble.com/a807c41133ea48d6a109a2f7">Music+</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://gitlab.com/freecrtstream/music-plus" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/freecrt.html" title="More from this developer">FreeCRT</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
+<p class="app-desc">Your music, on your wrist, looking good. Music+ shows what&#x27;s playing on your phone and paints the whole screen to match the album art. Every song gets its own look. Works with anything that plays…</p>
 </div>
 </div>
 <div class="app-card">

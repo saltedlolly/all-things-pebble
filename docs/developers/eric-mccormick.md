@@ -13,7 +13,7 @@ hide:
 
 # Eric McCormick
 
-*1 watchface and 6 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*1 watchface and 6 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-mccormick_7c70eafc41fc666a529a8f07) · [GitHub (ericlmccormick)](https://github.com/ericlmccormick) · [Website (ko-fi.com)](https://ko-fi.com/ericmccormick)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-mccormick_7c70
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="timeline wx" data-released="2026-05-05" data-updated="2026-11-24">
+<a class="app-shot" href="https://apps.repebble.com/1149e6999c21493aa99532e7" data-search-exclude><img src="../images/apps/1149e6999c21493aa99532e7.png" alt="Timeline WX" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-1149e6999c21493aa99532e7"><a href="https://apps.repebble.com/1149e6999c21493aa99532e7">Timeline WX</a> <span class="app-version" title="Latest version" data-search-exclude>v2.8.0</span></h2>
+<a class="app-source" href="https://github.com/ericlmccormick/Pebble-Timeline-WX" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-05-05</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Your next 48 hours, visualized. Built specifically to push the limits of the Pebble Time 2&#x27;s high-resolution display. Whether you&#x27;re coordinating a Scout campout, dialing in your morning commute…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="wisp -wrist intelligence &amp; speech portal" data-released="2026-05-22" data-updated="2026-11-22">
 <a class="app-shot" href="https://apps.repebble.com/cc4b971bf63c427d8870e526" data-search-exclude><img src="../images/apps/cc4b971bf63c427d8870e526.png" alt="WISP -Wrist Intelligence &amp; Speech Portal" loading="lazy"></a>
 <div class="app-info">
@@ -46,17 +57,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-mccormick_7c70
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-05-17</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">VitalGauge — Your Body&#x27;s Dashboard for Pebble Time 2 Use touch or the Up, Down, and Select buttons to open dashboard cards. Stress scans skip an estimate if the heart-rate samples are too sparse…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="timeline wx" data-released="2026-05-05" data-updated="2026-11-22">
-<a class="app-shot" href="https://apps.repebble.com/1149e6999c21493aa99532e7" data-search-exclude><img src="../images/apps/1149e6999c21493aa99532e7.png" alt="Timeline WX" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-1149e6999c21493aa99532e7"><a href="https://apps.repebble.com/1149e6999c21493aa99532e7">Timeline WX</a> <span class="app-version" title="Latest version" data-search-exclude>v2.7.0</span></h2>
-<a class="app-source" href="https://github.com/ericlmccormick/Pebble-Timeline-WX" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-05-05</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Your next 48 hours, visualized. Built specifically to push the limits of the Pebble Time 2&#x27;s high-resolution display. Whether you&#x27;re coordinating a Scout campout, dialing in your morning commute…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="next up agenda" data-released="2026-11-06" data-updated="2026-11-22">

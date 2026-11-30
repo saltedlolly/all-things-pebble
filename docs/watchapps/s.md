@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*164 apps · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*166 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -36,10 +36,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/40ec229ff6dc4188841a514f" data-search-exclude><img src="../images/apps/40ec229ff6dc4188841a514f.png" alt="Sae Weather Graph" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-40ec229ff6dc4188841a514f"><a href="https://apps.repebble.com/40ec229ff6dc4188841a514f">Sae Weather Graph</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-40ec229ff6dc4188841a514f"><a href="https://apps.repebble.com/40ec229ff6dc4188841a514f">Sae Weather Graph</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
 <a class="app-source" href="https://github.com/truhanen/pebble-sae-weather-graph" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/tuukka-ruhanen.html" title="More from this developer">Tuukka Ruhanen</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-24</span> <span title="Latest release in the app store">Updated 2026-09-02</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-24</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Highly informative weather forecast graph for Pebble Time 2. The only weather app you&#x27;ll ever need! Sää [ˈs̠æː] is Finnish for weather. Sae is Finnish for rain. The app works globally. The graphs…</p>
 </div>
@@ -135,10 +135,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/938ab8920dc84e6ca776a751" data-search-exclude><img src="../images/apps/938ab8920dc84e6ca776a751.png" alt="Scalemates" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-938ab8920dc84e6ca776a751"><a href="https://apps.repebble.com/938ab8920dc84e6ca776a751">Scalemates</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.5</span></h2>
+<h2 class="app-name" id="app-938ab8920dc84e6ca776a751"><a href="https://apps.repebble.com/938ab8920dc84e6ca776a751">Scalemates</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.6</span></h2>
 <a class="app-source" href="https://github.com/Moaske/PebbleScalemates" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/moaske.html" title="More from this developer">Moaske</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-05</span> <span title="Latest release in the app store">Updated 2026-09-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-05</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Scalemates profile viewer for having your Stash and Wishlist lists at hand when out and about ✈️on scalemodelling events 🛩️ or fairs. #ModelAircraft #ScaleModelling I know, pretty niche; you gotta…</p>
 </div>
@@ -476,12 +476,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/37360ca4d9764881bd1d6f4d" data-search-exclude><img src="../images/apps/37360ca4d9764881bd1d6f4d.png" alt="Signal Station" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-37360ca4d9764881bd1d6f4d"><a href="https://apps.repebble.com/37360ca4d9764881bd1d6f4d">Signal Station</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.1</span></h2>
+<h2 class="app-name" id="app-37360ca4d9764881bd1d6f4d"><a href="https://apps.repebble.com/37360ca4d9764881bd1d6f4d">Signal Station</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.2</span></h2>
 <a class="app-source" href="https://dr.eamer.dev/downloads/apps/signal-station/#source" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ambient-time.html" title="More from this developer">Ambient Time</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-09</span> <span title="Latest release in the app store">Updated 2026-10-05</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-09</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
-<p class="app-desc">EXPERMENTAL This is a signal / presence awareness system with a Pebble face serving as interface and capture tool. It also offers chat from your wrist with the language model you choose, enriched…</p>
+<p class="app-desc">EXPERIMENTAL This is a signal / presence awareness system with a Pebble face serving as interface and capture tool. It also offers chat from your wrist with the language model you choose, enriched…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1101,6 +1101,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/928caef77f4b41ba94c4e4b8" data-search-exclude><img src="../images/apps/928caef77f4b41ba94c4e4b8.png" alt="Space Trader" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-928caef77f4b41ba94c4e4b8"><a href="https://apps.repebble.com/928caef77f4b41ba94c4e4b8">Space Trader</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
+<a class="app-source" href="https://github.com/selbereth/space-trader-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/selbereth.html" title="More from this developer">selbereth</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
+<p class="app-desc">Space Trader is a menu-driven trading game. Buy low and sell high across 8 star systems and finish 100 days with the highest net worth you can. Trade 8 goods with drifting prices, upgrade through…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52d6a8c0333d76e3d000000a" data-search-exclude><img src="../images/apps/52d6a8c0333d76e3d000000a.png" alt="SpaceMerc" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-52d6a8c0333d76e3d000000a"><a href="https://apps.repebble.com/52d6a8c0333d76e3d000000a">SpaceMerc</a> <span class="app-version" title="Latest version" data-search-exclude>v1.9</span></h2>
@@ -1120,6 +1131,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2015-09-29</span> <span title="Latest release in the app store">Updated 2016-02-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">UPDATED 07 FEB 16 Splatime Monitor is a daily utility app that reports the current and upcoming maps in rotation for the Wii U game &#x27;Splatoon&#x27;. Using pebble.js and the splatoon.ink API, the app…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/14817aa6769140bda8a8f80d" data-search-exclude><img src="../images/apps/14817aa6769140bda8a8f80d.gif" alt="Spool" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-14817aa6769140bda8a8f80d"><a href="https://apps.repebble.com/14817aa6769140bda8a8f80d">Spool</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.2</span></h2>
+<a class="app-source" href="https://github.com/rootatoskr/pebble-spool" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/rootatoskr.html" title="More from this developer">rootatoskr</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-23</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Spool – a cheat sheet on your wrist. Paste any text on your phone and read it on your Pebble Time 2, without taking your phone out. Made for sneaking notes into classes and exams. - Up to 5 texts…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1301,10 +1323,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6f24d81f31bf470ba81139fc" data-search-exclude><img src="../images/apps/6f24d81f31bf470ba81139fc.png" alt="Squire" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6f24d81f31bf470ba81139fc"><a href="https://apps.repebble.com/6f24d81f31bf470ba81139fc">Squire</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.0</span></h2>
+<h2 class="app-name" id="app-6f24d81f31bf470ba81139fc"><a href="https://apps.repebble.com/6f24d81f31bf470ba81139fc">Squire</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.1</span></h2>
 <a class="app-source" href="https://github.com/jmsunseri/pebble-squire" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/justin-sunseri.html" title="More from this developer">Justin Sunseri</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-06-20</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-06-20</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Squire is that allows you to communicate with either OpenClaw or Hermes using Telegram</p>
 </div>

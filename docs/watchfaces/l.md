@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*86 watchfaces · Last updated 2026-11-23 · [About these lists](../about-app-lists.md)*
+*88 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -155,14 +155,14 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/69139dc57a004424b6109c20" data-search-exclude><img src="../images/apps/69139dc57a004424b6109c20.png" alt="LCARS Stardate" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/69139dc57a004424b6109c20" data-search-exclude><img src="../images/apps/69139dc57a004424b6109c20.gif" alt="LCARS Stardate" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69139dc57a004424b6109c20"><a href="https://apps.repebble.com/69139dc57a004424b6109c20">LCARS Stardate</a> <span class="app-version" title="Latest version" data-search-exclude>v1.16.2</span></h2>
+<h2 class="app-name" id="app-69139dc57a004424b6109c20"><a href="https://apps.repebble.com/69139dc57a004424b6109c20">LCARS Stardate</a> <span class="app-version" title="Latest version" data-search-exclude>v1.19.1</span></h2>
 <a class="app-source" href="https://github.com/AKlitbo/pebble-watchface-lcars" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/null-syntax.html" title="More from this developer">Null Syntax</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-06-15</span> <span title="Latest release in the app store">Updated 2026-11-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-06-15</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">LCARS Stardate is a Star Trek inspired LCARS digital watchface for the Pebble Time 2, with a live stardate under the clock. Pick four panels from 26 readouts, including weather, heart rate, steps…</p>
+<p class="app-desc">LCARS Stardate is a Star Trek inspired LCARS digital watchface for the Pebble Time 2, with a live stardate under the clock. Pick from four layouts, three with a mirrored version, and fill up to…</p>
 </div>
 </div>
 <div class="app-card">
@@ -496,6 +496,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/eaa62caa667041258bf67d8a" data-search-exclude><img src="../images/apps/eaa62caa667041258bf67d8a.png" alt="Limmat Weltzeit" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-eaa62caa667041258bf67d8a"><a href="https://apps.repebble.com/eaa62caa667041258bf67d8a">Limmat Weltzeit</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<a class="app-source" href="https://github.com/feiming/pebble-limmat-weltzeit" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/zyrax.html" title="More from this developer">zyrax</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-25</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time Round</div>
+<p class="app-desc">Inspired by NOMOS Zürich Worldtimer watch dials. Not affiliated with NOMOS Glashütte.</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/003f0ed2b7c84ecfa57bca1a" data-search-exclude><img src="../images/apps/003f0ed2b7c84ecfa57bca1a.png" alt="Line and Dot" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-003f0ed2b7c84ecfa57bca1a"><a href="https://apps.repebble.com/003f0ed2b7c84ecfa57bca1a">Line and Dot</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
@@ -779,6 +790,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-07</span> <span title="Latest release in the app store">Updated 2026-10-26</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
 <p class="app-desc">Lotus Breathwork Watchface encourages you to find moments of calm throughout your day by gently reminding you to breathe. Use the Pebble phone watchface settings to: • Select 15, 30, or 60 minute…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b09cb08d0da3200097e7cae" data-search-exclude><img src="../images/apps/6b09cb08d0da3200097e7cae.gif" alt="Loupe - a zoomed in watchface" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b09cb08d0da3200097e7cae"><a href="https://apps.repebble.com/6b09cb08d0da3200097e7cae">Loupe - a zoomed in watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/astosia" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1558" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-27</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Loupe shows a zoomed in close-up of a single-handed dial. Inspired by Hop Picker&#x27;s zoom watch. The hand moves across a magnified section of the dial. Complications show alongside the hand, turning…</p>
 </div>
 </div>
 <div class="app-card">
