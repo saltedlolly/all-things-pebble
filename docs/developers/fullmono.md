@@ -1,5 +1,5 @@
 ---
-title: "Midnight Oscillator"
+title: "Fullmono"
 hide:
   - toc
 ---
@@ -8,24 +8,35 @@ hide:
 [← All Pebble Developers](../developers.md)
 
 <div class="dev-header" markdown>
-<img class="dev-avatar" src="https://github.com/coredevices.png?size=128" alt="" width="64" height="64" loading="lazy" onerror="this.remove()">
+<img class="dev-avatar" src="https://github.com/Fullmono.png?size=128" alt="" width="64" height="64" loading="lazy" onerror="this.remove()">
 <div class="dev-intro" markdown>
 
-# Midnight Oscillator
+# Fullmono
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/midnight-oscillator_f337572cef4e9221cecbab5c) · [GitHub (coredevices)](https://github.com/coredevices)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/fullmono_f337572cef4e9221cecbab5c) · [GitHub (coredevices)](https://github.com/coredevices) · [GitHub (Fullmono)](https://github.com/Fullmono)
 
 </div>
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>2</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>3</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="lineswatch" data-released="2026-12-07" data-updated="2026-12-07">
+<a class="app-shot" href="https://apps.repebble.com/317f1db2dbc44dc7a417790f" data-search-exclude><img src="../images/apps/317f1db2dbc44dc7a417790f.png" alt="LinesWatch" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-317f1db2dbc44dc7a417790f"><a href="https://apps.repebble.com/317f1db2dbc44dc7a417790f">LinesWatch</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.0</span></h2>
+<a class="app-source" href="https://github.com/Fullmono/pebble-LinesWatch" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">A minimalist stencil watchface: a cross splits the screen into four digits, and on every minute the lines slide in and out to reveal the new time. Inspired by the Tokyo Flash &quot;Kisai Stencil&quot;…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="compass time" data-released="2026-04-14" data-updated="2026-04-14">
 <a class="app-shot" href="https://apps.repebble.com/5f69c7104d554a09ac059281" data-search-exclude><img src="../images/apps/5f69c7104d554a09ac059281.png" alt="Compass Time" loading="lazy"></a>
 <div class="app-info">

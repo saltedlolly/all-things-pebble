@@ -13,7 +13,7 @@ hide:
 
 # Imdad Junejo
 
-*1 watchface and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/imdad-junejo_d82c99ad7e999751ace4b82d) · [GitHub (imdaddymc)](https://github.com/imdaddymc)
 
@@ -26,13 +26,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/imdad-junejo_d82c99
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="round caddie" data-released="2026-11-30" data-updated="2026-11-30">
+<div class="app-card" data-type="watchapp" data-title="round caddie" data-released="2026-11-30" data-updated="2026-12-03">
 <a class="app-shot" href="https://apps.repebble.com/c9ef57cafae2496b950b9797" data-search-exclude><img src="../images/apps/c9ef57cafae2496b950b9797.png" alt="Round Caddie" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-c9ef57cafae2496b950b9797"><a href="https://apps.repebble.com/c9ef57cafae2496b950b9797">Round Caddie</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-c9ef57cafae2496b950b9797"><a href="https://apps.repebble.com/c9ef57cafae2496b950b9797">Round Caddie</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
 <a class="app-source" href="https://github.com/imdaddymc/pebble-pilot-chrono" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
 <p class="app-desc">Golf GPS for the Pebble Round 2. Pick a nearby course and see the distance from where you stand to the front, centre and back of the green, hole by hole. - Course list from OpenStreetMap: nearby…</p>
 </div>

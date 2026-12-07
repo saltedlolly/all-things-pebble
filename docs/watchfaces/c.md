@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · **C** · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*226 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*226 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -432,11 +432,11 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/7ed76c8a20324151a9137ac5" data-search-exclude><img src="../images/apps/7ed76c8a20324151a9137ac5.gif" alt="Casita" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-7ed76c8a20324151a9137ac5"><a href="https://apps.repebble.com/7ed76c8a20324151a9137ac5">Casita</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-7ed76c8a20324151a9137ac5"><a href="https://apps.repebble.com/7ed76c8a20324151a9137ac5">Casita</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://github.com/wendevlin/pebble-casita-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/wendevlin.html" title="More from this developer">wendevlin</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-09-16</span> <span title="Latest release in the app store">Updated 2026-09-17</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-09-16</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">A cheerful Casita watchface with live badges for weather, steps, date, battery, and Home Assistant temperature — expressions change throughout the day.</p>
 </div>
 </div>
@@ -465,10 +465,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6ad361f0e4eb600009ede4a6" data-search-exclude><img src="../images/apps/6ad361f0e4eb600009ede4a6.png" alt="Casual Salaryman" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6ad361f0e4eb600009ede4a6"><a href="https://apps.repebble.com/6ad361f0e4eb600009ede4a6">Casual Salaryman</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-6ad361f0e4eb600009ede4a6"><a href="https://apps.repebble.com/6ad361f0e4eb600009ede4a6">Casual Salaryman</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
 <a class="app-source" href="https://github.com/susiteemu/pebble-casual-salaryman" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/susiteemu.html" title="More from this developer">Susiteemu</a> · <a href="https://forum.rebble.io/t/1439" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Inspired by classic Casio digital watches and Quartz by Dalpek, Casual Salaryman brings a retro LCD look to your wrist with a practical, information-packed layout. Featuring time, date, week…</p>
 </div>
@@ -1787,7 +1787,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-5f69c7104d554a09ac059281"><a href="https://apps.repebble.com/5f69c7104d554a09ac059281">Compass Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
 <a class="app-source" href="https://github.com/coredevices/pebble-watchface-agent-skill" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/midnight-oscillator.html" title="More from this developer">Midnight Oscillator</a></div>
+<div class="app-dev">by <a href="../developers/fullmono.html" title="More from this developer">Fullmono</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-14</span> <span title="Latest release in the app store">Updated 2026-04-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">A compass-themed watchface where the red hour needle points north and the white minute needle points south. Features N/S/E/W cardinal labels, classic compass bezel with tick marks, and full-screen…</p>

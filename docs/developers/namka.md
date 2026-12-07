@@ -13,7 +13,7 @@ hide:
 
 # Namka
 
-*2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/namka_6a061bb94787e50008f7f373) · [Rebble App Store](https://apps.rebble.io/en_US/developer/6a061bb94787e50008f7f373/1) · [GitHub (s-titanium-74)](https://github.com/s-titanium-74)
 
@@ -26,15 +26,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/namka_6a061bb94787e
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="activity reminer" data-released="2026-11-29" data-updated="2026-11-29">
+<div class="app-card" data-type="watchapp" data-title="activity reminer" data-released="2026-11-29" data-updated="2026-12-04">
 <a class="app-shot" href="https://apps.repebble.com/6b0c0302c55c4f000acc897c" data-search-exclude><img src="../images/apps/6b0c0302c55c4f000acc897c.png" alt="Activity Reminer" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6b0c0302c55c4f000acc897c"><a href="https://apps.repebble.com/6b0c0302c55c4f000acc897c">Activity Reminer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-6b0c0302c55c4f000acc897c"><a href="https://apps.repebble.com/6b0c0302c55c4f000acc897c">Activity Reminer</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
 <a class="app-source" href="https://github.com/s-titanium-74/pebble-activity-reminder" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/1556" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Take movement breaks with Activity Reminder for Pebble Time 2. Start monitoring on your watch and get a vibration reminder when your Pebble Health step history shows that you haven&#x27;t moved enough…</p>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Get a nudge to move when you’ve been inactive for a while. Activity Reminder checks your Pebble Health step history in the background and postpones reminders when you’ve walked enough to meet your…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="ask pebble" data-released="2026-06-09" data-updated="2026-07-20">

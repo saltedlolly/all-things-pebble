@@ -13,7 +13,7 @@ hide:
 
 # PET Projects
 
-*2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pet-projects_b0c2a2e395e950e202dc1a8d) · [GitHub (anna-filou)](https://github.com/anna-filou)
 

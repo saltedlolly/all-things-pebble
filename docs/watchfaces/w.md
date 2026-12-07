@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · **W** · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*92 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*94 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -243,6 +243,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/b5259c80dd394f1aa6fd5f1a" data-search-exclude><img src="../images/apps/b5259c80dd394f1aa6fd5f1a.png" alt="Waterline" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b5259c80dd394f1aa6fd5f1a"><a href="https://apps.repebble.com/b5259c80dd394f1aa6fd5f1a">Waterline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/ProggroP/Waterline" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/kieselleger.html" title="More from this developer">Kieselleger</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-05</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Waterline shows the hour as a number that fills the whole screen. The minutes are a water level: twelve horizontal lines split the face into 5-minute bands, and the black from the top pushes the…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/5b2bf021fbaf9ae33400044d" data-search-exclude><img src="../images/apps/5b2bf021fbaf9ae33400044d.png" alt="watsface" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-5b2bf021fbaf9ae33400044d"><a href="https://apps.rebble.io/en_US/application/5b2bf021fbaf9ae33400044d">watsface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1</span></h2>
@@ -421,11 +432,11 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/eccf1900e17147abb3f86b78" data-search-exclude><img src="../images/apps/eccf1900e17147abb3f86b78.png" alt="Weatherline" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-eccf1900e17147abb3f86b78"><a href="https://apps.repebble.com/eccf1900e17147abb3f86b78">Weatherline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.3</span></h2>
+<h2 class="app-name" id="app-eccf1900e17147abb3f86b78"><a href="https://apps.repebble.com/eccf1900e17147abb3f86b78">Weatherline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/alechudson/weatherline" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/alec-hudson.html" title="More from this developer">Alec Hudson</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">An hour-by-hour forecast for Pebble Time 2 and Round 2. The temperature line is colored by how warm it is. The shading against yesterday shows where it will be warmer or colder, so fronts stand…</p>
 </div>
 </div>
@@ -724,6 +735,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-04-03</span> <span title="Latest release in the app store">Updated 2016-02-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">The idea here originally came from the clock widgets on many phones. Here I&#x27;ve used the &#x27;SliderLayer&#x27; library by Yuriy Galanter (http://codecorner.galanter.net/2015/03/27/sliderlayer-for-pebble/)…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/26c0a766a10c466b977bcf51" data-search-exclude><img src="../images/apps/26c0a766a10c466b977bcf51.gif" alt="Wikiface" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-26c0a766a10c466b977bcf51"><a href="https://apps.repebble.com/26c0a766a10c466b977bcf51">Wikiface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/wikiface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/catein.html" title="More from this developer">CATEIN</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-05</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Your watch as a Wikipedia article page: the header bar, the title in Wikipedia&#x27;s serif, the article&#x27;s opening paragraph and its picture, with the time tucked into a bottom corner. - A new article…</p>
 </div>
 </div>
 <div class="app-card">

@@ -13,7 +13,7 @@ hide:
 
 # Soul Reaver
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/soul-reaver_aee130a6bfe9815e977a0f84) · [GitHub (SoulReaver-SS)](https://github.com/SoulReaver-SS)
 

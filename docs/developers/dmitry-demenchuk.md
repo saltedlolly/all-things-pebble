@@ -13,7 +13,7 @@ hide:
 
 # Dmitry Demenchuk
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/dmitry-demenchuk_0f3801096b0ef6f37fa8ed87) · [GitHub (mrded)](https://github.com/mrded) · [Website (demenchuk.me)](http://demenchuk.me)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*199 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*202 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -20,6 +20,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-21</span> <span title="Latest release in the app store">Updated 2026-07-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Mimicks the M.A.D. edition 2 by MB&amp;F. Including: - Jumping hours, smooth minutes - Spinning rotator It works on my Time 2 (2026), Steel (2015), and Classic (2013)</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/b4a2940c67f44211b6df9146" data-search-exclude><img src="../images/apps/b4a2940c67f44211b6df9146.gif" alt="M3 Expressive" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b4a2940c67f44211b6df9146"><a href="https://apps.repebble.com/b4a2940c67f44211b6df9146">M3 Expressive</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/Gerjannn/m3-expressive" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/gerjan-dekker.html" title="More from this developer">Gerjan Dekker</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">M3 Expressive brings Google&#x27;s Material 3 design to your Pebble Time 2: one bold, full-screen colour card with huge, tall, condensed digits you can read at a glance. FEATURES • Giant condensed…</p>
 </div>
 </div>
 <div class="app-card">
@@ -795,10 +806,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3" data-search-exclude><img src="../images/apps/b406d87ebcd144ff9cd278a3.gif" alt="Metro WP8" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.0</span></h2>
+<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.2</span></h2>
 <a class="app-source" href="https://github.com/Moaske/PebbleMetroWP8" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/moaske.html" title="More from this developer">Moaske</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">Retro Windows Phone 8 watchface with the original Metro WP8 tiles design! 📱 5 Selectable Live Tiles! --- Supports Basalt (Time/Time Steel) and Emery (Time 2). Uses the new Plugin and Permissions…</p>
 </div>
@@ -1156,6 +1167,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/ac1778649d4a4fb0a3f81de4" data-search-exclude><img src="../images/apps/ac1778649d4a4fb0a3f81de4.png" alt="Minimal Complicated" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ac1778649d4a4fb0a3f81de4"><a href="https://apps.repebble.com/ac1778649d4a4fb0a3f81de4">Minimal Complicated</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/jamescrg/minimal-complicated-watchface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/james-craig.html" title="More from this developer">James Craig</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-04</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The time as a German sentence, with a few complications. &quot;Es ist fünf vor halb elf Uhr&quot;: the time is written out in five-minute steps, with a dot for each minute past the step, and the words slide…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/9494651f596145d78d5250dc" data-search-exclude><img src="../images/apps/9494651f596145d78d5250dc.png" alt="Minimal Weather" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-9494651f596145d78d5250dc"><a href="https://apps.repebble.com/9494651f596145d78d5250dc">Minimal Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
@@ -1356,10 +1378,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/e0270f35ea0b418589fa0866" data-search-exclude><img src="../images/apps/e0270f35ea0b418589fa0866.png" alt="mobiGlas" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-e0270f35ea0b418589fa0866"><a href="https://apps.repebble.com/e0270f35ea0b418589fa0866">mobiGlas</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.2</span></h2>
+<h2 class="app-name" id="app-e0270f35ea0b418589fa0866"><a href="https://apps.repebble.com/e0270f35ea0b418589fa0866">mobiGlas</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.6</span></h2>
 <a class="app-source" href="https://github.com/rorist/sc-mobiglas" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/rorist.html" title="More from this developer">Rorist</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-09-23</span> <span title="Latest release in the app store">Updated 2026-10-07</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-09-23</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
 <p class="app-desc">A fan-made opensource watchface inspired by Star Citizen&#x27;s holographic mobiGlas interface, a space simulation game in development ;) Time (12h/24h), live weather (temperature, conditions, wind…</p>
 </div>
@@ -1367,10 +1389,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52bb213af9846878c200015b" data-search-exclude><img src="../images/apps/52bb213af9846878c200015b.gif" alt="Modern" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.8</span></h2>
+<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.9</span></h2>
 <a class="app-source" href="https://github.com/zalewszczak/pebble-modern-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ukasz-zalewski.html" title="More from this developer">Łukasz Zalewski</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2</div>
 <p class="app-desc">NEW: Round support! Modern is back, built for another decade of pebbles. Now with latest bells and whistles: - weather info - astronomy info (moon phase, planets, meteor showers, ISS, Aurora KP…</p>
 </div>
@@ -2000,6 +2022,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-04</span> <span title="Latest release in the app store">Updated 2026-04-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Dancers on your wrist! Shake to trigger 12 cultural dances from around the world — Irish Tap, Bharatanatyam, Flamenco, Hula, Ballet, Samba, Cossack, Breakdance, Capoeira, Bhangra, Michael Jackson…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/fe03764e69654fa7a0c45d81" data-search-exclude><img src="../images/apps/fe03764e69654fa7a0c45d81.png" alt="Moving Map" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-fe03764e69654fa7a0c45d81"><a href="https://apps.repebble.com/fe03764e69654fa7a0c45d81">Moving Map</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.0</span></h2>
+<a class="app-source" href="https://github.com/ProggroP/MovingMap" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/kieselleger.html" title="More from this developer">Kieselleger</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Work in progress: Moving Map is still being developed and tested on real walks. It already works day to day, but details will change with each update. Feedback is welcome. Moving Map turns your…</p>
 </div>
 </div>
 <div class="app-card">

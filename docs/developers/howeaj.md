@@ -13,7 +13,7 @@ hide:
 
 # howeaj
 
-*3 watchfaces and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*3 watchfaces and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/howeaj_985832377863a3ae441861fe) · [GitHub (howeaj)](https://github.com/howeaj)
 
@@ -56,7 +56,7 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/howeaj_985832377863
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/849" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-04-08</span> <span title="Latest release in the app store">Updated 2026-10-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">A polished combination timer, alarm and stopwatch. Designed for quick-launch to set everyday timers/alarms for cooking, reminders and alarm clocks. Packed with unique, detailed behaviour to…</p>
+<p class="app-desc">Stopwatch / Alarm / Timer combo designed for quick launch; everyday cooking, reminders and alarms. Touch controls; set with one swipe! Optional audio. Packed with unique, detailed behaviour to…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="archery" data-released="2026-04-12" data-updated="2026-04-25">

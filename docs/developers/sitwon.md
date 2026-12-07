@@ -13,7 +13,7 @@ hide:
 
 # Sitwon
 
-*5 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*5 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sitwon_39bed3062aa58b3ec9601265) · [GitHub (Sitwon)](https://github.com/Sitwon)
 

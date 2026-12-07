@@ -13,7 +13,7 @@ hide:
 
 # TomBolger
 
-*6 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*6 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tombolger_0e985d2ac18230a88bcbe6b8) · [GitHub (TomBolger)](https://github.com/TomBolger)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tombolger_0e985d2ac
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="pebblegram" data-released="2026-04-29" data-updated="2026-12-03">
+<a class="app-shot" href="https://apps.repebble.com/3f9cfd3aefd84e59a0128849" data-search-exclude><img src="../images/apps/3f9cfd3aefd84e59a0128849.png" alt="Pebblegram" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-3f9cfd3aefd84e59a0128849"><a href="https://apps.repebble.com/3f9cfd3aefd84e59a0128849">Pebblegram</a> <span class="app-version" title="Latest version" data-search-exclude>v3.9.0</span></h2>
+<a class="app-source" href="https://github.com/TomBolger/Pebblegram" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App · <a href="https://forum.rebble.io/t/925" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-29</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time</div>
+<p class="app-desc">A Telegram client for Pebble. New release does not require a companion app or a service running anywhere. Everything is kept securely in your phone. Works for Android and probably iOS, but I…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="notification sync" data-released="2026-10-07" data-updated="2026-11-22">
 <a class="app-shot" href="https://apps.repebble.com/f93c30c5c5f544db8caee226" data-search-exclude><img src="../images/apps/f93c30c5c5f544db8caee226.png" alt="Notification Sync" loading="lazy"></a>
 <div class="app-info">
@@ -68,17 +79,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tombolger_0e985d2ac
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-11</span> <span title="Latest release in the app store">Updated 2026-11-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Lock and unlock, open the frunk and trunk, set the climate and seat heat, and check charging, all from your wrist. - Battery, range, inside temperature, and distance and direction to your car …</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="pebblegram" data-released="2026-04-29" data-updated="2026-11-12">
-<a class="app-shot" href="https://apps.repebble.com/3f9cfd3aefd84e59a0128849" data-search-exclude><img src="../images/apps/3f9cfd3aefd84e59a0128849.png" alt="Pebblegram" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-3f9cfd3aefd84e59a0128849"><a href="https://apps.repebble.com/3f9cfd3aefd84e59a0128849">Pebblegram</a> <span class="app-version" title="Latest version" data-search-exclude>v3.8.0</span></h2>
-<a class="app-source" href="https://github.com/TomBolger/Pebblegram" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App · <a href="https://forum.rebble.io/t/925" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-29</span> <span title="Latest release in the app store">Updated 2026-11-12</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time</div>
-<p class="app-desc">A Telegram client for Pebble. New release does not require a companion app or a service running anywhere. Everything is kept securely in your phone. Works for Android and probably iOS, but I…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="pixel dungeon" data-released="2026-10-14" data-updated="2026-10-17">

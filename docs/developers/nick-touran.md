@@ -13,7 +13,7 @@ hide:
 
 # Nick Touran
 
-*1 watchface and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/nick-touran_6a7749febaddf70009b25be8) · [GitHub (partofthething)](https://github.com/partofthething) · [Website (partofthething.com)](https://partofthething.com)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/nick-touran_6a7749f
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="peb1090" data-released="2026-08-15" data-updated="2026-12-07">
+<a class="app-shot" href="https://apps.repebble.com/6a80ccf8d08b360009a90351" data-search-exclude><img src="../images/apps/6a80ccf8d08b360009a90351.png" alt="Peb1090" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6a80ccf8d08b360009a90351"><a href="https://apps.repebble.com/6a80ccf8d08b360009a90351">Peb1090</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
+<a class="app-source" href="https://github.com/partofthething/peb1090" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App · <a href="https://forum.rebble.io/t/1239" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-15</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">View flight data around you from a tar1090 server. This is generally useful for people who run ADS-B receivers themselves and want to plug into their own data, though it would work with a friend&#x27;s…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="skyfield" data-released="2026-08-08" data-updated="2026-11-06">
 <a class="app-shot" href="https://apps.repebble.com/6a7767bd1772b2000916c0b7" data-search-exclude><img src="../images/apps/6a7767bd1772b2000916c0b7.png" alt="Skyfield" loading="lazy"></a>
 <div class="app-info">
@@ -35,17 +46,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/nick-touran_6a7749f
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-08-08</span> <span title="Latest release in the app store">Updated 2026-11-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Shows the sun, moon, planets, and some stars move across the sky. Also shows the solstice sun paths. Optional steps, battery, heart rate, and temperature in corners. Requires data from external…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="peb1090" data-released="2026-08-15" data-updated="2026-08-17">
-<a class="app-shot" href="https://apps.repebble.com/6a80ccf8d08b360009a90351" data-search-exclude><img src="../images/apps/6a80ccf8d08b360009a90351.png" alt="Peb1090" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6a80ccf8d08b360009a90351"><a href="https://apps.repebble.com/6a80ccf8d08b360009a90351">Peb1090</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
-<a class="app-source" href="https://github.com/partofthething/peb1090" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App · <a href="https://forum.rebble.io/t/1239" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-15</span> <span title="Latest release in the app store">Updated 2026-08-17</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">View flight data around you from a tar1090 server. This is generally useful for people who run ADS-B receivers themselves and want to plug into their own data, though it would work with a friend&#x27;s…</p>
 </div>
 </div>
 </div>

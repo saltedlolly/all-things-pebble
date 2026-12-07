@@ -13,7 +13,7 @@ hide:
 
 # astosia
 
-*25 watchfaces and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*25 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30dfc320dc60003b4) · [Rebble App Store](https://apps.rebble.io/en_US/developer/58a635d30dfc320dc60003b4/1) · [GitHub (astosia)](https://github.com/astosia) · [Website (favouritehumandesign.com)](https://favouritehumandesign.com)
 
@@ -26,6 +26,28 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="tangent" data-released="2026-08-10" data-updated="2026-12-06">
+<a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.1.0</span></h2>
+<a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="gentle wake plus - daily smart alarm clock" data-released="2026-10-04" data-updated="2026-12-06">
+<a class="app-shot" href="https://apps.repebble.com/6ac26e83b95ba200094d50e8" data-search-exclude><img src="../images/apps/6ac26e83b95ba200094d50e8.gif" alt="Gentle Wake Plus - Daily Smart Alarm Clock" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6ac26e83b95ba200094d50e8"><a href="https://apps.repebble.com/6ac26e83b95ba200094d50e8">Gentle Wake Plus - Daily Smart Alarm Clock</a> <span class="app-version" title="Latest version" data-search-exclude>v4.6.0</span></h2>
+<a class="app-source" href="https://github.com/astosia/GentleWake" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App · <a href="https://forum.rebble.io/t/1587" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-04</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Evolution of the excellent original by SeaPea software This version adds: - Native Layouts for PT2 and PR2 - Alarm Sounds for PT2 and P2Duo - multiple options including some of the system options…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="loupe - a zoomed in watchface" data-released="2026-11-27" data-updated="2026-11-30">
 <a class="app-shot" href="https://apps.repebble.com/6b09cb08d0da3200097e7cae" data-search-exclude><img src="../images/apps/6b09cb08d0da3200097e7cae.gif" alt="Loupe - a zoomed in watchface" loading="lazy"></a>
 <div class="app-info">
@@ -35,17 +57,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 <div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-27</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Loupe shows a zoomed in close-up of a single-handed dial. Inspired by Hop Picker&#x27;s zoom watch. The hand moves across a magnified section of the dial. Complications show alongside the hand, turning…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="tangent" data-released="2026-08-10" data-updated="2026-11-27">
-<a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.0.0</span></h2>
-<a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="find my iphone or android" data-released="2026-10-18" data-updated="2026-10-19">
@@ -68,17 +79,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-04</span> <span title="Latest release in the app store">Updated 2026-10-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Hybrid watchface showing both analogue &amp; digital time and Weather Features: - Tap (and tap again) to see weather, with loads of info from Open-Meteo (no API key required) or OpenWeatherMap (API…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="gentle wake plus - daily smart alarm clock" data-released="2026-10-04" data-updated="2026-10-04">
-<a class="app-shot" href="https://apps.repebble.com/6ac26e83b95ba200094d50e8" data-search-exclude><img src="../images/apps/6ac26e83b95ba200094d50e8.gif" alt="Gentle Wake Plus - Daily Smart Alarm Clock" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6ac26e83b95ba200094d50e8"><a href="https://apps.repebble.com/6ac26e83b95ba200094d50e8">Gentle Wake Plus - Daily Smart Alarm Clock</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2.0</span></h2>
-<a class="app-source" href="https://github.com/astosia/GentleWake" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-04</span> <span title="Latest release in the app store">Updated 2026-10-04</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Evolution of the excellent original by SeaPea software This version adds: - Native Layouts for PT2 and PR2 - Alarm Sounds for PT2 and P2Duo - multiple options including some of the system options…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="monolith" data-released="2026-09-18" data-updated="2026-09-21">

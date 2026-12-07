@@ -13,7 +13,7 @@ hide:
 
 # SantiagoDePolonia
 
-*2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/694e91ed658abd0009484ec1/1) · [GitHub (SantiagoDePolonia)](https://github.com/SantiagoDePolonia)
 

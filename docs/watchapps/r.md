@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · **R** · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*82 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*83 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -64,6 +64,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-09-19</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">See rain heading your way, right from your wrist. Rain Radar combines animated rain radar with a clear street map centred on your location, helping you judge where the rain is and whether it’s…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/f6f8936b747d47f0bc9a195b" data-search-exclude><img src="../images/apps/f6f8936b747d47f0bc9a195b.png" alt="Rainin" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f6f8936b747d47f0bc9a195b"><a href="https://apps.repebble.com/f6f8936b747d47f0bc9a195b">Rainin</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/SimonIlic/rainin" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/simlic.html" title="More from this developer">SimLic</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-01</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">&quot;Rain in 10 minutes.&quot; We can&#x27;t stop the rain, we can stop you from getting soaked. This app answers a simple question you have every morning: Will it rain during your commute? To do so, it shows…</p>
 </div>
 </div>
 <div class="app-card">
@@ -321,10 +332,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bca44cfa4de14135915afbec" data-search-exclude><img src="../images/apps/bca44cfa4de14135915afbec.png" alt="ResMed CPAP Stats" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bca44cfa4de14135915afbec"><a href="https://apps.repebble.com/bca44cfa4de14135915afbec">ResMed CPAP Stats</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-bca44cfa4de14135915afbec"><a href="https://apps.repebble.com/bca44cfa4de14135915afbec">ResMed CPAP Stats</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/dragid10/resmedStatsPebbleApp" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/dragid10.html" title="More from this developer">Dragid10</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-16</span> <span title="Latest release in the app store">Updated 2026-10-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-16</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">CPAP sleep stats from ResMed myAir</p>
 </div>
@@ -695,10 +706,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/c9ef57cafae2496b950b9797" data-search-exclude><img src="../images/apps/c9ef57cafae2496b950b9797.png" alt="Round Caddie" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-c9ef57cafae2496b950b9797"><a href="https://apps.repebble.com/c9ef57cafae2496b950b9797">Round Caddie</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-c9ef57cafae2496b950b9797"><a href="https://apps.repebble.com/c9ef57cafae2496b950b9797">Round Caddie</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
 <a class="app-source" href="https://github.com/imdaddymc/pebble-pilot-chrono" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/imdad-junejo.html" title="More from this developer">Imdad Junejo</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
 <p class="app-desc">Golf GPS for the Pebble Round 2. Pick a nearby course and see the distance from where you stand to the front, centre and back of the green, hole by hole. - Course list from OpenStreetMap: nearby…</p>
 </div>
@@ -849,10 +860,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/df51d55d06774252bd995f65" data-search-exclude><img src="../images/apps/df51d55d06774252bd995f65.png" alt="RunLog" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-df51d55d06774252bd995f65"><a href="https://apps.repebble.com/df51d55d06774252bd995f65">RunLog</a> <span class="app-version" title="Latest version" data-search-exclude>v4.1.0</span></h2>
+<h2 class="app-name" id="app-df51d55d06774252bd995f65"><a href="https://apps.repebble.com/df51d55d06774252bd995f65">RunLog</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2.0</span></h2>
 <a class="app-source" href="https://codeberg.org/beppi/pebble-runlog" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/beppi.html" title="More from this developer">beppi</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Record runs, walks, bike rides and hikes on Pebble Time 2 using your phone&#x27;s GPS. See distance, pace or cycling speed, ascent and heart rate on your wrist. Review routes and splits in the Pebble…</p>
 </div>

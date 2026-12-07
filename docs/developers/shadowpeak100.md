@@ -13,7 +13,7 @@ hide:
 
 # ShadowPeak100
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/shadowpeak100_97b031e54d60024a54b73e42) · [GitHub (shadowpeak100)](https://github.com/shadowpeak100)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · **Q** · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*22 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*23 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -185,6 +185,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2023-08-08</span> <span title="Latest release in the app store">Updated 2023-08-08</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A fork of the original QuickAuth app by Kevin Cooper, now with support for SHA256 codes.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/8605ab8b8d8043e6ace54155" data-search-exclude><img src="../images/apps/8605ab8b8d8043e6ace54155.png" alt="QuickBus" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-8605ab8b8d8043e6ace54155"><a href="https://apps.repebble.com/8605ab8b8d8043e6ace54155">QuickBus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.0</span></h2>
+<a class="app-source" href="https://github.com/jsrijith/quickbus" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/srijith.html" title="More from this developer">Srijith</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Singapore bus arrival times on your Pebble Time 2, in one click. Choose up to four bus stops and the buses you take from each. Open QuickBus and they&#x27;re all on screen at once, with live arrival…</p>
 </div>
 </div>
 <div class="app-card">

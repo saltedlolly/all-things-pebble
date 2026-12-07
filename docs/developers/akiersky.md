@@ -13,7 +13,7 @@ hide:
 
 # akiersky
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/akiersky_0b3d7bbff802cf2a61d04374) · [GitHub (akiersky)](https://github.com/akiersky)
 

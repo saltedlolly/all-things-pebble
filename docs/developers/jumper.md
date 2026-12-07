@@ -13,7 +13,7 @@ hide:
 
 # jumper
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6af31bc3043283000a51113e/1) · [GitHub (hrnga)](https://github.com/hrnga)
 
@@ -21,15 +21,15 @@ Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6af31bc30432830
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="train next jp" data-released="2026-11-24" data-updated="2026-11-24">
+<div class="app-card" data-type="watchapp" data-title="train next jp" data-released="2026-11-24" data-updated="2026-12-05">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/6b05bdd0566c710009b54b99" data-search-exclude><img src="../images/apps/6b05bdd0566c710009b54b99.png" alt="Train Next JP" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6b05bdd0566c710009b54b99"><a href="https://apps.rebble.io/en_US/application/6b05bdd0566c710009b54b99">Train Next JP</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.2</span></h2>
+<h2 class="app-name" id="app-6b05bdd0566c710009b54b99"><a href="https://apps.rebble.io/en_US/application/6b05bdd0566c710009b54b99">Train Next JP</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.4</span></h2>
 <a class="app-source" href="https://github.com/hrnga/pebble-train-next-jp" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/1549" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-24</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-05</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
-<p class="app-desc">See when your next train leaves, with no timetable to look up. Glance at your wrist and know exactly how many minutes until the next departure. In a hurry? Assign the app to a long-press button…</p>
+<p class="app-desc">首都圏の電車の「次の発車」を Pebble で確認できるアプリです。 登録した駅ごとに、上り・下りの次の電車まであと何分か、その次の電車、方面名（例: 新宿方面）を表示します。 駅の登録と設定はスマホの設定画面で行い、駅名の部分一致検索や地図での位置調整もできます。 日本語、英語表示は指定またはスマホ既定値で自動切り替えされます。…</p>
 </div>
 </div>
 </div>

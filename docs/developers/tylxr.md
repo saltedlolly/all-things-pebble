@@ -13,7 +13,7 @@ hide:
 
 # tylxr
 
-*1 watchface and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tylxr_733c943276de33fbfd3f2f37) · [GitHub (tylxr59)](https://github.com/tylxr59)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tylxr_733c943276de3
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="getme for pebble" data-released="2026-05-27" data-updated="2026-12-06">
+<a class="app-shot" href="https://apps.repebble.com/6f7de6d295fa464aa9bc7ab8" data-search-exclude><img src="../images/apps/6f7de6d295fa464aa9bc7ab8.png" alt="getme for Pebble" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6f7de6d295fa464aa9bc7ab8"><a href="https://apps.repebble.com/6f7de6d295fa464aa9bc7ab8">getme for Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v3.1.0</span></h2>
+<a class="app-source" href="https://github.com/tylxr59/getme-for-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-27</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Keep your self-hosted getme grocery list on your wrist. getme for Pebble brings a fast, button-first checklist experience to Pebble, backed by your own getme server. Sync your list from your…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="nfo" data-released="2026-11-28" data-updated="2026-11-29">
 <a class="app-shot" href="https://apps.repebble.com/699a87eb6ebb487b866bd243" data-search-exclude><img src="../images/apps/699a87eb6ebb487b866bd243.png" alt="nfo" loading="lazy"></a>
 <div class="app-info">
@@ -57,17 +68,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/tylxr_733c943276de3
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-26</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">PinHole lets you quickly check go2rtc camera snapshots from your Pebble Time 2. Use the hardware buttons to switch between up to six configured cameras, then press SELECT to refresh the current…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="getme for pebble" data-released="2026-05-27" data-updated="2026-11-28">
-<a class="app-shot" href="https://apps.repebble.com/6f7de6d295fa464aa9bc7ab8" data-search-exclude><img src="../images/apps/6f7de6d295fa464aa9bc7ab8.png" alt="getme for Pebble" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6f7de6d295fa464aa9bc7ab8"><a href="https://apps.repebble.com/6f7de6d295fa464aa9bc7ab8">getme for Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.1</span></h2>
-<a class="app-source" href="https://github.com/tylxr59/getme-for-pebble" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-27</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Keep your self-hosted getme grocery list on your wrist. getme for Pebble brings a fast, button-first checklist experience to Pebble, backed by your own getme server. Sync your list from your…</p>
 </div>
 </div>
 </div>

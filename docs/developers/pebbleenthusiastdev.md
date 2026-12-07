@@ -13,7 +13,7 @@ hide:
 
 # PebbleEnthusiastDev
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pebbleenthusiastdev_4d66fd894faf184b246a34e3) · [GitHub (satvikmaurya)](https://github.com/satvikmaurya)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*144 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*146 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -20,6 +20,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-02-23</span> <span title="Latest release in the app store">Updated 2014-02-23</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">This is the pebble default &quot;Just a Bit&quot; watchface modified to use truly binary bits instead of using binary bits to represent base 10 numbers.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/e1b202129ffa44e48fa796b3" data-search-exclude><img src="../images/apps/e1b202129ffa44e48fa796b3.gif" alt="A Life a Day" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-e1b202129ffa44e48fa796b3"><a href="https://apps.repebble.com/e1b202129ffa44e48fa796b3">A Life a Day</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.1</span></h2>
+<a class="app-source" href="https://github.com/JohnMetsn/a-life-a-day" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/john-metsn.html" title="More from this developer">John Metsn</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Leo is born the day you install this watchface. From then on, every day on your wrist is one year of his life. Raise your wrist and a moment of that year plays out in pixel art, right under the…</p>
 </div>
 </div>
 <div class="app-card">
@@ -344,12 +355,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/4a31883c9e5947c1ba3bd2b0" data-search-exclude><img src="../images/apps/4a31883c9e5947c1ba3bd2b0.gif" alt="Aika" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-4a31883c9e5947c1ba3bd2b0"><a href="https://apps.repebble.com/4a31883c9e5947c1ba3bd2b0">Aika</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-4a31883c9e5947c1ba3bd2b0"><a href="https://apps.repebble.com/4a31883c9e5947c1ba3bd2b0">Aika</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
 <a class="app-source" href="https://github.com/truhanen/pebble-aika-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/tuukka-ruhanen.html" title="More from this developer">Tuukka Ruhanen</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-18</span> <span title="Latest release in the app store">Updated 2026-11-07</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-18</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">A readable &amp; configurable analog watchface, with bold hands for better low-light visibility. Supports plugins! The analog hands are the biggest component at the center, with the minute hand…</p>
+<p class="app-desc">A readable and clean analog watchface, with extensive widget, plugin, &amp; alarm support. READABLE FIRST - Extremely bold analog hands, with the minute hand running past the edges of the screen, for…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1136,10 +1147,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/6abe92fb5af6a30009f371ac" data-search-exclude><img src="../images/apps/6abe92fb5af6a30009f371ac.png" alt="Arc View" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6abe92fb5af6a30009f371ac"><a href="https://apps.rebble.io/en_US/application/6abe92fb5af6a30009f371ac">Arc View</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-6abe92fb5af6a30009f371ac"><a href="https://apps.rebble.io/en_US/application/6abe92fb5af6a30009f371ac">Arc View</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/lnbot/arc-view" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/lnbot.html" title="More from this developer">lnbot</a> · <a href="https://forum.rebble.io/t/1395" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-01</span> <span title="Latest release in the app store">Updated 2026-10-01</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-01</span> <span title="Latest release in the app store">Updated 2026-12-03</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time Round</div>
 <p class="app-desc">Watchface with a minute hand and digital hour. Also features optional orbiting complications, sub-minute hand movement, and a minute tick visibility window. With the optional Android companion…</p>
 </div>
@@ -1202,10 +1213,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/72fb25c0fe5544428d71d221" data-search-exclude><img src="../images/apps/72fb25c0fe5544428d71d221.png" alt="Arcminute" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-72fb25c0fe5544428d71d221"><a href="https://apps.repebble.com/72fb25c0fe5544428d71d221">Arcminute</a> <span class="app-version" title="Latest version" data-search-exclude>v2.6.0</span></h2>
+<h2 class="app-name" id="app-72fb25c0fe5544428d71d221"><a href="https://apps.repebble.com/72fb25c0fe5544428d71d221">Arcminute</a> <span class="app-version" title="Latest version" data-search-exclude>v2.6.1</span></h2>
 <a class="app-source" href="https://github.com/arfct/arcminute-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/artifact.html" title="More from this developer">Artifact</a> · <a href="https://forum.rebble.io/t/1341" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-02-21</span> <span title="Latest release in the app store">Updated 2026-09-11</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-02-21</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Formerly Chronology. Most watch faces show twelve hours so you can find one. Arcminute shows the one it is. The dial is wider than the screen and slides past through the day, so the current hour…</p>
 </div>
@@ -1433,23 +1444,23 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/7727666da5c84c259b3a70b3" data-search-exclude><img src="../images/apps/7727666da5c84c259b3a70b3.gif" alt="At A Glance" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-7727666da5c84c259b3a70b3"><a href="https://apps.repebble.com/7727666da5c84c259b3a70b3">At A Glance</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-7727666da5c84c259b3a70b3"><a href="https://apps.repebble.com/7727666da5c84c259b3a70b3">At A Glance</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.1</span></h2>
 <a class="app-source" href="https://github.com/jhatax/at-a-glance" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/manoj-mehta.html" title="More from this developer">Manoj Mehta</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-08</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-08</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">__At A Glance__ is a Pebble watch face inspired by cockpit instrumentation. It displays information with minimal interpretation and consistent placement: time dominates, icons identify, numbers…</p>
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/08a97783ae8947b092fbecfe" data-search-exclude><img src="../images/apps/08a97783ae8947b092fbecfe.png" alt="ATC radar" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/08a97783ae8947b092fbecfe" data-search-exclude><img src="../images/apps/08a97783ae8947b092fbecfe.gif" alt="ATC radar" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-08a97783ae8947b092fbecfe"><a href="https://apps.repebble.com/08a97783ae8947b092fbecfe">ATC radar</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4</span></h2>
+<h2 class="app-name" id="app-08a97783ae8947b092fbecfe"><a href="https://apps.repebble.com/08a97783ae8947b092fbecfe">ATC radar</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
 <a class="app-source" href="https://github.com/chuckmoritzgg/pebble-atc-radar" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/wiegand.html" title="More from this developer">wiegand</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-03</span> <span title="Latest release in the app store">Updated 2026-06-27</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-03</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Clean aviation timekeeping: labeled hands represent analog time trackers. Battery, steps, and next event are flight strips and keep you heads-up. Pure radar aesthetic, zero clutter. Perfect for…</p>
+<p class="app-desc">Clean aviation timekeeping: labeled hands represent analog time trackers. Battery, Bluetooth, steps, and heartrate are framing the radar and keep you heads-up. Underneath you have a wx report and…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1549,6 +1560,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">BSD-2-Clause</span> <span title="First published in the app store">Released 2015-01-26</span> <span title="Latest release in the app store">Updated 2015-02-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">This watchface shows bluetooth icon when your phone is connected. Also current battery level is shown. Both bluetooth and battery can be disabled in the settings menu. It is possible to configure…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/dd723efcc5174832a4d1a714" data-search-exclude><img src="../images/apps/dd723efcc5174832a4d1a714.gif" alt="AUX" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-dd723efcc5174832a4d1a714"><a href="https://apps.repebble.com/dd723efcc5174832a4d1a714">AUX</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.1</span></h2>
+<a class="app-source" href="https://github.com/stefanopace/AntiGrav/tree/aux-dev" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/stefanopace01.html" title="More from this developer">stefanopace01</a> · <a href="https://forum.rebble.io/t/1586" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">AUX watchface AUX is a digital watchface built for quick glances, with big stacked hours and minutes. It is designed to make the time easier to read when you wear long sleeves, with a compact…</p>
 </div>
 </div>
 <div class="app-card">

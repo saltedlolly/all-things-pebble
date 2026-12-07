@@ -13,7 +13,7 @@ hide:
 
 # Caliperman
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/caliperman_edc38ef3250206795b2801a6) · [GitHub (ctrl-githero)](https://github.com/ctrl-githero)
 

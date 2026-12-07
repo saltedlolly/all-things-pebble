@@ -13,9 +13,9 @@ hide:
 
 # J\_B
 
-*4 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*4 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/j-b_68ecfdbe1c671100088152be) · [GitHub (JunderscoreB)](https://github.com/JunderscoreB) · [Website (community.roonlabs.com)](https://community.roonlabs.com/t/pebble-smartwatch-app-and-corresponding-roon-extension/313874)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/j-b_68ecfdbe1c671100088152be) · [GitHub (JunderscoreB)](https://github.com/JunderscoreB) · [Website (forum.repebble.com)](https://forum.repebble.com/t/release-dad-jokes-guaranteed-eye-rolls-for-your-pebble/1677)
 
 </div>
 </div>
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/j-b_68ecfdbe1c67110
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="dad jokes" data-released="2026-09-17" data-updated="2026-12-03">
+<a class="app-shot" href="https://apps.repebble.com/47158bcba0984d6ca2628543" data-search-exclude><img src="../images/apps/47158bcba0984d6ca2628543.png" alt="Dad Jokes" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-47158bcba0984d6ca2628543"><a href="https://apps.repebble.com/47158bcba0984d6ca2628543">Dad Jokes</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.3</span></h2>
+<a class="app-source" href="https://github.com/JunderscoreB/dad-jokes" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-17</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Get ready to roll your eyes and groan. Dad Jokes delivers over 1100 of the finest, most agonizingly punny dad jokes right to your wrist. Built from the ground up for the 2026 Core Devices Pebble…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="roon remote for pebble" data-released="2026-01-20" data-updated="2026-10-09">
 <a class="app-shot" href="https://apps.repebble.com/696edc515cd4fc0009ce6f5c" data-search-exclude><img src="../images/apps/696edc515cd4fc0009ce6f5c.png" alt="Roon Remote for Pebble" loading="lazy"></a>
 <div class="app-info">
@@ -35,17 +46,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/j-b_68ecfdbe1c67110
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-01-20</span> <span title="Latest release in the app store">Updated 2026-10-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Roon Remote is a Pebble app that connects seamlessly to your Roon Core, letting you manage your audiophile endpoints without ever reaching for your phone. KEY FEATURES - Complete Playback Control…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="dad jokes" data-released="2026-09-17" data-updated="2026-10-07">
-<a class="app-shot" href="https://apps.repebble.com/47158bcba0984d6ca2628543" data-search-exclude><img src="../images/apps/47158bcba0984d6ca2628543.png" alt="Dad Jokes" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-47158bcba0984d6ca2628543"><a href="https://apps.repebble.com/47158bcba0984d6ca2628543">Dad Jokes</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.1</span></h2>
-<a class="app-source" href="https://github.com/JunderscoreB/dad-jokes" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-17</span> <span title="Latest release in the app store">Updated 2026-10-07</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Get ready to roll your eyes and groan. Dad Jokes delivers over 1100 of the finest, most agonizingly punny dad jokes right to your wrist. Built from the ground up for the 2026 Core Devices Pebble…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="bac2sober" data-released="2026-08-07" data-updated="2026-10-04">

@@ -13,7 +13,7 @@ hide:
 
 # NolanFoster
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/unknown_cd49c75134a78749095da344) · [GitHub (NolanFoster)](https://github.com/NolanFoster)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*183 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*184 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -317,6 +317,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-05-29</span> <span title="Latest release in the app store">Updated 2026-07-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Simple Watchface that predicts battery life and charge time. Weather from Open-Meteo. Charge and Discharge rate estimates are saved to persistent storage, and are re-calculated based on actual…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/67423f32b19d41b7b0732c6b" data-search-exclude><img src="../images/apps/67423f32b19d41b7b0732c6b.png" alt="Bauhaus" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-67423f32b19d41b7b0732c6b"><a href="https://apps.repebble.com/67423f32b19d41b7b0732c6b">Bauhaus</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.2</span></h2>
+<a class="app-source" href="https://github.com/damosullivan/ten-forty" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/damien.html" title="More from this developer">Damien</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A quiet instrument dial for Pebble. A white dial, a thin black ring, eleven ticks and a triangle at 12, plain baton hands, and a date. Drawn entirely from vector primitives and the system font: no…</p>
 </div>
 </div>
 <div class="app-card">
@@ -927,10 +938,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5eda31d774a34edeb1c87a39" data-search-exclude><img src="../images/apps/5eda31d774a34edeb1c87a39.png" alt="BigInfo" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5eda31d774a34edeb1c87a39"><a href="https://apps.repebble.com/5eda31d774a34edeb1c87a39">BigInfo</a> <span class="app-version" title="Latest version" data-search-exclude>v2.3.1</span></h2>
+<h2 class="app-name" id="app-5eda31d774a34edeb1c87a39"><a href="https://apps.repebble.com/5eda31d774a34edeb1c87a39">BigInfo</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.0</span></h2>
 <a class="app-source" href="https://github.com/drod0258/BigInfoPebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/drod.html" title="More from this developer">drod</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-04-22</span> <span title="Latest release in the app store">Updated 2026-06-26</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-04-22</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">A simple, clean Pebble watchface with a large, easy-to-read font. Displays the essentials at a glance, all configurable so you can hide what you don&#x27;t need. Features: - Large time displayed in a…</p>
 </div>

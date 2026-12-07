@@ -13,7 +13,7 @@ hide:
 
 # Dan Hart
 
-*7 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*7 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/dan-hart_d49d29c0d42f77ffa65ce75d) · [GitHub (dan-hart)](https://github.com/dan-hart) · [GitHub (mizzoudan)](https://github.com/mizzoudan) · [Website (danhart.me)](http://danhart.me/)
 

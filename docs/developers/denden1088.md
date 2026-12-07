@@ -13,7 +13,7 @@ hide:
 
 # denden1088
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/5b400ea41c219e0001225f49/1) · [GitHub (denden1088)](https://github.com/denden1088)
 

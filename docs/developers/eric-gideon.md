@@ -13,7 +13,7 @@ hide:
 
 # Eric Gideon
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-gideon_58180d45c68d00fc6c000024) · [GitHub (egid)](https://github.com/egid)
 

@@ -13,7 +13,7 @@ hide:
 
 # awlx
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/awlx_53c8f4109fb0e121280000ed) · [GitHub (awlx)](https://github.com/awlx)
 

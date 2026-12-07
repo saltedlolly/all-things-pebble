@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · **W** · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*80 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*81 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -196,6 +196,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-28</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Track a weightlifting program for yourself and a buddy from your wrist!</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/118306d513e84941bec5a622" data-search-exclude><img src="../images/apps/118306d513e84941bec5a622.png" alt="Watchy Button Lock" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-118306d513e84941bec5a622"><a href="https://apps.repebble.com/118306d513e84941bec5a622">Watchy Button Lock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<a class="app-source" href="https://github.com/chrisdiana/pebble-watchy-button-lock" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/chris-diana.html" title="More from this developer">Chris Diana</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">A simple clock that helps prevent accidental button presses. Watchy Button Lock displays clean digital time, a compact date, and a small padlock. Ordinary Back, Up, Select, and Down presses are…</p>
 </div>
 </div>
 <div class="app-card">
@@ -487,10 +498,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf" data-search-exclude><img src="../images/apps/bef46f4d7aba46eaa0628ebf.png" alt="WindSock" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
+<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.1</span></h2>
 <a class="app-source" href="https://github.com/Moaske/PebbleWindsock" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/moaske.html" title="More from this developer">Moaske</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">WindSock is a basic location based wind Forecast app that I made mainly for my drone flying. But I&#x27;d imagine it being useful for many outdoor activities 🚁⛵😎 WATCH: 🔷 Main screen with location…</p>
 </div>
@@ -597,10 +608,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce" data-search-exclude><img src="../images/apps/c000e1fd8c424cf79ae4e8ce.png" alt="Workout Exporter" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-c000e1fd8c424cf79ae4e8ce"><a href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce">Workout Exporter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.0</span></h2>
+<h2 class="app-name" id="app-c000e1fd8c424cf79ae4e8ce"><a href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce">Workout Exporter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.0</span></h2>
 <a class="app-source" href="https://github.com/alarmatwork/pebble-workout-export" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/alar-maerand.html" title="More from this developer">Alar Mäerand</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Tool to export/sync your Pebble Workouts to https://intervals.icu and Strava * Strava now requires subscription to use API</p>
 </div>
@@ -818,7 +829,7 @@ hide:
 <a class="app-shot" href="https://apps.repebble.com/6a0e71faced0bb000943bc90" data-search-exclude><img src="../images/apps/6a0e71faced0bb000943bc90.png" alt="Wristotle" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-6a0e71faced0bb000943bc90"><a href="https://apps.repebble.com/6a0e71faced0bb000943bc90">Wristotle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
-<a class="app-source" href="https://codeberg.org/wristotle/wristotle" title="Source code" data-search-exclude>View source</a>
+<a class="app-source" href="https://codeberg.org/wristotle/wristotle-companion" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/lazydevs.html" title="More from this developer">lazydevs</a> · <a href="https://forum.rebble.io/t/990" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-05-21</span> <span title="Latest release in the app store">Updated 2026-09-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>

@@ -13,7 +13,7 @@ hide:
 
 # Anthodev
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/anthodev_80b2b96681175b0fd3ddfe88) · [GitHub (Anthodev)](https://github.com/Anthodev)
 

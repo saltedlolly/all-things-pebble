@@ -13,7 +13,7 @@ hide:
 
 # selbereth
 
-*1 watchface and 2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/selbereth_7d9d408100aab8892fcd8324) · [GitHub (selbereth)](https://github.com/selbereth)
 

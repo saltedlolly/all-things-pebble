@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · **P** · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*243 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*244 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -119,6 +119,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2015-02-14</span> <span title="Latest release in the app store">Updated 2015-02-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">A mountain inspired watchface If you want a version without the seconds animation, check out my other watchface, Panoramic lite. A beautiful (imho) and functional watchface, showing a panoramic…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/88b952f496c0410ea3f84a84" data-search-exclude><img src="../images/apps/88b952f496c0410ea3f84a84.png" alt="Papier by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-88b952f496c0410ea3f84a84"><a href="https://apps.repebble.com/88b952f496c0410ea3f84a84">Papier by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-papier" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-03</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Papier is a quiet, print-inspired watch face by Norulab. Original serif numerals sit above a fine rule, with the weekday and date below. The face follows your 12- or 24-hour setting and updates…</p>
 </div>
 </div>
 <div class="app-card">
@@ -597,10 +608,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/648bfbf405594a0b99b99445" data-search-exclude><img src="../images/apps/648bfbf405594a0b99b99445.png" alt="pebble_deck" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-648bfbf405594a0b99b99445"><a href="https://apps.repebble.com/648bfbf405594a0b99b99445">pebble_deck</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
+<h2 class="app-name" id="app-648bfbf405594a0b99b99445"><a href="https://apps.repebble.com/648bfbf405594a0b99b99445">pebble_deck</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.1</span></h2>
 <a class="app-source" href="https://github.com/Keatr0n/pebble_deck" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/keatr0n.html" title="More from this developer">Keatr0n</a> · <a href="https://forum.rebble.io/t/1193" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-28</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-28</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">pebble_deck is designed to emulate a terminal interface with 8 customizable complication slots. You can pick from any of the following: - Date - Battery - Free heap memory - Compass (only updates…</p>
 </div>
@@ -740,10 +751,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/d4255cc5bf9d4b8a9840d935" data-search-exclude><img src="../images/apps/d4255cc5bf9d4b8a9840d935.gif" alt="Pejsek a Kočička" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-d4255cc5bf9d4b8a9840d935"><a href="https://apps.repebble.com/d4255cc5bf9d4b8a9840d935">Pejsek a Kočička</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-d4255cc5bf9d4b8a9840d935"><a href="https://apps.repebble.com/d4255cc5bf9d4b8a9840d935">Pejsek a Kočička</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/JohnMetsn/pejsek-a-kocicka" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/john-metsn.html" title="More from this developer">John Metsn</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-11-18</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Pejsek a Kočička (&quot;Doggy and Kitty&quot;) are two friends from Josef Čapek&#x27;s 1929 Czech children&#x27;s book. On your wrist they live their day next to a big, bold clock. Raise your wrist and they act out…</p>
 </div>
@@ -2159,11 +2170,11 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/3084c933852242fb847cffd7" data-search-exclude><img src="../images/apps/3084c933852242fb847cffd7.gif" alt="Portal Turret" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3084c933852242fb847cffd7"><a href="https://apps.repebble.com/3084c933852242fb847cffd7">Portal Turret</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-3084c933852242fb847cffd7"><a href="https://apps.repebble.com/3084c933852242fb847cffd7">Portal Turret</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/CATEIN/portal-turret-pebble" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/catein.html" title="More from this developer">CATEIN</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-10-14</span> <span title="Latest release in the app store">Updated 2026-11-15</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round, Time</div>
+<div class="app-dev">by <a href="../developers/catein.html" title="More from this developer">CATEIN</a> · <a href="https://forum.rebble.io/t/1575" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-10-14</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Time Round, Time</div>
 <p class="app-desc">The turret from Portal, on your wrist. Its eye is the clock. We’ve stuck one of those adorable little murder machines on your arm. Its big red eye is the clock. Twenty-four angry wedges, just like…</p>
 </div>
 </div>

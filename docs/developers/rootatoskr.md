@@ -13,14 +13,30 @@ hide:
 
 # rootatoskr
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/rootatoskr_276bd734350723cfd8060775) · [GitHub (rootatoskr)](https://github.com/rootatoskr)
 
 </div>
 </div>
 
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
+</div>
+
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="tap tap timers" data-released="2026-12-05" data-updated="2026-12-05">
+<a class="app-shot" href="https://apps.repebble.com/5c217dc7fa2c408e90d66eaa" data-search-exclude><img src="../images/apps/5c217dc7fa2c408e90d66eaa.gif" alt="Tap Tap Timers" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5c217dc7fa2c408e90d66eaa"><a href="https://apps.repebble.com/5c217dc7fa2c408e90d66eaa">Tap Tap Timers</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
+<a class="app-source" href="https://github.com/rootatoskr/pebble-tap-tap-timers" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-05</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Unofficial remake of Two Tap Timers by Arney. Tap Tap Timers runs up to four countdown timers at once on your Pebble Time 2. Start one from a preset with a single press or set any time, see the…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="spool" data-released="2026-11-23" data-updated="2026-11-24">
 <a class="app-shot" href="https://apps.repebble.com/14817aa6769140bda8a8f80d" data-search-exclude><img src="../images/apps/14817aa6769140bda8a8f80d.gif" alt="Spool" loading="lazy"></a>
 <div class="app-info">

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · **P** · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*217 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*219 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -204,7 +204,7 @@ hide:
 <h2 class="app-name" id="app-6a80ccf8d08b360009a90351"><a href="https://apps.repebble.com/6a80ccf8d08b360009a90351">Peb1090</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
 <a class="app-source" href="https://github.com/partofthething/peb1090" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/nick-touran.html" title="More from this developer">Nick Touran</a> · <a href="https://forum.rebble.io/t/1239" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-15</span> <span title="Latest release in the app store">Updated 2026-08-17</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-15</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">View flight data around you from a tar1090 server. This is generally useful for people who run ADS-B receivers themselves and want to plug into their own data, though it would work with a friend&#x27;s…</p>
 </div>
@@ -234,10 +234,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bc1c0d23d1994611bd94cbdd" data-search-exclude><img src="../images/apps/bc1c0d23d1994611bd94cbdd.png" alt="pebbenote" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bc1c0d23d1994611bd94cbdd"><a href="https://apps.repebble.com/bc1c0d23d1994611bd94cbdd">pebbenote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.1</span></h2>
+<h2 class="app-name" id="app-bc1c0d23d1994611bd94cbdd"><a href="https://apps.repebble.com/bc1c0d23d1994611bd94cbdd">pebbenote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.0</span></h2>
 <a class="app-source" href="https://github.com/HakierGrzonzo/pebbenote" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/grzegorz-koperwas.html" title="More from this developer">Grzegorz Koperwas</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-25</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-25</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Dictation note app, that is a bit better thanks to LLM that organizes it into a Markdown list. You can ask it to ask sections, to always structure a note in some way, or to revert edits. You can…</p>
 </div>
@@ -584,6 +584,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/c7c35134ac804b58bd5503e0" data-search-exclude><img src="../images/apps/c7c35134ac804b58bd5503e0.png" alt="Pebble TV Remote" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c7c35134ac804b58bd5503e0"><a href="https://apps.repebble.com/c7c35134ac804b58bd5503e0">Pebble TV Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.0</span></h2>
+<a class="app-source" href="https://github.com/NicolasDaLuzDuque/shield-remote-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/nicolas-da-luz-duque.html" title="More from this developer">Nicolas da Luz Duque</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-03</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Pebble TV Remote for Pebble Time 2 Control an Android TV device from your Pebble. Play or pause the foreground Android TV app, adjust volume, mute, navigate, and launch your favorite apps…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/62304a7d2a976b000a6e73df" data-search-exclude><img src="../images/apps/62304a7d2a976b000a6e73df.png" alt="Pebble Wordle" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-62304a7d2a976b000a6e73df"><a href="https://apps.rebble.io/en_US/application/62304a7d2a976b000a6e73df">Pebble Wordle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3</span></h2>
@@ -850,10 +861,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/3f9cfd3aefd84e59a0128849" data-search-exclude><img src="../images/apps/3f9cfd3aefd84e59a0128849.png" alt="Pebblegram" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3f9cfd3aefd84e59a0128849"><a href="https://apps.repebble.com/3f9cfd3aefd84e59a0128849">Pebblegram</a> <span class="app-version" title="Latest version" data-search-exclude>v3.8.0</span></h2>
+<h2 class="app-name" id="app-3f9cfd3aefd84e59a0128849"><a href="https://apps.repebble.com/3f9cfd3aefd84e59a0128849">Pebblegram</a> <span class="app-version" title="Latest version" data-search-exclude>v3.9.0</span></h2>
 <a class="app-source" href="https://github.com/TomBolger/Pebblegram" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/tombolger.html" title="More from this developer">TomBolger</a> · <a href="https://forum.rebble.io/t/925" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-29</span> <span title="Latest release in the app store">Updated 2026-11-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-29</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time</div>
 <p class="app-desc">A Telegram client for Pebble. New release does not require a companion app or a service running anywhere. Everything is kept securely in your phone. Works for Android and probably iOS, but I…</p>
 </div>
@@ -883,10 +894,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/17029805a6d84b6295f32a36" data-search-exclude><img src="../images/apps/17029805a6d84b6295f32a36.png" alt="PebbleKey for Volvo" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-17029805a6d84b6295f32a36"><a href="https://apps.repebble.com/17029805a6d84b6295f32a36">PebbleKey for Volvo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
+<h2 class="app-name" id="app-17029805a6d84b6295f32a36"><a href="https://apps.repebble.com/17029805a6d84b6295f32a36">PebbleKey for Volvo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.4</span></h2>
 <a class="app-source" href="https://github.com/alarmatwork/PebbleKey" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/alar-maerand.html" title="More from this developer">Alar Mäerand</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Control your Volvo from your wrist. Lock or unlock your car, or start the climate control, with a single long press of a button on your Pebble. No need to reach for your phone. You can also check…</p>
 </div>
@@ -894,12 +905,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d" data-search-exclude><img src="../images/apps/4ab5c72a6eb74d5581ebcf6d.gif" alt="PebbleKimai" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-4ab5c72a6eb74d5581ebcf6d"><a href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d">PebbleKimai</a> <span class="app-version" title="Latest version" data-search-exclude>v2.10.0</span></h2>
+<h2 class="app-name" id="app-4ab5c72a6eb74d5581ebcf6d"><a href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d">PebbleKimai</a> <span class="app-version" title="Latest version" data-search-exclude>v2.11.1</span></h2>
 <a class="app-source" href="https://github.com/mrtruebeliever/PebbleKimai" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/mrtruebeliever.html" title="More from this developer">mrTrueBeliever</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-19</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-19</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Track your time in Kimai, straight from your wrist. Start, stop and switch Kimai time tracking from your Pebble. Recent activities in one press. Touch on PT2. 5 languages. PebbleKimai puts your…</p>
+<p class="app-desc">PebbleKimai puts your self-hosted Kimai time tracking on your wrist. The home screen is a card: the project you are booking on, the activity you are on, and a big ticking elapsed time — or, when…</p>
 </div>
 </div>
 <div class="app-card">
@@ -971,10 +982,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/ad4971e345854b909b73b1a9" data-search-exclude><img src="../images/apps/ad4971e345854b909b73b1a9.png" alt="PebbleNTN - Maps Nav Notification To Navigation" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-ad4971e345854b909b73b1a9"><a href="https://apps.repebble.com/ad4971e345854b909b73b1a9">PebbleNTN - Maps Nav Notification To Navigation</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.88</span></h2>
+<h2 class="app-name" id="app-ad4971e345854b909b73b1a9"><a href="https://apps.repebble.com/ad4971e345854b909b73b1a9">PebbleNTN - Maps Nav Notification To Navigation</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.89</span></h2>
 <a class="app-source" href="https://github.com/optio/PebbleNTN" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sacha.html" title="More from this developer">Sacha</a> · <a href="https://forum.rebble.io/t/1172" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-16</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-16</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Turn-by-turn directions from your phone&#x27;s navigation app, on your Pebble. PebbleNTN reads navigation notifications on your Android phone and shows the next turn, distance, street name and ETA on…</p>
 </div>
@@ -1076,6 +1087,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-16</span> <span title="Latest release in the app store">Updated 2026-10-16</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Run your Liftosaur workout from your wrist. Pebblesaur connects to Liftosaur&#x27;s REST API, so progressions, 1RMs and your next workout day update exactly as if you had used the Liftosaur app. - See…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/b5d83b70a4df457e86cfcf66" data-search-exclude><img src="../images/apps/b5d83b70a4df457e86cfcf66.png" alt="Pebblescout" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b5d83b70a4df457e86cfcf66"><a href="https://apps.repebble.com/b5d83b70a4df457e86cfcf66">Pebblescout</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
+<a class="app-source" href="https://github.com/DarynHM/Pebblescout" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/daryn.html" title="More from this developer">Daryn</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-01</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Your Nightscout glucose and loop data on Pebble, as a standalone app rather than a watchface. Uses Pebble&#x27;s new plugins to show your glucose on any watchface that supports complications.</p>
 </div>
 </div>
 <div class="app-card">
@@ -1521,12 +1543,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/a085bb50ce2e4a239f1a1870" data-search-exclude><img src="../images/apps/a085bb50ce2e4a239f1a1870.png" alt="PickItUp!" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-a085bb50ce2e4a239f1a1870"><a href="https://apps.repebble.com/a085bb50ce2e4a239f1a1870">PickItUp!</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.1</span></h2>
+<h2 class="app-name" id="app-a085bb50ce2e4a239f1a1870"><a href="https://apps.repebble.com/a085bb50ce2e4a239f1a1870">PickItUp!</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.2</span></h2>
 <a class="app-source" href="https://github.com/RealGrapie/PickItUp" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/grapie.html" title="More from this developer">Grapie</a> · <a href="https://forum.rebble.io/t/1506" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-11-16</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Your Ozon order-pickup barcode on your wrist. At an Ozon pickup point just show the watch instead of reaching for the phone. - Code 128 barcode drawn pixel-perfect for scanners, plus a QR view and…</p>
+<p class="app-desc">Your Ozon and Wildberries pickup codes on your wrist. At the pickup point just show the watch instead of reaching for the phone. - Ozon: Code 128 barcode drawn pixel-perfect for scanners, plus a…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1983,10 +2005,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/98a5501cdace41fea679452d" data-search-exclude><img src="../images/apps/98a5501cdace41fea679452d.png" alt="Polly" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-98a5501cdace41fea679452d"><a href="https://apps.repebble.com/98a5501cdace41fea679452d">Polly</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.1</span></h2>
+<h2 class="app-name" id="app-98a5501cdace41fea679452d"><a href="https://apps.repebble.com/98a5501cdace41fea679452d">Polly</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.2</span></h2>
 <a class="app-source" href="https://github.com/mrtruebeliever/Polly" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/mrtruebeliever.html" title="More from this developer">mrTrueBeliever</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-08</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-08</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Polly — your talking parrot Press SELECT, speak a sentence, and Polly repeats it out loud through your Pebble Time 2&#x27;s speaker in real, natural-sounding speech. Powered by Google Cloud…</p>
 </div>

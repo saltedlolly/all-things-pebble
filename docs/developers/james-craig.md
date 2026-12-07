@@ -13,7 +13,7 @@ hide:
 
 # James Craig
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/james-craig_de5ceb3f1b004b1688f845ff) · [GitHub (jamescrg)](https://github.com/jamescrg)
 
@@ -21,11 +21,22 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/james-craig_de5ceb3
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>2</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>3</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="minimal complicated" data-released="2026-12-04" data-updated="2026-12-04">
+<a class="app-shot" href="https://apps.repebble.com/ac1778649d4a4fb0a3f81de4" data-search-exclude><img src="../images/apps/ac1778649d4a4fb0a3f81de4.png" alt="Minimal Complicated" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ac1778649d4a4fb0a3f81de4"><a href="https://apps.repebble.com/ac1778649d4a4fb0a3f81de4">Minimal Complicated</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/jamescrg/minimal-complicated-watchface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-04</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The time as a German sentence, with a few complications. &quot;Es ist fünf vor halb elf Uhr&quot;: the time is written out in five-minute steps, with a dot for each minute past the step, and the words slide…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="sente" data-released="2026-11-26" data-updated="2026-11-29">
 <a class="app-shot" href="https://apps.repebble.com/99116c10e19c45798e63726d" data-search-exclude><img src="../images/apps/99116c10e19c45798e63726d.png" alt="Sente" loading="lazy"></a>
 <div class="app-info">

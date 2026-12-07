@@ -13,23 +13,39 @@ hide:
 
 # Quartz Calibrator
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/quartz-calibrator_e61b6517cfdf870a2e2c60cf) · [GitHub (eklimbie)](https://github.com/eklimbie)
 
 </div>
 </div>
 
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>2</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
+</div>
+
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="decitime" data-released="2026-11-21" data-updated="2026-11-21">
+<div class="app-card" data-type="watchface" data-title="decitime" data-released="2026-11-21" data-updated="2026-12-04">
 <a class="app-shot" href="https://apps.repebble.com/5ac12856fb884322b0b0600e" data-search-exclude><img src="../images/apps/5ac12856fb884322b0b0600e.png" alt="DeciTime" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5ac12856fb884322b0b0600e"><a href="https://apps.repebble.com/5ac12856fb884322b0b0600e">DeciTime</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-5ac12856fb884322b0b0600e"><a href="https://apps.repebble.com/5ac12856fb884322b0b0600e">DeciTime</a> <span class="app-version" title="Latest version" data-search-exclude>v1.9.1</span></h2>
 <a class="app-source" href="https://github.com/eklimbie/pebble-decitime" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-11-21</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-11-21</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">DeciTime tells the time the way the French Revolution tried to: 10 hours a day, 100 minutes an hour, 100 seconds a minute. Midnight is 0:00, noon is 5:00. Choose a ten-hour analog dial (round, or…</p>
+<p class="app-desc">DeciTime tells the time the way the French Revolution tried to: In Decimal Time. 10 hours a day, 100 minutes an hour, 100 seconds a minute. Midnight is 0:00, noon is 5:00. Choose a ten-hour analog…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="grosso modo" data-released="2026-12-03" data-updated="2026-12-03">
+<a class="app-shot" href="https://apps.repebble.com/5c7ebf56b9e54351b771dab0" data-search-exclude><img src="../images/apps/5c7ebf56b9e54351b771dab0.gif" alt="Grosso Modo" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5c7ebf56b9e54351b771dab0"><a href="https://apps.repebble.com/5c7ebf56b9e54351b771dab0">Grosso Modo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/eklimbie/pebble-grosso-modo" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-03</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Grosso Modo tells the time, roughly. A watch face that spells out the time the way you&#x27;d say it: “Twenty-five past eleven”, “Quarter to three”, or just “Lunch”. You choose how fuzzy it is in the…</p>
 </div>
 </div>
 </div>

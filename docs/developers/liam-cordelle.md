@@ -13,7 +13,7 @@ hide:
 
 # Liam Cordelle
 
-*6 watchfaces and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*6 watchfaces and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/liam-cordelle_e31645c88f617059803cfa71) · [GitHub (LiamCordelle)](https://github.com/LiamCordelle)
 

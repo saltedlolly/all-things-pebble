@@ -13,7 +13,7 @@ hide:
 
 # darnel
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/587ccf5b5de85099be000237/1) · [GitHub (darnel)](https://github.com/darnel)
 

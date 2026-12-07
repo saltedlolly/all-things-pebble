@@ -13,7 +13,7 @@ hide:
 
 # Alec Hudson
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alec-hudson_4462b3475108118213285c80) · [GitHub (alechudson)](https://github.com/alechudson)
 
@@ -21,30 +21,41 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alec-hudson_4462b34
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>2</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>3</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="weatherline" data-released="2026-11-17" data-updated="2026-11-28">
+<div class="app-card" data-type="watchface" data-title="horizon" data-released="2026-12-04" data-updated="2026-12-05">
+<a class="app-shot" href="https://apps.repebble.com/9729ea67e17a41d6a3628f20" data-search-exclude><img src="../images/apps/9729ea67e17a41d6a3628f20.gif" alt="Horizon" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-9729ea67e17a41d6a3628f20"><a href="https://apps.repebble.com/9729ea67e17a41d6a3628f20">Horizon</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.2</span></h2>
+<a class="app-source" href="https://github.com/alechudson/pebble-horizon" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-04</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Horizon layers the three rhythms of your day—daylight, weather, and schedule—onto a single calm horizontal timeline below the clock. Highlights: • Unified Horizon Timeline: Solar arc with past vs…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="weatherline" data-released="2026-11-17" data-updated="2026-12-04">
 <a class="app-shot" href="https://apps.repebble.com/eccf1900e17147abb3f86b78" data-search-exclude><img src="../images/apps/eccf1900e17147abb3f86b78.png" alt="Weatherline" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-eccf1900e17147abb3f86b78"><a href="https://apps.repebble.com/eccf1900e17147abb3f86b78">Weatherline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.3</span></h2>
+<h2 class="app-name" id="app-eccf1900e17147abb3f86b78"><a href="https://apps.repebble.com/eccf1900e17147abb3f86b78">Weatherline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/alechudson/weatherline" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">An hour-by-hour forecast for Pebble Time 2 and Round 2. The temperature line is colored by how warm it is. The shading against yesterday shows where it will be warmer or colder, so fronts stand…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="yearlight" data-released="2026-09-24" data-updated="2026-10-31">
+<div class="app-card" data-type="watchface" data-title="yearlight" data-released="2026-09-24" data-updated="2026-12-03">
 <a class="app-shot" href="https://apps.repebble.com/d58b889bab2c41cdb5a1b267" data-search-exclude><img src="../images/apps/d58b889bab2c41cdb5a1b267.gif" alt="Yearlight" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-d58b889bab2c41cdb5a1b267"><a href="https://apps.repebble.com/d58b889bab2c41cdb5a1b267">Yearlight</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-d58b889bab2c41cdb5a1b267"><a href="https://apps.repebble.com/d58b889bab2c41cdb5a1b267">Yearlight</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.1</span></h2>
 <a class="app-source" href="https://github.com/alechudson/yearlight" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-09-24</span> <span title="Latest release in the app store">Updated 2026-10-31</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-09-24</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Watch sunlight move across the Earth, centred on where you are. ★ A year of stars The sky around the globe fills with one star for every day of the year. On January 1st there&#x27;s a single star; by…</p>
 </div>
 </div>

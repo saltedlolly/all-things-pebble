@@ -13,7 +13,7 @@ hide:
 
 # Eddie Baker
 
-*3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eddie-baker_4ab6bb8c21d08402039dcd0b) · [GitHub (eddieatjollyroger)](https://github.com/eddieatjollyroger)
 

@@ -13,7 +13,7 @@ hide:
 
 # Aymane Taibi
 
-*2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/aymane-taibi_af735e675e10aa7cae34f6da) · [GitHub (nimda95)](https://github.com/nimda95)
 

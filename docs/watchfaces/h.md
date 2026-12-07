@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*123 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*124 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -1020,6 +1020,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-05</span> <span title="Latest release in the app store">Updated 2026-06-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">This is a fork of the TimeStyle Pebble Watchface, with a twist. The time is displayed in text, in catalan, instead of in numbers. The rest of the original features of the TimeStyle watchface are…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/9729ea67e17a41d6a3628f20" data-search-exclude><img src="../images/apps/9729ea67e17a41d6a3628f20.gif" alt="Horizon" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-9729ea67e17a41d6a3628f20"><a href="https://apps.repebble.com/9729ea67e17a41d6a3628f20">Horizon</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.2</span></h2>
+<a class="app-source" href="https://github.com/alechudson/pebble-horizon" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/alec-hudson.html" title="More from this developer">Alec Hudson</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-04</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Horizon layers the three rhythms of your day—daylight, weather, and schedule—onto a single calm horizontal timeline below the clock. Highlights: • Unified Horizon Timeline: Solar arc with past vs…</p>
 </div>
 </div>
 <div class="app-card">

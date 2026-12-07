@@ -13,7 +13,7 @@ hide:
 
 # Jackson Goode
 
-*1 watchface and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/jackson-goode_513a441c65729f2f1f3f04f2) · [GitHub (jacksongoode)](https://github.com/jacksongoode)
 

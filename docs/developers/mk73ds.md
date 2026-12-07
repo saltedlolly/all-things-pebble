@@ -13,7 +13,7 @@ hide:
 
 # MK73DS
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mk73ds_aafd215fb48d30afcabd54eb) · [GitHub (MK73DS)](https://github.com/MK73DS) · [Website (youtube.com)](https://www.youtube.com/playlist?list=PLYrPlgW_OgVk)
 
@@ -21,13 +21,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mk73ds_aafd215fb48d
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="xenoblade chronicles" data-released="2026-08-23" data-updated="2026-09-05">
+<div class="app-card" data-type="watchface" data-title="xenoblade chronicles" data-released="2026-08-23" data-updated="2026-12-06">
 <a class="app-shot" href="https://apps.repebble.com/254e66f253cd44edaf11e5d2" data-search-exclude><img src="../images/apps/254e66f253cd44edaf11e5d2.gif" alt="Xenoblade Chronicles" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-254e66f253cd44edaf11e5d2"><a href="https://apps.repebble.com/254e66f253cd44edaf11e5d2">Xenoblade Chronicles</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.3</span></h2>
+<h2 class="app-name" id="app-254e66f253cd44edaf11e5d2"><a href="https://apps.repebble.com/254e66f253cd44edaf11e5d2">Xenoblade Chronicles</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.4</span></h2>
 <a class="app-source" href="https://github.com/MK73DS/xenoblade_watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1294" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-23</span> <span title="Latest release in the app store">Updated 2026-09-05</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-23</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">~~ Xenoblade Chronicles watchface for Pebble Time 2 ~~ A Pebble watchface for the Pebble Time 2 only, featuring a beautiful theme from the video game Xenoblade Chronicles! =&gt; Features - Time and…</p>
 </div>

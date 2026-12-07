@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*80 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*80 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -113,11 +113,11 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/532616a5188442dfabba058e" data-search-exclude><img src="../images/apps/532616a5188442dfabba058e.png" alt="HA Voice Tasks" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-532616a5188442dfabba058e"><a href="https://apps.repebble.com/532616a5188442dfabba058e">HA Voice Tasks</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1</span></h2>
+<h2 class="app-name" id="app-532616a5188442dfabba058e"><a href="https://apps.repebble.com/532616a5188442dfabba058e">HA Voice Tasks</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.0</span></h2>
 <a class="app-source" href="https://github.com/julienrbrt/pebble-ha-voice-tasks" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/julienrbrt.html" title="More from this developer">julienrbrt</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-05</span> <span title="Latest release in the app store">Updated 2026-06-05</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-05</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Dictate voice notes on your Pebble and save them as tasks to Home Assistant todo lists.</p>
 </div>
 </div>
@@ -663,10 +663,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/530052d2d2454cae8ca8db79" data-search-exclude><img src="../images/apps/530052d2d2454cae8ca8db79.png" alt="Home Assistant Control Center" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-530052d2d2454cae8ca8db79"><a href="https://apps.repebble.com/530052d2d2454cae8ca8db79">Home Assistant Control Center</a> <span class="app-version" title="Latest version" data-search-exclude>v2.2.0</span></h2>
+<h2 class="app-name" id="app-530052d2d2454cae8ca8db79"><a href="https://apps.repebble.com/530052d2d2454cae8ca8db79">Home Assistant Control Center</a> <span class="app-version" title="Latest version" data-search-exclude>v2.2.1</span></h2>
 <a class="app-source" href="https://github.com/ericlmccormick/Pebble-Home-Assistant-AI" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/eric-mccormick.html" title="More from this developer">Eric McCormick</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-03</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-03</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Control your Home Assistant devices and talk to your Assist agent from your Pebble. Home Assistant Control Center was previously called Home Assistant AI. Device readings, controls, and voice…</p>
 </div>

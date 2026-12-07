@@ -13,7 +13,7 @@ hide:
 
 # Si2Po
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/si2po_60ef6482b76aea1bf2cdb804) · [GitHub (Si2Po)](https://github.com/Si2Po) · [Website (si2po.github.io)](https://si2po.github.io/einkaufsroute/)
 
@@ -21,13 +21,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/si2po_60ef6482b76ae
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="einkaufsroute" data-released="2026-11-16" data-updated="2026-11-16">
+<div class="app-card" data-type="watchapp" data-title="einkaufsroute" data-released="2026-11-16" data-updated="2026-12-07">
 <a class="app-shot" href="https://apps.repebble.com/ac30958bb7354ed089ade6d0" data-search-exclude><img src="../images/apps/ac30958bb7354ed089ade6d0.png" alt="Einkaufsroute" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-ac30958bb7354ed089ade6d0"><a href="https://apps.repebble.com/ac30958bb7354ed089ade6d0">Einkaufsroute</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.1</span></h2>
+<h2 class="app-name" id="app-ac30958bb7354ed089ade6d0"><a href="https://apps.repebble.com/ac30958bb7354ed089ade6d0">Einkaufsroute</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.2</span></h2>
 <a class="app-source" href="https://github.com/Si2Po/einkaufsroute-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-16</span> <span title="Latest release in the app store">Updated 2026-11-16</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-16</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Your shopping list, right on your wrist. This is the watch companion to Einkaufsroute (&quot;shopping route&quot;), a free shopping list app that sorts your list by category, in the order you walk through…</p>
 </div>

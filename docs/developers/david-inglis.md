@@ -13,7 +13,7 @@ hide:
 
 # David Inglis
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/david-inglis_55b155f7d534109a520000a9) · [GitHub (dainglis)](https://github.com/dainglis)
 

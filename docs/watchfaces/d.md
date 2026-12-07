@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · **D** · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*143 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*143 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -366,12 +366,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5ac12856fb884322b0b0600e" data-search-exclude><img src="../images/apps/5ac12856fb884322b0b0600e.png" alt="DeciTime" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5ac12856fb884322b0b0600e"><a href="https://apps.repebble.com/5ac12856fb884322b0b0600e">DeciTime</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-5ac12856fb884322b0b0600e"><a href="https://apps.repebble.com/5ac12856fb884322b0b0600e">DeciTime</a> <span class="app-version" title="Latest version" data-search-exclude>v1.9.1</span></h2>
 <a class="app-source" href="https://github.com/eklimbie/pebble-decitime" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/quartz-calibrator.html" title="More from this developer">Quartz Calibrator</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-11-21</span> <span title="Latest release in the app store">Updated 2026-11-21</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-11-21</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">DeciTime tells the time the way the French Revolution tried to: 10 hours a day, 100 minutes an hour, 100 seconds a minute. Midnight is 0:00, noon is 5:00. Choose a ten-hour analog dial (round, or…</p>
+<p class="app-desc">DeciTime tells the time the way the French Revolution tried to: In Decimal Time. 10 hours a day, 100 minutes an hour, 100 seconds a minute. Midnight is 0:00, noon is 5:00. Choose a ten-hour analog…</p>
 </div>
 </div>
 <div class="app-card">
@@ -432,12 +432,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6d8da4ce71164976855a854e" data-search-exclude><img src="../images/apps/6d8da4ce71164976855a854e.png" alt="Demi" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6d8da4ce71164976855a854e"><a href="https://apps.repebble.com/6d8da4ce71164976855a854e">Demi</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-6d8da4ce71164976855a854e"><a href="https://apps.repebble.com/6d8da4ce71164976855a854e">Demi</a> <span class="app-version" title="Latest version" data-search-exclude>v1.12.0</span></h2>
 <a class="app-source" href="https://github.com/mrtruebeliever/pebble-demi" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/mrtruebeliever.html" title="More from this developer">mrTrueBeliever</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-03</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-03</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
-<p class="app-desc">A vector watchface that tracks whatever matters to you. Bold vector digits with progress bars for steps, daylight, battery or your own JSON stat - plus weather, sunrise/sunset and a light theme…</p>
+<p class="app-desc">Demi is a configurable watchface for the Pebble Time 2 (also built for the Pebble Round 2 and Pebble 2 Duo), built around large anti-aliased vector digits and progress bars that stay out of the…</p>
 </div>
 </div>
 <div class="app-card">

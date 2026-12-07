@@ -13,7 +13,7 @@ hide:
 
 # Qwert Zuiopü
 
-*2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/qwert-zuiop_eae89cc7ca0f5c7682c8139c) · [GitHub (landostock)](https://github.com/landostock) · [Website (landostock.github.io)](https://landostock.github.io/brilliant-hydration/)
 

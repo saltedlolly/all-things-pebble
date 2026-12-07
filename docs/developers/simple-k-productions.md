@@ -13,7 +13,7 @@ hide:
 
 # Simple K Productions
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/simple-k-productions_52f03cfdbb34231cf3000e24) · [GitHub (pkleppner)](https://github.com/pkleppner)
 

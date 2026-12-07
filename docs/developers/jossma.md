@@ -13,7 +13,7 @@ hide:
 
 # JossMa
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/jossma_6695b8f8440dbd00082fac2d) · [GitHub (Jose-Amendola22)](https://github.com/Jose-Amendola22)
 

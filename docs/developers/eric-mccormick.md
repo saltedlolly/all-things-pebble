@@ -13,7 +13,7 @@ hide:
 
 # Eric McCormick
 
-*1 watchface and 6 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 6 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-mccormick_7c70eafc41fc666a529a8f07) · [GitHub (ericlmccormick)](https://github.com/ericlmccormick) · [Website (ko-fi.com)](https://ko-fi.com/ericmccormick)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-mccormick_7c70
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="home assistant control center" data-released="2026-11-03" data-updated="2026-12-04">
+<a class="app-shot" href="https://apps.repebble.com/530052d2d2454cae8ca8db79" data-search-exclude><img src="../images/apps/530052d2d2454cae8ca8db79.png" alt="Home Assistant Control Center" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-530052d2d2454cae8ca8db79"><a href="https://apps.repebble.com/530052d2d2454cae8ca8db79">Home Assistant Control Center</a> <span class="app-version" title="Latest version" data-search-exclude>v2.2.1</span></h2>
+<a class="app-source" href="https://github.com/ericlmccormick/Pebble-Home-Assistant-AI" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-03</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Control your Home Assistant devices and talk to your Assist agent from your Pebble. Home Assistant Control Center was previously called Home Assistant AI. Device readings, controls, and voice…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="timeline wx" data-released="2026-05-05" data-updated="2026-11-24">
 <a class="app-shot" href="https://apps.repebble.com/1149e6999c21493aa99532e7" data-search-exclude><img src="../images/apps/1149e6999c21493aa99532e7.png" alt="Timeline WX" loading="lazy"></a>
 <div class="app-info">
@@ -79,17 +90,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-mccormick_7c70
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-05-05</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A smarter Pebble watchface that brings together your health, weather, and everyday information in one customizable display. The next-event panel makes room for longer titles above the countdown…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="home assistant control center" data-released="2026-11-03" data-updated="2026-11-22">
-<a class="app-shot" href="https://apps.repebble.com/530052d2d2454cae8ca8db79" data-search-exclude><img src="../images/apps/530052d2d2454cae8ca8db79.png" alt="Home Assistant Control Center" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-530052d2d2454cae8ca8db79"><a href="https://apps.repebble.com/530052d2d2454cae8ca8db79">Home Assistant Control Center</a> <span class="app-version" title="Latest version" data-search-exclude>v2.2.0</span></h2>
-<a class="app-source" href="https://github.com/ericlmccormick/Pebble-Home-Assistant-AI" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-03</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
-<p class="app-desc">Control your Home Assistant devices and talk to your Assist agent from your Pebble. Home Assistant Control Center was previously called Home Assistant AI. Device readings, controls, and voice…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="7day ics calendar" data-released="2026-05-08" data-updated="2026-11-22">

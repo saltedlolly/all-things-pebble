@@ -13,14 +13,30 @@ hide:
 
 # Sandor Laboratories
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sandor-laboratories_7d370006cbdb31721550d79d) · [GitHub (ewsandor)](https://github.com/ewsandor)
 
 </div>
 </div>
 
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
+</div>
+
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="chess viewer" data-released="2026-12-02" data-updated="2026-12-07">
+<a class="app-shot" href="https://apps.repebble.com/22761c1c3baf472fa2b00ca0" data-search-exclude><img src="../images/apps/22761c1c3baf472fa2b00ca0.png" alt="Chess Viewer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-22761c1c3baf472fa2b00ca0"><a href="https://apps.repebble.com/22761c1c3baf472fa2b00ca0">Chess Viewer</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.0</span></h2>
+<a class="app-source" href="https://github.com/ewsandor/Pebble-Chess-Viewer" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Ponder your Chess.com daily and Lichess correspondence chess games from your watch! Connect with your account from one or both of these online chess sites and check on your game anytime…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="pushto tool" data-released="2026-11-18" data-updated="2026-11-24">
 <a class="app-shot" href="https://apps.repebble.com/914097cb3c8d4a5c8a9d198f" data-search-exclude><img src="../images/apps/914097cb3c8d4a5c8a9d198f.png" alt="PushTo Tool" loading="lazy"></a>
 <div class="app-info">

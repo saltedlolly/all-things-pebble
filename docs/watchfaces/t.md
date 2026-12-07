@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · **T** · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*268 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*269 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -135,10 +135,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.0.0</span></h2>
+<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.1.0</span></h2>
 <a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
 </div>
@@ -1807,12 +1807,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bc78f7a29a094b3fad53cc22" data-search-exclude><img src="../images/apps/bc78f7a29a094b3fad53cc22.png" alt="Timely 2" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bc78f7a29a094b3fad53cc22"><a href="https://apps.repebble.com/bc78f7a29a094b3fad53cc22">Timely 2</a> <span class="app-version" title="Latest version" data-search-exclude>v6.6</span></h2>
+<h2 class="app-name" id="app-bc78f7a29a094b3fad53cc22"><a href="https://apps.repebble.com/bc78f7a29a094b3fad53cc22">Timely 2</a> <span class="app-version" title="Latest version" data-search-exclude>v7.0</span></h2>
 <a class="app-source" href="https://github.com/Andrew129260/Timely-2" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/andrew129260.html" title="More from this developer">Andrew129260</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-01</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-06-01</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
-<p class="app-desc">I have kept the original spirit of the original with a few twists. 1.) I have added the ability to sync the phone battery life as a option. If you disable the feature, it will show the classic…</p>
+<p class="app-desc">I have kept the spirit of the original with a few twists. _____________________________________________________ 1.) Major thanks to https://github.com/blkuhr for helping with the new color themes…</p>
 </div>
 </div>
 <div class="app-card">
@@ -2135,6 +2135,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/ced42b718bcc4091916004ba" data-search-exclude><img src="../images/apps/ced42b718bcc4091916004ba.png" alt="Toddler Time" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ced42b718bcc4091916004ba"><a href="https://apps.repebble.com/ced42b718bcc4091916004ba">Toddler Time</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.2</span></h2>
+<a class="app-source" href="https://github.com/damosullivan/ten-forty" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/damien.html" title="More from this developer">Damien</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A first clock for a child. The hour is big; the minutes are a fraction, above the hour for &#x27;to&#x27; and below it for &#x27;past&#x27;. Five stages grow from half hours to five minutes, so the face moves at her…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/55f3f4b2f4177df278000075" data-search-exclude><img src="../images/apps/55f3f4b2f4177df278000075.png" alt="Todeloj" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-55f3f4b2f4177df278000075"><a href="https://apps.repebble.com/55f3f4b2f4177df278000075">Todeloj</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1</span></h2>
@@ -2357,10 +2368,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50" data-search-exclude><img src="../images/apps/3762c7ebd25c4f2e8f7dca50.png" alt="Travel Time" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3762c7ebd25c4f2e8f7dca50"><a href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50">Travel Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-3762c7ebd25c4f2e8f7dca50"><a href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50">Travel Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.2</span></h2>
 <a class="app-source" href="https://github.com/AdamBearWA/PebbleTravelTime" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/adambearwa.html" title="More from this developer">AdamBearWA</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-13</span> <span title="Latest release in the app store">Updated 2026-07-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-13</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Shows local time and heart bpm as well as the time in up to 3 other cities</p>
 </div>

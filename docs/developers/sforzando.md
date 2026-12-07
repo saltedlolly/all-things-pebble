@@ -13,7 +13,7 @@ hide:
 
 # Sforzando!
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/56c21b13919c5ae50e00001a/1) · [GitHub (rbuckbailey)](https://github.com/rbuckbailey)
 
@@ -29,7 +29,7 @@ Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/56c21b13919c5ae
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/1508" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-17</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round, Time</div>
-<p class="app-desc">Inspired by BART On Time and BART Runner, a BART tracker that does everything I need and nothing I don&#x27;t need. Maybe you need it too. Selects closest station automatically; select from the next…</p>
+<p class="app-desc">Selects closest station automatically; save your favorite routes; follow a particular train and set &quot;time to go&quot; reminders; then see when you&#x27;ll arrive, and when you&#x27;ll arrive when you miss the…</p>
 </div>
 </div>
 </div>

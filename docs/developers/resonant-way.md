@@ -13,21 +13,21 @@ hide:
 
 # Resonant Way
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
-Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/69c9e0c4e8fa2d00099b7e24/1) · [GitHub (swansky42)](https://github.com/swansky42) · [Website (resonantway.org)](https://www.resonantway.org/)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/resonant-way_b6af47b316c7e96f5b0202d7) · [GitHub (swansky42)](https://github.com/swansky42) · [Website (resonantway.org)](https://www.resonantway.org/)
 
 </div>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="lotus breathwork" data-released="2026-04-07" data-updated="2026-10-26">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/69d45f1c86d8ae0009a7174d" data-search-exclude><img src="../images/apps/69d45f1c86d8ae0009a7174d.png" alt="Lotus Breathwork" loading="lazy"></a>
+<div class="app-card" data-type="watchface" data-title="lotus breathwork" data-released="2026-12-04" data-updated="2026-12-04">
+<a class="app-shot" href="https://apps.repebble.com/86c8b975e39441779b5cf7a1" data-search-exclude><img src="../images/apps/86c8b975e39441779b5cf7a1.png" alt="Lotus Breathwork" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69d45f1c86d8ae0009a7174d"><a href="https://apps.rebble.io/en_US/application/69d45f1c86d8ae0009a7174d">Lotus Breathwork</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
+<h2 class="app-name" id="app-86c8b975e39441779b5cf7a1"><a href="https://apps.repebble.com/86c8b975e39441779b5cf7a1">Lotus Breathwork</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/swansky42/LotusWatchFace" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/840" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-07</span> <span title="Latest release in the app store">Updated 2026-10-26</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-04</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
 <p class="app-desc">Lotus Breathwork Watchface encourages you to find moments of calm throughout your day by gently reminding you to breathe. Use the Pebble phone watchface settings to: • Select 15, 30, or 60 minute…</p>
 </div>

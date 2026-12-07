@@ -13,7 +13,7 @@ hide:
 
 # Andor Czafik
 
-*4 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*4 watchfaces and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/andor-czafik_56dc8ce0c74e8e218b00001f) · [GitHub (czandor)](https://github.com/czandor) · [Website (czandor.hu)](http://czandor.hu/pebble/ninetime/)
 
@@ -21,20 +21,31 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/andor-czafik_56dc8c
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>4</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>4</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>5</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>4</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>1</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="ninetime" data-released="2017-10-11" data-updated="2026-11-30">
+<div class="app-card" data-type="watchface" data-title="ninetime" data-released="2017-10-11" data-updated="2026-12-02">
 <a class="app-shot" href="https://apps.repebble.com/59de171d461a8da6ca0025f9" data-search-exclude><img src="../images/apps/59de171d461a8da6ca0025f9.png" alt="NineTime" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-59de171d461a8da6ca0025f9"><a href="https://apps.repebble.com/59de171d461a8da6ca0025f9">NineTime</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.0</span></h2>
+<h2 class="app-name" id="app-59de171d461a8da6ca0025f9"><a href="https://apps.repebble.com/59de171d461a8da6ca0025f9">NineTime</a> <span class="app-version" title="Latest version" data-search-exclude>v3.1.0</span></h2>
 <a class="app-source" href="https://github.com/czandor/NineTime" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1479" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2017-10-11</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2017-10-11</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">⌚ NineTime is a free, customizable Pebble watchface by Andor Czafik. Its six original digital typefaces and three analog faces gave it its name. 🎨 Set colors and digital typefaces by digit, number…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="taptic time" data-released="2026-11-30" data-updated="2026-11-30">
+<a class="app-shot" href="https://apps.repebble.com/77a8f36059df42688a263242" data-search-exclude><img src="../images/apps/77a8f36059df42688a263242.gif" alt="Taptic Time" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-77a8f36059df42688a263242"><a href="https://apps.repebble.com/77a8f36059df42688a263242">Taptic Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/czandor/Taptic-Time-Watchapp-Pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">🦯 Taptic Time is made with care for blind, visually impaired, low-vision, and disabled users — and it is completely free, forever. Knowing what time it is, feeling your own heartbeat, or checking…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="programmer&#x27;s watch" data-released="2026-11-21" data-updated="2026-11-21">

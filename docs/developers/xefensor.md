@@ -13,7 +13,7 @@ hide:
 
 # xefensor
 
-*2 watchfaces and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/xefensor_d401482e372dff79d360c099) · [GitHub (xefensor)](https://github.com/xefensor) · [Website (xefensor.github.io)](https://xefensor.github.io/xoce/projects/dynamic/)
 

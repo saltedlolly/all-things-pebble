@@ -13,7 +13,7 @@ hide:
 
 # Kieselleger
 
-*32 watchfaces and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*35 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/kieselleger_56f70d3fe58879cfd4000013) · [GitHub (ProggroP)](https://github.com/ProggroP)
 
@@ -21,11 +21,44 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/kieselleger_56f70d3
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>35</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>32</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>38</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>35</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="waterline" data-released="2026-12-05" data-updated="2026-12-05">
+<a class="app-shot" href="https://apps.repebble.com/b5259c80dd394f1aa6fd5f1a" data-search-exclude><img src="../images/apps/b5259c80dd394f1aa6fd5f1a.png" alt="Waterline" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b5259c80dd394f1aa6fd5f1a"><a href="https://apps.repebble.com/b5259c80dd394f1aa6fd5f1a">Waterline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/ProggroP/Waterline" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-05</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Waterline shows the hour as a number that fills the whole screen. The minutes are a water level: twelve horizontal lines split the face into 5-minute bands, and the black from the top pushes the…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="moving map" data-released="2026-12-02" data-updated="2026-12-02">
+<a class="app-shot" href="https://apps.repebble.com/fe03764e69654fa7a0c45d81" data-search-exclude><img src="../images/apps/fe03764e69654fa7a0c45d81.png" alt="Moving Map" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-fe03764e69654fa7a0c45d81"><a href="https://apps.repebble.com/fe03764e69654fa7a0c45d81">Moving Map</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.0</span></h2>
+<a class="app-source" href="https://github.com/ProggroP/MovingMap" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Work in progress: Moving Map is still being developed and tested on real walks. It already works day to day, but details will change with each update. Feedback is welcome. Moving Map turns your…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="julia clock" data-released="2026-12-02" data-updated="2026-12-02">
+<a class="app-shot" href="https://apps.repebble.com/3547499c28cf4e469fc55b0e" data-search-exclude><img src="../images/apps/3547499c28cf4e469fc55b0e.png" alt="Julia Clock" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-3547499c28cf4e469fc55b0e"><a href="https://apps.repebble.com/3547499c28cf4e469fc55b0e">Julia Clock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/ProggroP/JuliaClock" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">The watchface draws a different Julia set for every minute. Over twelve hours the shape travels once around the Mandelbrot set and then starts again. The time sits at the top and the date at the…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="nexon" data-released="2026-11-25" data-updated="2026-11-25">
 <a class="app-shot" href="https://apps.repebble.com/59d142b6ce0146f0b3336c59" data-search-exclude><img src="../images/apps/59d142b6ce0146f0b3336c59.png" alt="Nexon" loading="lazy"></a>
 <div class="app-info">

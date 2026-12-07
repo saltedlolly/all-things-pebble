@@ -13,7 +13,7 @@ hide:
 
 # AdamBearWA
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/adambearwa_6458c140d111f6beca5eeb48) · [GitHub (AdamBearWA)](https://github.com/AdamBearWA)
 
@@ -21,13 +21,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/adambearwa_6458c140
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="travel time" data-released="2026-06-13" data-updated="2026-07-04">
+<div class="app-card" data-type="watchface" data-title="travel time" data-released="2026-06-13" data-updated="2026-12-05">
 <a class="app-shot" href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50" data-search-exclude><img src="../images/apps/3762c7ebd25c4f2e8f7dca50.png" alt="Travel Time" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3762c7ebd25c4f2e8f7dca50"><a href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50">Travel Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-3762c7ebd25c4f2e8f7dca50"><a href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50">Travel Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.2</span></h2>
 <a class="app-source" href="https://github.com/AdamBearWA/PebbleTravelTime" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-13</span> <span title="Latest release in the app store">Updated 2026-07-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-13</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Shows local time and heart bpm as well as the time in up to 3 other cities</p>
 </div>

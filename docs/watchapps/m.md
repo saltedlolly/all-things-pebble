@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*106 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*106 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -496,14 +496,14 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/aaa6d001f0804661b582b085" data-search-exclude><img src="../images/apps/aaa6d001f0804661b582b085.gif" alt="Mica — AI Voice Assistant" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/aaa6d001f0804661b582b085" data-search-exclude><img src="../images/apps/aaa6d001f0804661b582b085.png" alt="Mica — AI Voice Assistant" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-aaa6d001f0804661b582b085"><a href="https://apps.repebble.com/aaa6d001f0804661b582b085">Mica — AI Voice Assistant</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.6</span></h2>
+<h2 class="app-name" id="app-aaa6d001f0804661b582b085"><a href="https://apps.repebble.com/aaa6d001f0804661b582b085">Mica — AI Voice Assistant</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.2</span></h2>
 <a class="app-source" href="https://github.com/rickyxu83/mica-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ricky-xu.html" title="More from this developer">ricky xu</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Bring your own AI key. Replies on your wrist, in English &amp; Chinese. Mica is a voice AI assistant for Pebble Time 2. Ask by voice; the full reply is rendered on the watch, multi-turn. ARCHITECTURE…</p>
+<p class="app-desc">Bring your own AI key. A voice AI terminal on your wrist, in English &amp; Chinese. Mica is a voice assistant for Pebble Time 2, styled like a two-way radio. Its home screen is a radio channel…</p>
 </div>
 </div>
 <div class="app-card">
@@ -685,11 +685,11 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/a6afc81d58194fa6969f0c34" data-search-exclude><img src="../images/apps/a6afc81d58194fa6969f0c34.gif" alt="MirrorMsg" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-a6afc81d58194fa6969f0c34"><a href="https://apps.repebble.com/a6afc81d58194fa6969f0c34">MirrorMsg</a> <span class="app-version" title="Latest version" data-search-exclude>v0.95.0</span></h2>
+<h2 class="app-name" id="app-a6afc81d58194fa6969f0c34"><a href="https://apps.repebble.com/a6afc81d58194fa6969f0c34">MirrorMsg</a> <span class="app-version" title="Latest version" data-search-exclude>v0.96</span></h2>
 <a class="app-source" href="https://github.com/killdano/mirrormsg" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/dan-o.html" title="More from this developer">dAN-o</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-07-07</span> <span title="Latest release in the app store">Updated 2026-10-13</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-07-07</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
 <p class="app-desc">MirrorMsg is the most advanced messaging client for Pebble. Log in to your accounts and see all your live conversations in chat threads that scroll through the entire chat, with rich modern…</p>
 </div>
 </div>
@@ -729,11 +729,11 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb" data-search-exclude><img src="../images/apps/bcfb9e6ed2a648569ddc50bb.png" alt="MN Metro Bus" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bcfb9e6ed2a648569ddc50bb"><a href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb">MN Metro Bus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<h2 class="app-name" id="app-bcfb9e6ed2a648569ddc50bb"><a href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb">MN Metro Bus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.3</span></h2>
 <a class="app-source" href="https://github.com/drraccoony/pebbleMetro" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/drraccoon.html" title="More from this developer">DrRaccoon</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Live Metro Transit bus and train times for the Twin Cities, right on your wrist.Live Metro Transit bus and train times for the Twin Cities, right on your wrist. • Nearby: the closest stops to you…</p>
 </div>
 </div>

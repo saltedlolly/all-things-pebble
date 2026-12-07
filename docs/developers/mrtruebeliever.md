@@ -13,7 +13,7 @@ hide:
 
 # mrTrueBeliever
 
-*1 watchface and 8 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 8 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mrtruebeliever_5f8814a92a6f109602136f61) · [GitHub (mrtruebeliever)](https://github.com/mrtruebeliever)
 
@@ -26,6 +26,50 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mrtruebeliever_5f88
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="polly" data-released="2026-06-08" data-updated="2026-12-01">
+<a class="app-shot" href="https://apps.repebble.com/98a5501cdace41fea679452d" data-search-exclude><img src="../images/apps/98a5501cdace41fea679452d.png" alt="Polly" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-98a5501cdace41fea679452d"><a href="https://apps.repebble.com/98a5501cdace41fea679452d">Polly</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.2</span></h2>
+<a class="app-source" href="https://github.com/mrtruebeliever/Polly" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-08</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Polly — your talking parrot Press SELECT, speak a sentence, and Polly repeats it out loud through your Pebble Time 2&#x27;s speaker in real, natural-sounding speech. Powered by Google Cloud…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="pebblekimai" data-released="2026-07-19" data-updated="2026-12-01">
+<a class="app-shot" href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d" data-search-exclude><img src="../images/apps/4ab5c72a6eb74d5581ebcf6d.gif" alt="PebbleKimai" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-4ab5c72a6eb74d5581ebcf6d"><a href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d">PebbleKimai</a> <span class="app-version" title="Latest version" data-search-exclude>v2.11.1</span></h2>
+<a class="app-source" href="https://github.com/mrtruebeliever/PebbleKimai" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-19</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">PebbleKimai puts your self-hosted Kimai time tracking on your wrist. The home screen is a card: the project you are booking on, the activity you are on, and a big ticking elapsed time — or, when…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="demi" data-released="2026-06-03" data-updated="2026-12-01">
+<a class="app-shot" href="https://apps.repebble.com/6d8da4ce71164976855a854e" data-search-exclude><img src="../images/apps/6d8da4ce71164976855a854e.png" alt="Demi" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6d8da4ce71164976855a854e"><a href="https://apps.repebble.com/6d8da4ce71164976855a854e">Demi</a> <span class="app-version" title="Latest version" data-search-exclude>v1.12.0</span></h2>
+<a class="app-source" href="https://github.com/mrtruebeliever/pebble-demi" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-03</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Demi is a configurable watchface for the Pebble Time 2 (also built for the Pebble Round 2 and Pebble 2 Duo), built around large anti-aliased vector digits and progress bars that stay out of the…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="cairn" data-released="2026-07-25" data-updated="2026-12-01">
+<a class="app-shot" href="https://apps.repebble.com/707660e759f249eb85df1b04" data-search-exclude><img src="../images/apps/707660e759f249eb85df1b04.png" alt="Cairn" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-707660e759f249eb85df1b04"><a href="https://apps.repebble.com/707660e759f249eb85df1b04">Cairn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.3</span></h2>
+<a class="app-source" href="https://github.com/mrtruebeliever/Cairn" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-25</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Cairn turns a breathing exercise into a tide. Start a session and the waterline rises while you inhale and falls while you exhale, uncovering a cairn of stones on the shore — no counting, no timer…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="pebbledoist" data-released="2026-07-14" data-updated="2026-11-19">
 <a class="app-shot" href="https://apps.repebble.com/62a96010e98448ebaaa647fb" data-search-exclude><img src="../images/apps/62a96010e98448ebaaa647fb.png" alt="PebbleDoist" loading="lazy"></a>
 <div class="app-info">
@@ -37,28 +81,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mrtruebeliever_5f88
 <p class="app-desc">Your Todoist tasks on your wrist — add them by voice. Browse Todoist by list, label or Today, read details and subtasks, tick tasks off, and dictate new ones. Touch on PT2. 5 languages…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchapp" data-title="cairn" data-released="2026-07-25" data-updated="2026-10-13">
-<a class="app-shot" href="https://apps.repebble.com/707660e759f249eb85df1b04" data-search-exclude><img src="../images/apps/707660e759f249eb85df1b04.png" alt="Cairn" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-707660e759f249eb85df1b04"><a href="https://apps.repebble.com/707660e759f249eb85df1b04">Cairn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.2</span></h2>
-<a class="app-source" href="https://github.com/mrtruebeliever/Cairn" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-25</span> <span title="Latest release in the app store">Updated 2026-10-13</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
-<p class="app-desc">Cairn turns a breathing exercise into a tide. Start a session and the waterline rises while you inhale and falls while you exhale, uncovering a cairn of stones on the shore — no counting, no timer…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="polly" data-released="2026-06-08" data-updated="2026-10-12">
-<a class="app-shot" href="https://apps.repebble.com/98a5501cdace41fea679452d" data-search-exclude><img src="../images/apps/98a5501cdace41fea679452d.png" alt="Polly" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-98a5501cdace41fea679452d"><a href="https://apps.repebble.com/98a5501cdace41fea679452d">Polly</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.1</span></h2>
-<a class="app-source" href="https://github.com/mrtruebeliever/Polly" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-08</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Polly — your talking parrot Press SELECT, speak a sentence, and Polly repeats it out loud through your Pebble Time 2&#x27;s speaker in real, natural-sounding speech. Powered by Google Cloud…</p>
-</div>
-</div>
 <div class="app-card" data-type="watchapp" data-title="pebblekuma" data-released="2026-06-05" data-updated="2026-10-12">
 <a class="app-shot" href="https://apps.repebble.com/81a2a1cef20f45b4935929e7" data-search-exclude><img src="../images/apps/81a2a1cef20f45b4935929e7.gif" alt="PebbleKuma" loading="lazy"></a>
 <div class="app-info">
@@ -68,17 +90,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mrtruebeliever_5f88
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-05</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
 <p class="app-desc">Your Uptime Kuma status page, on your wrist. Watch your Uptime Kuma monitors from your Pebble: uptime, ping and heartbeats per monitor, with status-coloured cards. Touch on PT2. PebbleKuma shows…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="pebblekimai" data-released="2026-07-19" data-updated="2026-10-12">
-<a class="app-shot" href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d" data-search-exclude><img src="../images/apps/4ab5c72a6eb74d5581ebcf6d.gif" alt="PebbleKimai" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-4ab5c72a6eb74d5581ebcf6d"><a href="https://apps.repebble.com/4ab5c72a6eb74d5581ebcf6d">PebbleKimai</a> <span class="app-version" title="Latest version" data-search-exclude>v2.10.0</span></h2>
-<a class="app-source" href="https://github.com/mrtruebeliever/PebbleKimai" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-19</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Track your time in Kimai, straight from your wrist. Start, stop and switch Kimai time tracking from your Pebble. Recent activities in one press. Touch on PT2. 5 languages. PebbleKimai puts your…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="pebblediver" data-released="2026-07-20" data-updated="2026-10-12">
@@ -112,17 +123,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mrtruebeliever_5f88
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-22</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">A landscape shmup through the solar system. Hold your Pebble Time 2 sideways and fly PBL-7 to Earth. Rise, fire, dodge, and beat a boss on every planet. 11 planets, secrets, 5 languages. PBL-7 is…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="demi" data-released="2026-06-03" data-updated="2026-10-12">
-<a class="app-shot" href="https://apps.repebble.com/6d8da4ce71164976855a854e" data-search-exclude><img src="../images/apps/6d8da4ce71164976855a854e.png" alt="Demi" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6d8da4ce71164976855a854e"><a href="https://apps.repebble.com/6d8da4ce71164976855a854e">Demi</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
-<a class="app-source" href="https://github.com/mrtruebeliever/pebble-demi" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-06-03</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
-<p class="app-desc">A vector watchface that tracks whatever matters to you. Bold vector digits with progress bars for steps, daylight, battery or your own JSON stat - plus weather, sunrise/sunset and a light theme…</p>
 </div>
 </div>
 </div>

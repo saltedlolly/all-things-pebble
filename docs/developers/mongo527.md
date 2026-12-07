@@ -13,7 +13,7 @@ hide:
 
 # mongo527
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mongo527_52f00a513be620b3a4000018) · [GitHub (mongo527)](https://github.com/mongo527)
 

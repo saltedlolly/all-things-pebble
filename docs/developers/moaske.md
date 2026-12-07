@@ -13,7 +13,7 @@ hide:
 
 # Moaske
 
-*3 watchfaces and 4 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*3 watchfaces and 4 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/moaske_3f1bf0845ffec82a2a96f91c) · [GitHub (Moaske)](https://github.com/Moaske)
 
@@ -26,13 +26,24 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/moaske_3f1bf0845ffe
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="metro wp8" data-released="2026-08-07" data-updated="2026-11-30">
+<div class="app-card" data-type="watchapp" data-title="windsock" data-released="2026-07-23" data-updated="2026-12-02">
+<a class="app-shot" href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf" data-search-exclude><img src="../images/apps/bef46f4d7aba46eaa0628ebf.png" alt="WindSock" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.1</span></h2>
+<a class="app-source" href="https://github.com/Moaske/PebbleWindsock" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">WindSock is a basic location based wind Forecast app that I made mainly for my drone flying. But I&#x27;d imagine it being useful for many outdoor activities 🚁⛵😎 WATCH: 🔷 Main screen with location…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="metro wp8" data-released="2026-08-07" data-updated="2026-12-02">
 <a class="app-shot" href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3" data-search-exclude><img src="../images/apps/b406d87ebcd144ff9cd278a3.gif" alt="Metro WP8" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.0</span></h2>
+<h2 class="app-name" id="app-b406d87ebcd144ff9cd278a3"><a href="https://apps.repebble.com/b406d87ebcd144ff9cd278a3">Metro WP8</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.2</span></h2>
 <a class="app-source" href="https://github.com/Moaske/PebbleMetroWP8" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">Retro Windows Phone 8 watchface with the original Metro WP8 tiles design! 📱 5 Selectable Live Tiles! --- Supports Basalt (Time/Time Steel) and Emery (Time 2). Uses the new Plugin and Permissions…</p>
 </div>
@@ -46,17 +57,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/moaske_3f1bf0845ffe
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-31</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Air Quality and Pollen monitor for Pebble Time 2 (Emery) Uses my OpenMeteo plugin if installed (get it at the &#x27;website&#x27; link below or from the app&#x27;s settings) Features: 🔶 Main screen shows current…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="windsock" data-released="2026-07-23" data-updated="2026-11-29">
-<a class="app-shot" href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf" data-search-exclude><img src="../images/apps/bef46f4d7aba46eaa0628ebf.png" alt="WindSock" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-bef46f4d7aba46eaa0628ebf"><a href="https://apps.repebble.com/bef46f4d7aba46eaa0628ebf">WindSock</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
-<a class="app-source" href="https://github.com/Moaske/PebbleWindsock" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-23</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
-<p class="app-desc">WindSock is a basic location based wind Forecast app that I made mainly for my drone flying. But I&#x27;d imagine it being useful for many outdoor activities 🚁⛵😎 WATCH: 🔷 Main screen with location…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="scalemates" data-released="2026-09-05" data-updated="2026-11-23">

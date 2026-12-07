@@ -13,7 +13,7 @@ hide:
 
 # Yasuaki Gohko
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/yasuaki-gohko_5324321ad7d0f25cf500039b)
 

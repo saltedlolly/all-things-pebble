@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · **N** · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*47 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*49 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -25,10 +25,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/2c61c0e6622c46f9b4945843" data-search-exclude><img src="../images/apps/2c61c0e6622c46f9b4945843.png" alt="Named Timers" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-2c61c0e6622c46f9b4945843"><a href="https://apps.repebble.com/2c61c0e6622c46f9b4945843">Named Timers</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-2c61c0e6622c46f9b4945843"><a href="https://apps.repebble.com/2c61c0e6622c46f9b4945843">Named Timers</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://github.com/rohit-gohri/pebble-named-timer" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/rohit-gohri.html" title="More from this developer">Rohit Gohri</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-22</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Based on the official open-source Pebble Timer app, Named Timers adds timer labels for Pebble Time 2 and Pebble Round 2. Name timers via voice dictation, customizable presets, or two-way phone…</p>
 </div>
@@ -108,6 +108,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-06-07</span> <span title="Latest release in the app store">Updated 2026-07-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Welcome to Pebble Navi - Turn-by-turn navigation on your wrist - Support walking, driving and cycling modes - Destination selection from saved locations - Save current location - Supports Pebble…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/e3cec7460c584dd3b7c1bf48" data-search-exclude><img src="../images/apps/e3cec7460c584dd3b7c1bf48.png" alt="NaviAppJapan" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-e3cec7460c584dd3b7c1bf48"><a href="https://apps.repebble.com/e3cec7460c584dd3b7c1bf48">NaviAppJapan</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.10</span></h2>
+<a class="app-source" href="https://github.com/minmin9911/PebbleNaviAppJapan" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/minmin.html" title="More from this developer">MinMin</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-05</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">NaviAppJapan は、Pebble の時計で地図と道順を確認できる日本語のナビアプリです。スマートフォンの Pebble アプリで NaviAppJapan の設定を開き、行き先を検索して案内を開始します。よく行く場所はお気に入りに保存でき、時計からお気に入りや最近の目的地を選べます。 - 徒歩・自転車・車の経路を検索し、時計に地図、経路、次の曲がり角までの距離と方向を表示します。…</p>
 </div>
 </div>
 <div class="app-card">
@@ -361,6 +372,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-12-09</span> <span title="Latest release in the app store">Updated 2016-02-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Simple sample of pebble application which using graphical api</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.rebble.io/en_US/application/6b16e8c1ae882e0009873231" data-search-exclude><img src="../images/apps/6b16e8c1ae882e0009873231.png" alt="Nontrinsic" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b16e8c1ae882e0009873231"><a href="https://apps.rebble.io/en_US/application/6b16e8c1ae882e0009873231">Nontrinsic</a> <span class="app-version" title="Latest version" data-search-exclude>v26.12.06</span></h2>
+<a class="app-source" href="https://codeberg.org/nontrinsic/pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/linerly.html" title="More from this developer">Linerly</a> · <a href="https://forum.rebble.io/t/1590" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-07</span> <span>Rebble App Store</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Nontrinsic is an open archive dedicated to preserving nonsense. Browse the archive and contribute¹ your own entries—whether structured or unstructured, intentional or purely accidental. Features —…</p>
 </div>
 </div>
 <div class="app-card">

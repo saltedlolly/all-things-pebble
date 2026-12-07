@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*88 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*89 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -157,12 +157,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/69139dc57a004424b6109c20" data-search-exclude><img src="../images/apps/69139dc57a004424b6109c20.gif" alt="LCARS Stardate" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69139dc57a004424b6109c20"><a href="https://apps.repebble.com/69139dc57a004424b6109c20">LCARS Stardate</a> <span class="app-version" title="Latest version" data-search-exclude>v1.19.1</span></h2>
+<h2 class="app-name" id="app-69139dc57a004424b6109c20"><a href="https://apps.repebble.com/69139dc57a004424b6109c20">LCARS Stardate</a> <span class="app-version" title="Latest version" data-search-exclude>v1.21.0</span></h2>
 <a class="app-source" href="https://github.com/AKlitbo/pebble-watchface-lcars" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/null-syntax.html" title="More from this developer">Null Syntax</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-06-15</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-06-15</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">LCARS Stardate is a Star Trek inspired LCARS digital watchface for the Pebble Time 2, with a live stardate under the clock. Pick from four layouts, three with a mirrored version, and fill up to…</p>
+<p class="app-desc">LCARS Stardate is a Star Trek inspired LCARS digital watchface for the Pebble Time 2, with a live stardate under the clock. Pick from six layouts, four with a mirrored version, and fill up to…</p>
 </div>
 </div>
 <div class="app-card">
@@ -511,7 +511,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-003f0ed2b7c84ecfa57bca1a"><a href="https://apps.repebble.com/003f0ed2b7c84ecfa57bca1a">Line and Dot</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/coredevices/pebble-watchface-agent-skill" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/midnight-oscillator.html" title="More from this developer">Midnight Oscillator</a></div>
+<div class="app-dev">by <a href="../developers/fullmono.html" title="More from this developer">Fullmono</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-08</span> <span title="Latest release in the app store">Updated 2026-04-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Minimalist analog watchface with a white hour hand and red dot orbiting the dial edge. Colors are fully customizable via settings.</p>
@@ -548,6 +548,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2016-08-25</span> <span title="Latest release in the app store">Updated 2016-11-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Lines (Enhanced) is a minimalist digital watch face with beautifully animated transitions. Once you see the numbers you will always be able to read it at a glance. This watch face is fully…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/317f1db2dbc44dc7a417790f" data-search-exclude><img src="../images/apps/317f1db2dbc44dc7a417790f.png" alt="LinesWatch" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-317f1db2dbc44dc7a417790f"><a href="https://apps.repebble.com/317f1db2dbc44dc7a417790f">LinesWatch</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.0</span></h2>
+<a class="app-source" href="https://github.com/Fullmono/pebble-LinesWatch" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/fullmono.html" title="More from this developer">Fullmono</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">A minimalist stencil watchface: a cross splits the screen into four digits, and on every minute the lines slide in and out to reveal the new time. Inspired by the Tokyo Flash &quot;Kisai Stencil&quot;…</p>
 </div>
 </div>
 <div class="app-card">
@@ -782,12 +793,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/69d45f1c86d8ae0009a7174d" data-search-exclude><img src="../images/apps/69d45f1c86d8ae0009a7174d.png" alt="Lotus Breathwork" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/86c8b975e39441779b5cf7a1" data-search-exclude><img src="../images/apps/86c8b975e39441779b5cf7a1.png" alt="Lotus Breathwork" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69d45f1c86d8ae0009a7174d"><a href="https://apps.rebble.io/en_US/application/69d45f1c86d8ae0009a7174d">Lotus Breathwork</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
+<h2 class="app-name" id="app-86c8b975e39441779b5cf7a1"><a href="https://apps.repebble.com/86c8b975e39441779b5cf7a1">Lotus Breathwork</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/swansky42/LotusWatchFace" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/resonant-way.html" title="More from this developer">Resonant Way</a> · <a href="https://forum.rebble.io/t/840" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-07</span> <span title="Latest release in the app store">Updated 2026-10-26</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-04</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
 <p class="app-desc">Lotus Breathwork Watchface encourages you to find moments of calm throughout your day by gently reminding you to breathe. Use the Pebble phone watchface settings to: • Select 15, 30, or 60 minute…</p>
 </div>

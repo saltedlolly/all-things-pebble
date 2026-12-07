@@ -13,7 +13,7 @@ hide:
 
 # Freakified
 
-*4 watchfaces and 3 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*4 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/freakified_534d74f861fcaa8033000263) · [GitHub (freakified)](https://github.com/freakified)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/freakified_534d74f8
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="calculator" data-released="2026-05-02" data-updated="2026-12-07">
+<a class="app-shot" href="https://apps.repebble.com/10966bb2d22145c4b428dfd7" data-search-exclude><img src="../images/apps/10966bb2d22145c4b428dfd7.png" alt="Calculator" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-10966bb2d22145c4b428dfd7"><a href="https://apps.repebble.com/10966bb2d22145c4b428dfd7">Calculator</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.1</span></h2>
+<a class="app-source" href="https://github.com/freakified/pebble-calculator/" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App · <a href="https://forum.rebble.io/t/939" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-02</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">A calculator! On a watch! No one has ever thought of this before! Anyway, now that the Pebble Time 2&#x27;s touchscreen is enabled, let&#x27;s CALCULATE! Calculator allows to perform basic math operations…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="halcyon" data-released="2025-03-07" data-updated="2026-11-08">
 <a class="app-shot" href="https://apps.repebble.com/67cb1c5fb7a02301b9a6e415" data-search-exclude><img src="../images/apps/67cb1c5fb7a02301b9a6e415.png" alt="Halcyon" loading="lazy"></a>
 <div class="app-info">
@@ -68,17 +79,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/freakified_534d74f8
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2015-10-16</span> <span title="Latest release in the app store">Updated 2026-10-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">A checklist on your watch! Grocery shopping will never be the same. You can use Checklist to keep track of anything you need without needing to hold your phone: things to-do, shopping, and more!…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="calculator" data-released="2026-05-02" data-updated="2026-07-24">
-<a class="app-shot" href="https://apps.repebble.com/10966bb2d22145c4b428dfd7" data-search-exclude><img src="../images/apps/10966bb2d22145c4b428dfd7.png" alt="Calculator" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-10966bb2d22145c4b428dfd7"><a href="https://apps.repebble.com/10966bb2d22145c4b428dfd7">Calculator</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
-<a class="app-source" href="https://github.com/freakified/pebble-calculator/" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App · <a href="https://forum.rebble.io/t/939" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-02</span> <span title="Latest release in the app store">Updated 2026-07-24</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">A calculator! On a watch! No one has ever thought of this before! Anyway, now that the Pebble Time 2&#x27;s touchscreen is enabled, let&#x27;s CALCULATE! Calculator allows to perform basic math operations…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="japanese date &amp; time practice" data-released="2026-04-12" data-updated="2026-04-13">

@@ -13,7 +13,7 @@ hide:
 
 # Good Time Digital
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/good-time-digital_63fa88fece127e991862fe5a) · [Website (play.google.com)](https://play.google.com/store/apps/details?id=app.uptonow)
 

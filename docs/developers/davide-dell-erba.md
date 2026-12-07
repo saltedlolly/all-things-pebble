@@ -13,7 +13,7 @@ hide:
 
 # Davide Dell&\#x27;Erba
 
-*4 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*4 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/davide-dell-erba_54c90ccd8359ae297b000054) · [GitHub (delda)](https://github.com/delda)
 

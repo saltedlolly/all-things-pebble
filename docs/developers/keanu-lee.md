@@ -13,7 +13,7 @@ hide:
 
 # Keanu Lee
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/keanu-lee_52968c3772ed74d44500001d) · [GitHub (keanulee)](https://github.com/keanulee)
 

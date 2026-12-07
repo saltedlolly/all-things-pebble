@@ -13,7 +13,7 @@ hide:
 
 # Brendan Thompson
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/brendan-thompson_06ac809d08e924ed42784671) · [GitHub (bthompson91)](https://github.com/bthompson91)
 

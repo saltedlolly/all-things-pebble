@@ -13,7 +13,7 @@ hide:
 
 # Roboticon
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/roboticon_55145ae14a59e2b524000006) · [GitHub (tujensen)](https://github.com/tujensen)
 

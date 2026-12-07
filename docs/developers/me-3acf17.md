@@ -13,7 +13,7 @@ hide:
 
 # me
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/me_e00894edb61959a4a3c7d0d4) · [GitHub (sockeye-d)](https://github.com/sockeye-d)
 

@@ -13,7 +13,7 @@ hide:
 
 # Brandon Berookhim
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/brandon-berookhim_53273198cee4fdbba90003cd) · [GitHub (brandonio)](https://github.com/brandonio) · [Website (brandonb.me)](https://www.brandonb.me)
 

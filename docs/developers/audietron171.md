@@ -13,7 +13,7 @@ hide:
 
 # audietron171
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/audietron171_091e5b5a39f202c65ef4b4bd) · [GitHub (audietron171)](https://github.com/audietron171)
 

@@ -13,7 +13,7 @@ hide:
 
 # Teiglion
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6014831d1342ae03f3d5ba26/1) · [GitLab (Teiglion)](https://gitlab.com/Teiglion)
 

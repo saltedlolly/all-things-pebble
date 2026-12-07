@@ -13,7 +13,7 @@ hide:
 
 # JavaCowboy
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/javacowboy_547d4f3f36aa9bf81f00004d) · [GitHub (JKCowboy)](https://github.com/JKCowboy)
 

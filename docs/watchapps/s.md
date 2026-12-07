@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*166 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*166 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -291,7 +291,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-6377f2c7fdf3e30009f63951"><a href="https://apps.rebble.io/en_US/application/6377f2c7fdf3e30009f63951">Services for Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1</span></h2>
 <a class="app-source" href="https://github.com/blockarchitech/pebble" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/gibbiemonster.html" title="More from this developer">gibbiemonster</a></div>
+<div class="app-dev">by <a href="../developers/gibbiemonster-9c0f69.html" title="More from this developer">gibbiemonster</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2022-11-18</span> <span title="Latest release in the app store">Updated 2024-04-09</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Manage your Planning Center Services - on your wrist!</p>
@@ -476,10 +476,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/37360ca4d9764881bd1d6f4d" data-search-exclude><img src="../images/apps/37360ca4d9764881bd1d6f4d.png" alt="Signal Station" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-37360ca4d9764881bd1d6f4d"><a href="https://apps.repebble.com/37360ca4d9764881bd1d6f4d">Signal Station</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.2</span></h2>
+<h2 class="app-name" id="app-37360ca4d9764881bd1d6f4d"><a href="https://apps.repebble.com/37360ca4d9764881bd1d6f4d">Signal Station</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.3</span></h2>
 <a class="app-source" href="https://dr.eamer.dev/downloads/apps/signal-station/#source" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ambient-time.html" title="More from this developer">Ambient Time</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-09</span> <span title="Latest release in the app store">Updated 2026-11-27</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-09</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">EXPERIMENTAL This is a signal / presence awareness system with a Pebble face serving as interface and capture tool. It also offers chat from your wrist with the language model you choose, enriched…</p>
 </div>
@@ -751,10 +751,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/8354b2fd06e54871a02dfb20" data-search-exclude><img src="../images/apps/8354b2fd06e54871a02dfb20.png" alt="Slide Stats" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-8354b2fd06e54871a02dfb20"><a href="https://apps.repebble.com/8354b2fd06e54871a02dfb20">Slide Stats</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<h2 class="app-name" id="app-8354b2fd06e54871a02dfb20"><a href="https://apps.repebble.com/8354b2fd06e54871a02dfb20">Slide Stats</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.0</span></h2>
 <a class="app-source" href="https://github.com/jmsunseri/slide-stats" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/justin-sunseri.html" title="More from this developer">Justin Sunseri</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-23</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-23</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Keep track of your ski and snowboard days. The settings page will display stats from the current day and aggregations for the season and by trips. Fully theme-able. It also works well for hiking…</p>
 </div>
@@ -1246,10 +1246,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/766a729db7134e859e889565" data-search-exclude><img src="../images/apps/766a729db7134e859e889565.png" alt="Sprinkle Do" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-766a729db7134e859e889565"><a href="https://apps.repebble.com/766a729db7134e859e889565">Sprinkle Do</a> <span class="app-version" title="Latest version" data-search-exclude>v1.24.22</span></h2>
+<h2 class="app-name" id="app-766a729db7134e859e889565"><a href="https://apps.repebble.com/766a729db7134e859e889565">Sprinkle Do</a> <span class="app-version" title="Latest version" data-search-exclude>v1.35.3</span></h2>
 <a class="app-source" href="https://sprinkledo.com" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/malte-makes.html" title="More from this developer">Malte Makes</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-10-08</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Sprinkle Do is your shopping lists and to-dos, right on your wrist. Browse your sections at a glance, check off shopping items with a single tap, and add new tasks by voice - all synced live with…</p>
 </div>
@@ -1257,10 +1257,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/f0119ffb67fe47d38d1097f6" data-search-exclude><img src="../images/apps/f0119ffb67fe47d38d1097f6.png" alt="Sprinkle Do Local" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-f0119ffb67fe47d38d1097f6"><a href="https://apps.repebble.com/f0119ffb67fe47d38d1097f6">Sprinkle Do Local</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-f0119ffb67fe47d38d1097f6"><a href="https://apps.repebble.com/f0119ffb67fe47d38d1097f6">Sprinkle Do Local</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.1</span></h2>
 <a class="app-source" href="https://sprinkledo.com" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/malte-makes.html" title="More from this developer">Malte Makes</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-09-27</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">A free, no-account trial of Sprinkle Do that runs entirely on your watch. Three ready-made lists - Shopping, Notes, To-Do - add items by voice, tap to check them off. Nothing syncs anywhere…</p>
 </div>
@@ -1510,10 +1510,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/2e82bbee93a2452d872b7aad" data-search-exclude><img src="../images/apps/2e82bbee93a2452d872b7aad.png" alt="Stochastic Fists" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-2e82bbee93a2452d872b7aad"><a href="https://apps.repebble.com/2e82bbee93a2452d872b7aad">Stochastic Fists</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-2e82bbee93a2452d872b7aad"><a href="https://apps.repebble.com/2e82bbee93a2452d872b7aad">Stochastic Fists</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.0</span></h2>
 <a class="app-source" href="https://github.com/mnadev/stochastic_fists" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/mohammad-nadeem.html" title="More from this developer">Mohammad Nadeem</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-28</span> <span title="Latest release in the app store">Updated 2026-06-28</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-28</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Stochastic Fists turns your Pebble into a silent corner coach for shadowboxing. Instead of audio callouts, it uses custom vibration patterns to call out real boxing combos — so you can train to…</p>
 </div>

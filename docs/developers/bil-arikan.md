@@ -13,7 +13,7 @@ hide:
 
 # Bil Arikan
 
-*1 watchface and 1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/bil-arikan_dc67d08e6e7dcd07797a8bd8) · [GitHub (bilarikan)](https://github.com/bilarikan)
 

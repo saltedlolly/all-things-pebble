@@ -13,7 +13,7 @@ hide:
 
 # Alar Mäerand
 
-*2 apps · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alar-m-erand_819c46ec62e9dff78254070a) · [GitHub (alarmatwork)](https://github.com/alarmatwork)
 
@@ -26,26 +26,26 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alar-m-erand_819c46
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="workout exporter" data-released="2026-11-29" data-updated="2026-11-30">
-<a class="app-shot" href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce" data-search-exclude><img src="../images/apps/c000e1fd8c424cf79ae4e8ce.png" alt="Workout Exporter" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-c000e1fd8c424cf79ae4e8ce"><a href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce">Workout Exporter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.0</span></h2>
-<a class="app-source" href="https://github.com/alarmatwork/pebble-workout-export" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
-<p class="app-desc">Tool to export/sync your Pebble Workouts to https://intervals.icu and Strava * Strava now requires subscription to use API</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="pebblekey for volvo" data-released="2026-11-24" data-updated="2026-11-29">
+<div class="app-card" data-type="watchapp" data-title="pebblekey for volvo" data-released="2026-11-24" data-updated="2026-12-06">
 <a class="app-shot" href="https://apps.repebble.com/17029805a6d84b6295f32a36" data-search-exclude><img src="../images/apps/17029805a6d84b6295f32a36.png" alt="PebbleKey for Volvo" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-17029805a6d84b6295f32a36"><a href="https://apps.repebble.com/17029805a6d84b6295f32a36">PebbleKey for Volvo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
+<h2 class="app-name" id="app-17029805a6d84b6295f32a36"><a href="https://apps.repebble.com/17029805a6d84b6295f32a36">PebbleKey for Volvo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.4</span></h2>
 <a class="app-source" href="https://github.com/alarmatwork/PebbleKey" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Control your Volvo from your wrist. Lock or unlock your car, or start the climate control, with a single long press of a button on your Pebble. No need to reach for your phone. You can also check…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="workout exporter" data-released="2026-11-29" data-updated="2026-12-02">
+<a class="app-shot" href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce" data-search-exclude><img src="../images/apps/c000e1fd8c424cf79ae4e8ce.png" alt="Workout Exporter" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c000e1fd8c424cf79ae4e8ce"><a href="https://apps.repebble.com/c000e1fd8c424cf79ae4e8ce">Workout Exporter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.0</span></h2>
+<a class="app-source" href="https://github.com/alarmatwork/pebble-workout-export" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Tool to export/sync your Pebble Workouts to https://intervals.icu and Strava * Strava now requires subscription to use API</p>
 </div>
 </div>
 </div>

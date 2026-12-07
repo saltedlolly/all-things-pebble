@@ -13,7 +13,7 @@ hide:
 
 # stefanopace01
 
-*2 watchfaces · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/stefanopace01_c9c80e69360e8fd23429d3ef) · [GitHub (stefanopace)](https://github.com/stefanopace)
 
@@ -21,11 +21,22 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/stefanopace01_c9c80
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>2</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>3</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="aux" data-released="2026-12-06" data-updated="2026-12-06">
+<a class="app-shot" href="https://apps.repebble.com/dd723efcc5174832a4d1a714" data-search-exclude><img src="../images/apps/dd723efcc5174832a4d1a714.gif" alt="AUX" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-dd723efcc5174832a4d1a714"><a href="https://apps.repebble.com/dd723efcc5174832a4d1a714">AUX</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.1</span></h2>
+<a class="app-source" href="https://github.com/stefanopace/AntiGrav/tree/aux-dev" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1586" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">AUX watchface AUX is a digital watchface built for quick glances, with big stacked hours and minutes. It is designed to make the time easier to read when you wear long sleeves, with a compact…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="antigrav mini" data-released="2026-10-31" data-updated="2026-11-12">
 <a class="app-shot" href="https://apps.repebble.com/82b16c3b6e1347849781f5be" data-search-exclude><img src="../images/apps/82b16c3b6e1347849781f5be.gif" alt="AntiGrav mini" loading="lazy"></a>
 <div class="app-info">

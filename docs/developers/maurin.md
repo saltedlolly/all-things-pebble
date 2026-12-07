@@ -13,7 +13,7 @@ hide:
 
 # Maurin
 
-*1 watchface · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/68f3d20d69551c0009c36047/1) · [GitHub (maurinkne-coder)](https://github.com/maurinkne-coder)
 

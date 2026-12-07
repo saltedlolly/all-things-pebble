@@ -13,7 +13,7 @@ hide:
 
 # DrRaccoon
 
-*1 app · Last updated 2026-11-30 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/drraccoon_70746500fde825b82109bac1) · [GitHub (drraccoony)](https://github.com/drraccoony)
 
@@ -21,14 +21,14 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/drraccoon_70746500f
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="mn metro bus" data-released="2026-11-29" data-updated="2026-11-29">
+<div class="app-card" data-type="watchapp" data-title="mn metro bus" data-released="2026-11-29" data-updated="2026-12-03">
 <a class="app-shot" href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb" data-search-exclude><img src="../images/apps/bcfb9e6ed2a648569ddc50bb.png" alt="MN Metro Bus" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bcfb9e6ed2a648569ddc50bb"><a href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb">MN Metro Bus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<h2 class="app-name" id="app-bcfb9e6ed2a648569ddc50bb"><a href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb">MN Metro Bus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.3</span></h2>
 <a class="app-source" href="https://github.com/drraccoony/pebbleMetro" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-11-29</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Live Metro Transit bus and train times for the Twin Cities, right on your wrist.Live Metro Transit bus and train times for the Twin Cities, right on your wrist. • Nearby: the closest stops to you…</p>
 </div>
 </div>
