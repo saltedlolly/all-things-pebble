@@ -12,6 +12,12 @@
 - [RockWork](https://gitlab.com/muhammad23012009/rockwork) - Pebble companion app for Ubuntu Touch / Linux phones.
 - [Pebble with CGM Notes](https://github.com/clach04/not-yet-definitive-pebble-guide/blob/main/pebble_cgm.md) - Notes on using Pebble with continuous glucose monitors for diabetes.
 
+## Community Appstore Sources
+
+Open one of these pages on a phone with the Pebble app installed, then tap the button to add the source. Its collection will appear in the app.
+
+- [Norulab](https://norulab.com/en/watch-faces/#papier-source-pebble) - A free digital watchface with a model-specific preview for each of the seven supported Pebble platforms.
+- [TTMM Stream](https://apps.ttmm.is/) - Watchfaces and utilities for Pebble Time 2.
 
 ## Localization
 
