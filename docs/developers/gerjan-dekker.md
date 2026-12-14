@@ -13,23 +13,39 @@ hide:
 
 # Gerjan Dekker
 
-*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/gerjan-dekker_03b46f7f65daa543f63f8801) · [GitHub (Gerjannn)](https://github.com/Gerjannn)
 
 </div>
 </div>
 
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>1</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
+</div>
+
 <div class="app-grid dev-apps" data-search-exclude>
 <div class="app-card" data-type="watchface" data-title="m3 expressive" data-released="2026-12-06" data-updated="2026-12-07">
 <a class="app-shot" href="https://apps.repebble.com/b4a2940c67f44211b6df9146" data-search-exclude><img src="../images/apps/b4a2940c67f44211b6df9146.gif" alt="M3 Expressive" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b4a2940c67f44211b6df9146"><a href="https://apps.repebble.com/b4a2940c67f44211b6df9146">M3 Expressive</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-b4a2940c67f44211b6df9146"><a href="https://apps.repebble.com/b4a2940c67f44211b6df9146">M3 Expressive</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
 <a class="app-source" href="https://github.com/Gerjannn/m3-expressive" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">M3 Expressive brings Google&#x27;s Material 3 design to your Pebble Time 2: one bold, full-screen colour card with huge, tall, condensed digits you can read at a glance. FEATURES • Giant condensed…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="f1 race calendar" data-released="2026-12-07" data-updated="2026-12-07">
+<a class="app-shot" href="https://apps.repebble.com/84c40271e8d74ee2927a1559" data-search-exclude><img src="../images/apps/84c40271e8d74ee2927a1559.gif" alt="F1 Race Calendar" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-84c40271e8d74ee2927a1559"><a href="https://apps.repebble.com/84c40271e8d74ee2927a1559">F1 Race Calendar</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Gerjannn/pebble-f1-calendar" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">The 2027 Formula 1 season dates and times on your wrist. You&#x27;ll never miss a session again! Every race weekend gets its own card: the circuit drawn as a clean line, the circuit name, the round…</p>
 </div>
 </div>
 </div>

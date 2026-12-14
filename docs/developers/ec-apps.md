@@ -13,7 +13,7 @@ hide:
 
 # EC Apps
 
-*17 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*17 watchfaces and 3 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/ec-apps_6818b3bd53899000082d25a4) · [GitHub (eduardochiaro)](https://github.com/eduardochiaro) · [Website (eduardochiaro.com)](https://www.eduardochiaro.com)
 

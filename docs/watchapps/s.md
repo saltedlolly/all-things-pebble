@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*166 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*170 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -207,6 +207,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2016-11-19</span> <span title="Latest release in the app store">Updated 2016-11-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round, Time</div>
 <p class="app-desc">A pebble app the scribes spontaneous thoughts, ideas and yes, also to-do items. It uses the dictation service and can store up to ten items.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/61275dae92b141328d55dd6e" data-search-exclude><img src="../images/apps/61275dae92b141328d55dd6e.png" alt="ScrollPad" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-61275dae92b141328d55dd6e"><a href="https://apps.repebble.com/61275dae92b141328d55dd6e">ScrollPad</a> <span class="app-version" title="Latest version" data-search-exclude>v0.6.2</span></h2>
+<a class="app-source" href="https://github.com/ctrl-githero/pebble-scrollpad" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/caliperman.html" title="More from this developer">Caliperman</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-13</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">⚠️ ANDROID COMPANION APP REQUIRED ⚠️ ScrollPad will NOT work without the free Android companion app. 👉 Download companion v0.6.3: https://github.com/ctrl-githero/pebble-scrollpad/releases Install…</p>
 </div>
 </div>
 <div class="app-card">
@@ -496,6 +507,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/f8f9f42df2954a38a1cb7a56" data-search-exclude><img src="../images/apps/f8f9f42df2954a38a1cb7a56.png" alt="Simkl Timeline" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f8f9f42df2954a38a1cb7a56"><a href="https://apps.repebble.com/f8f9f42df2954a38a1cb7a56">Simkl Timeline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/Sylonin/simkl-timeline" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/sylonin.html" title="More from this developer">Sylonin</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Simkl Timeline puts the upcoming episodes and movie releases from your Simkl lists on your Pebble timeline. - New episodes of the TV shows and anime on your Watching and Plan to Watch lists, at…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/54166746ba06e4e0db000073" data-search-exclude><img src="../images/apps/54166746ba06e4e0db000073.png" alt="SimonRemote" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-54166746ba06e4e0db000073"><a href="https://apps.repebble.com/54166746ba06e4e0db000073">SimonRemote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2</span></h2>
@@ -749,11 +771,22 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/8a5a0ed74e85410ca8cf6799" data-search-exclude><img src="../images/apps/8a5a0ed74e85410ca8cf6799.png" alt="Slide 15 Puzzle" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-8a5a0ed74e85410ca8cf6799"><a href="https://apps.repebble.com/8a5a0ed74e85410ca8cf6799">Slide 15 Puzzle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/joyofdata/pebble-slide-puzzle" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/raffael.html" title="More from this developer">Raffael</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-11</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Classic 15 puzzle game where you move numbered tiles until they are sorted from 1 to 15. Tiles can be moved by: - Buttons (select, then move) - Swipe (swipe direction corresponds to possible move)…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/8354b2fd06e54871a02dfb20" data-search-exclude><img src="../images/apps/8354b2fd06e54871a02dfb20.png" alt="Slide Stats" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-8354b2fd06e54871a02dfb20"><a href="https://apps.repebble.com/8354b2fd06e54871a02dfb20">Slide Stats</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.0</span></h2>
 <a class="app-source" href="https://github.com/jmsunseri/slide-stats" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/justin-sunseri.html" title="More from this developer">Justin Sunseri</a></div>
+<div class="app-dev">by <a href="../developers/industrial-bytes.html" title="More from this developer">Industrial Bytes</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-23</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Keep track of your ski and snowboard days. The settings page will display stats from the current day and aggregations for the season and by trips. Fully theme-able. It also works well for hiking…</p>
@@ -1226,7 +1259,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-aa095384361745f19801fa87"><a href="https://apps.repebble.com/aa095384361745f19801fa87">Spotify Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
 <a class="app-source" href="https://github.com/loputyn-code/spotify-remote/settings/pages" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/loputyn-code.html" title="More from this developer">loputyn-code</a></div>
+<div class="app-dev">by <a href="../developers/you.html" title="More from this developer">you</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-11-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time</div>
 <p class="app-desc">Minimal Spotify remote on Pebble (WIP)</p>
@@ -1246,10 +1279,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/766a729db7134e859e889565" data-search-exclude><img src="../images/apps/766a729db7134e859e889565.png" alt="Sprinkle Do" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-766a729db7134e859e889565"><a href="https://apps.repebble.com/766a729db7134e859e889565">Sprinkle Do</a> <span class="app-version" title="Latest version" data-search-exclude>v1.35.3</span></h2>
+<h2 class="app-name" id="app-766a729db7134e859e889565"><a href="https://apps.repebble.com/766a729db7134e859e889565">Sprinkle Do</a> <span class="app-version" title="Latest version" data-search-exclude>v1.35.7</span></h2>
 <a class="app-source" href="https://sprinkledo.com" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/malte-makes.html" title="More from this developer">Malte Makes</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Sprinkle Do is your shopping lists and to-dos, right on your wrist. Browse your sections at a glance, check off shopping items with a single tap, and add new tasks by voice - all synced live with…</p>
 </div>
@@ -1325,7 +1358,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-6f24d81f31bf470ba81139fc"><a href="https://apps.repebble.com/6f24d81f31bf470ba81139fc">Squire</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.1</span></h2>
 <a class="app-source" href="https://github.com/jmsunseri/pebble-squire" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/justin-sunseri.html" title="More from this developer">Justin Sunseri</a></div>
+<div class="app-dev">by <a href="../developers/industrial-bytes.html" title="More from this developer">Industrial Bytes</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-06-20</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Squire is that allows you to communicate with either OpenClaw or Hermes using Telegram</p>
@@ -1530,6 +1563,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/e3a86c7ffa134970afd0715c" data-search-exclude><img src="../images/apps/e3a86c7ffa134970afd0715c.png" alt="stop! Timer Time" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-e3a86c7ffa134970afd0715c"><a href="https://apps.repebble.com/e3a86c7ffa134970afd0715c">stop! Timer Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/rbuckbailey/TimerTime" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/sforzando.html" title="More from this developer">Sforzando!</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">stop! Timer Time does the timer things, including stop-watching and telling time. You can show a count-down or multiple count-downs in rings. Mix a stop-watch with your timers, or turn the…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52b6e9f65dd7573050000011" data-search-exclude><img src="../images/apps/52b6e9f65dd7573050000011.png" alt="Stopwatch" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-52b6e9f65dd7573050000011"><a href="https://apps.repebble.com/52b6e9f65dd7573050000011">Stopwatch</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0</span></h2>
@@ -1655,7 +1699,7 @@ hide:
 <h2 class="app-name" id="app-3a5c54b7fe3e48d8ba6b234d"><a href="https://apps.repebble.com/3a5c54b7fe3e48d8ba6b234d">Subnet Helper</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://git.wetfence.xyz/RandyTheSilly/Subnet-Helper" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/randythesilly.html" title="More from this developer">RandyTheSilly</a> · <a href="https://forum.rebble.io/t/874" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-08-24</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-04-14</span> <span title="Latest release in the app store">Updated 2026-08-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Remember subnets on your wrist, not in your head. Main purpose is translating between CIDR notation and traditional masks. Also shows some other useful info, especially on Chalk, Emery, and Gabbro.</p>
 </div>

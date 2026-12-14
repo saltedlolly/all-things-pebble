@@ -13,7 +13,7 @@ hide:
 
 # astosia
 
-*25 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*25 watchfaces and 4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30dfc320dc60003b4) · [Rebble App Store](https://apps.rebble.io/en_US/developer/58a635d30dfc320dc60003b4/1) · [GitHub (astosia)](https://github.com/astosia) · [Website (favouritehumandesign.com)](https://favouritehumandesign.com)
 
@@ -21,20 +21,31 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>28</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>25</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>29</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>25</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>4</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="tangent" data-released="2026-08-10" data-updated="2026-12-06">
+<div class="app-card" data-type="watchface" data-title="tangent" data-released="2026-08-10" data-updated="2026-12-10">
 <a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.1.0</span></h2>
+<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.3.0</span></h2>
 <a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="combinator" data-released="2026-12-09" data-updated="2026-12-10">
+<a class="app-shot" href="https://apps.repebble.com/6b19a1920db98a000a141167" data-search-exclude><img src="../images/apps/6b19a1920db98a000a141167.png" alt="Combinator" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b19a1920db98a000a141167"><a href="https://apps.repebble.com/6b19a1920db98a000a141167">Combinator</a> <span class="app-version" title="Latest version" data-search-exclude>v1.14.1</span></h2>
+<a class="app-source" href="https://github.com/astosia" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App · <a href="https://forum.rebble.io/t/1597" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Combinator is a plugin that combines readings from your other plugins into short lines of text. I built this so I could fit multiple outputs from plugins into single lines/slots on Tangent and my…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="gentle wake plus - daily smart alarm clock" data-released="2026-10-04" data-updated="2026-12-06">
@@ -225,12 +236,12 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="phoenix big" data-released="2019-11-14" data-updated="2025-12-31">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/5dcdcb71c393f521d8965ad5" data-search-exclude><img src="../images/apps/5dcdcb71c393f521d8965ad5.png" alt="Phoenix Big" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/5dcdcb71c393f521d8965ad5" data-search-exclude><img src="../images/apps/5dcdcb71c393f521d8965ad5.gif" alt="Phoenix Big" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5dcdcb71c393f521d8965ad5"><a href="https://apps.rebble.io/en_US/application/5dcdcb71c393f521d8965ad5">Phoenix Big</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2</span></h2>
+<h2 class="app-name" id="app-5dcdcb71c393f521d8965ad5"><a href="https://apps.repebble.com/5dcdcb71c393f521d8965ad5">Phoenix Big</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2</span></h2>
 <a class="app-source" href="https://github.com/astosia/phoenix_big" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/402" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2019-11-14</span> <span title="Latest release in the app store">Updated 2025-12-31</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2019-11-14</span> <span title="Latest release in the app store">Updated 2025-12-31</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Phoenix Big is a customisable, easy to read, large font watchface using the Steelfish font. Shows optional weather, sunset/sunrise and steps Features: - Auto-detection of 12h/24h based on your…</p>
 </div>

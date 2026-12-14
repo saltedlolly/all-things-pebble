@@ -13,7 +13,7 @@ hide:
 
 # Malte Makes
 
-*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/malte-makes_896e5405c93e19ac03f3c392)
 
@@ -26,13 +26,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/malte-makes_896e540
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="sprinkle do" data-released="2026-09-27" data-updated="2026-12-07">
+<div class="app-card" data-type="watchapp" data-title="sprinkle do" data-released="2026-09-27" data-updated="2026-12-10">
 <a class="app-shot" href="https://apps.repebble.com/766a729db7134e859e889565" data-search-exclude><img src="../images/apps/766a729db7134e859e889565.png" alt="Sprinkle Do" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-766a729db7134e859e889565"><a href="https://apps.repebble.com/766a729db7134e859e889565">Sprinkle Do</a> <span class="app-version" title="Latest version" data-search-exclude>v1.35.3</span></h2>
+<h2 class="app-name" id="app-766a729db7134e859e889565"><a href="https://apps.repebble.com/766a729db7134e859e889565">Sprinkle Do</a> <span class="app-version" title="Latest version" data-search-exclude>v1.35.7</span></h2>
 <a class="app-source" href="https://sprinkledo.com" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-27</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Sprinkle Do is your shopping lists and to-dos, right on your wrist. Browse your sections at a glance, check off shopping items with a single tap, and add new tasks by voice - all synced live with…</p>
 </div>

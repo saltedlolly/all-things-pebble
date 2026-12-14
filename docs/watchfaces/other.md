@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · **0–9 & other**
 
-*62 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*62 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -36,10 +36,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/68fee3cea0599b0008f65a1f" data-search-exclude><img src="../images/apps/68fee3cea0599b0008f65a1f.png" alt="*YRO&#x27;UE" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-68fee3cea0599b0008f65a1f"><a href="https://apps.repebble.com/68fee3cea0599b0008f65a1f">*YRO&#x27;UE</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.0</span></h2>
+<h2 class="app-name" id="app-68fee3cea0599b0008f65a1f"><a href="https://apps.repebble.com/68fee3cea0599b0008f65a1f">*YRO&#x27;UE</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.1</span></h2>
 <a class="app-source" href="https://codeberg.org/solunareclipse1/yroue-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/solunareclipse1.html" title="More from this developer">solunareclipse1</a> · <a href="https://forum.rebble.io/t/1384" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2025-10-27</span> <span title="Latest release in the app store">Updated 2026-10-09</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2025-10-27</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A goofy, esoteric watchface for Pebble. Based off a funny image. How to read the watchface: There are twelve &quot;hours&quot; in a day, and 120 minutes per &quot;hour&quot;, so each &quot;hour&quot; is actually two hours…</p>
 </div>
@@ -56,12 +56,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/30b3c97f46be4699859706c0" data-search-exclude><img src="../images/apps/30b3c97f46be4699859706c0.png" alt="//GRID" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/30b3c97f46be4699859706c0" data-search-exclude><img src="../images/apps/30b3c97f46be4699859706c0.gif" alt="//GRID" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-30b3c97f46be4699859706c0"><a href="https://apps.repebble.com/30b3c97f46be4699859706c0">//GRID</a> <span class="app-version" title="Latest version" data-search-exclude>v2.8.0</span></h2>
+<h2 class="app-name" id="app-30b3c97f46be4699859706c0"><a href="https://apps.repebble.com/30b3c97f46be4699859706c0">//GRID</a> <span class="app-version" title="Latest version" data-search-exclude>v2.8.1</span></h2>
 <a class="app-source" href="https://github.com/gerbert/grid" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/gerbert.html" title="More from this developer">gerbert</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2026-04-04</span> <span title="Latest release in the app store">Updated 2026-10-24</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2026-04-04</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo</div>
 <p class="app-desc">//GRID is a minimalist watchface for Pebble Time 2 and Pebble 2 Duo, inspired by the visual language of the TRON universe: a black background, neon geometry, scanline details, and LCD-style…</p>
 </div>

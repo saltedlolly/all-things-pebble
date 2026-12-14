@@ -13,7 +13,7 @@ hide:
 
 # howeaj
 
-*3 watchfaces and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*3 watchfaces and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/howeaj_985832377863a3ae441861fe) · [GitHub (howeaj)](https://github.com/howeaj)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · **K** · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*36 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*37 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -361,6 +361,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2016-01-03</span> <span title="Latest release in the app store">Updated 2016-01-03</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">- Settings를 통해 주식 코드 등록 - 내가 등록한 코스닥/코스피 종목 실시간 확인 - 상세 항목에서 5초 마다 데이터 업데이트</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/bc6a5f53e15347d1bc74806e" data-search-exclude><img src="../images/apps/bc6a5f53e15347d1bc74806e.png" alt="KOReader Page Turner" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-bc6a5f53e15347d1bc74806e"><a href="https://apps.repebble.com/bc6a5f53e15347d1bc74806e">KOReader Page Turner</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Loekiboy/Pebble-koreader-pageturner" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/loekman.html" title="More from this developer">Loekman</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Turn pages in KOReader with the buttons of your Pebble watch. Works on any device that runs KOReader. For this app to work you need to install a plugin on your Ereader, you can find the plugin and…</p>
 </div>
 </div>
 <div class="app-card">

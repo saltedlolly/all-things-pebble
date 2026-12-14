@@ -13,21 +13,59 @@ hide:
 
 # Sforzando!
 
-*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface and 3 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
-Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/56c21b13919c5ae50e00001a/1) · [GitHub (rbuckbailey)](https://github.com/rbuckbailey)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sforzando_d082f3c03994486e57b131d8) · [GitHub (rbuckbailey)](https://github.com/rbuckbailey)
 
 </div>
+</div>
+
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>4</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="bartwatch" data-released="2026-11-17" data-updated="2026-11-17">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/6afbf01197e7be0009ffc87f" data-search-exclude><img src="../images/apps/6afbf01197e7be0009ffc87f.png" alt="BARTwatch" loading="lazy"></a>
+<div class="app-card" data-type="watchapp" data-title="stop! timer time" data-released="2026-12-12" data-updated="2026-12-12">
+<a class="app-shot" href="https://apps.repebble.com/e3a86c7ffa134970afd0715c" data-search-exclude><img src="../images/apps/e3a86c7ffa134970afd0715c.png" alt="stop! Timer Time" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6afbf01197e7be0009ffc87f"><a href="https://apps.rebble.io/en_US/application/6afbf01197e7be0009ffc87f">BARTwatch</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
+<h2 class="app-name" id="app-e3a86c7ffa134970afd0715c"><a href="https://apps.repebble.com/e3a86c7ffa134970afd0715c">stop! Timer Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/rbuckbailey/TimerTime" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">stop! Timer Time does the timer things, including stop-watching and telling time. You can show a count-down or multiple count-downs in rings. Mix a stop-watch with your timers, or turn the…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="lcars console" data-released="2026-12-12" data-updated="2026-12-12">
+<a class="app-shot" href="https://apps.repebble.com/2ace239ab1934f9bb47399a8" data-search-exclude><img src="../images/apps/2ace239ab1934f9bb47399a8.png" alt="LCARS Console" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-2ace239ab1934f9bb47399a8"><a href="https://apps.repebble.com/2ace239ab1934f9bb47399a8">LCARS Console</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<a class="app-source" href="https://github.com/rbuckbailey/lcars-launcher-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">LCARS Console launcher goes with your LCARS watchface. Assign it to any QuickLaunch button to pop up your personalized launcher menu. You can set up one &quot;default&quot; menu, or create a different menu…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="ncc-1308" data-released="2026-12-02" data-updated="2026-12-02">
+<a class="app-shot" href="https://apps.repebble.com/6b0f9f065ffb74000b9ef942" data-search-exclude><img src="../images/apps/6b0f9f065ffb74000b9ef942.png" alt="NCC-1308" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b0f9f065ffb74000b9ef942"><a href="https://apps.repebble.com/6b0f9f065ffb74000b9ef942">NCC-1308</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/rbuckbailey/pebble-NCC-1308" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-02</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Round LCARS for your Pebble Round 2. Live Tricorder readings on the active screen and low-power idle screen with date, time, and UFP logo</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="bartwatch" data-released="2026-11-17" data-updated="2026-11-17">
+<a class="app-shot" href="https://apps.repebble.com/6afbf01197e7be0009ffc87f" data-search-exclude><img src="../images/apps/6afbf01197e7be0009ffc87f.png" alt="BARTwatch" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6afbf01197e7be0009ffc87f"><a href="https://apps.repebble.com/6afbf01197e7be0009ffc87f">BARTwatch</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
 <a class="app-source" href="https://github.com/rbuckbailey/BARTwatch" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/1508" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-17</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-17</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round, Time</div>
 <p class="app-desc">Selects closest station automatically; save your favorite routes; follow a particular train and set &quot;time to go&quot; reminders; then see when you&#x27;ll arrive, and when you&#x27;ll arrive when you miss the…</p>
 </div>

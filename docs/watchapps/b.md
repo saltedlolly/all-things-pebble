@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*109 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*112 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -58,10 +58,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/3bc29e330de34d74b6f52c2a" data-search-exclude><img src="../images/apps/3bc29e330de34d74b6f52c2a.png" alt="BAC2Sober" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3bc29e330de34d74b6f52c2a"><a href="https://apps.repebble.com/3bc29e330de34d74b6f52c2a">BAC2Sober</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.2</span></h2>
+<h2 class="app-name" id="app-3bc29e330de34d74b6f52c2a"><a href="https://apps.repebble.com/3bc29e330de34d74b6f52c2a">BAC2Sober</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/JunderscoreB/BAC2Sober" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/j-b.html" title="More from this developer">J_B</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-10-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">BAC2Sober is a premium, real-time blood alcohol tracking companion for your Pebble smartwatch. Built with a focus on speed, privacy, and native Pebble aesthetics, it utilizes the trusted Widmark…</p>
 </div>
@@ -144,12 +144,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/6afbf01197e7be0009ffc87f" data-search-exclude><img src="../images/apps/6afbf01197e7be0009ffc87f.png" alt="BARTwatch" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/6afbf01197e7be0009ffc87f" data-search-exclude><img src="../images/apps/6afbf01197e7be0009ffc87f.png" alt="BARTwatch" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6afbf01197e7be0009ffc87f"><a href="https://apps.rebble.io/en_US/application/6afbf01197e7be0009ffc87f">BARTwatch</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
+<h2 class="app-name" id="app-6afbf01197e7be0009ffc87f"><a href="https://apps.repebble.com/6afbf01197e7be0009ffc87f">BARTwatch</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
 <a class="app-source" href="https://github.com/rbuckbailey/BARTwatch" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sforzando.html" title="More from this developer">Sforzando!</a> · <a href="https://forum.rebble.io/t/1508" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-17</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-17</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round, Time</div>
 <p class="app-desc">Selects closest station automatically; save your favorite routes; follow a particular train and set &quot;time to go&quot; reminders; then see when you&#x27;ll arrive, and when you&#x27;ll arrive when you miss the…</p>
 </div>
@@ -269,7 +269,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-879a5ce7d61b4cf49bf775e5"><a href="https://apps.repebble.com/879a5ce7d61b4cf49bf775e5">BCN Bus - live Barcelona bus times</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
 <a class="app-source" href="https://github.com/danigili/pebble-bcn-bus" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/danigili.html" title="More from this developer">danigili</a></div>
+<div class="app-dev">by <a href="../developers/dgl1147.html" title="More from this developer">dgl1147</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-16</span> <span title="Latest release in the app store">Updated 2026-09-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Real-time bus arrivals for Barcelona on your Pebble. See how long until the next bus at any TMB stop without taking your phone out. Favourites— keep the stops you use every day and open them in…</p>
@@ -504,6 +504,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-08-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Do you like watchfaces with binary time representation, but want to get better (faster) at mental conversion to decimal? This watch app prompts you with randomly generated number from 1 to 59 (for…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/04f1247bb42840039534c91c" data-search-exclude><img src="../images/apps/04f1247bb42840039534c91c.png" alt="Biomon" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-04f1247bb42840039534c91c"><a href="https://apps.repebble.com/04f1247bb42840039534c91c">Biomon</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Keatr0n/pebble_biomon" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/keatr0n.html" title="More from this developer">Keatr0n</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">I (claude) made this because I kept forgetting to drink water and I needed something to remind me. I was also sorta jealous of my friends garmin and it&#x27;s body battery so I decided to roll both of…</p>
 </div>
 </div>
 <div class="app-card">
@@ -867,6 +878,28 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2015-08-03</span> <span title="Latest release in the app store">Updated 2015-08-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">This fun math game challenges players to identify as many right and wrong equations as possible in 30 seconds. High scores are saved to the app so you can challenge your friends to see who can get…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/4f48b1511707494ba3115eb1" data-search-exclude><img src="../images/apps/4f48b1511707494ba3115eb1.png" alt="Brainrot Brake" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-4f48b1511707494ba3115eb1"><a href="https://apps.repebble.com/4f48b1511707494ba3115eb1">Brainrot Brake</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.6</span></h2>
+<a class="app-source" href="https://github.com/ctrl-githero/pebble-brainrot-brake" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/caliperman.html" title="More from this developer">Caliperman</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Your Pebble buzzes you out of the scroll hole. ⚠️ ANDROID COMPANION REQUIRED — install first: https://github.com/ctrl-githero/pebble-brainrot-brake/releases (brainrot-brake-v0.1.6.apk, Android…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/d92eb7823b4643b2b15e2ec0" data-search-exclude><img src="../images/apps/d92eb7823b4643b2b15e2ec0.png" alt="Break Speed" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-d92eb7823b4643b2b15e2ec0"><a href="https://apps.repebble.com/d92eb7823b4643b2b15e2ec0">Break Speed</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<a class="app-source" href="https://github.com/ewsandor/Pebble-Break-Speed" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/sandor-laboratories.html" title="More from this developer">Sandor Laboratories</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Measure your pool break speed with your Pebble watch! Break Speed is a pool and billiards training app that uses your watch’s microphone to estimate cue ball speed. It times the sounds of the cue…</p>
 </div>
 </div>
 <div class="app-card">

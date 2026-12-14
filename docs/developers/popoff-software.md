@@ -13,7 +13,7 @@ hide:
 
 # PopOff Software
 
-*1 watchface and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 </div>
 </div>

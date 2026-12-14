@@ -13,23 +13,39 @@ hide:
 
 # Sylonin
 
-*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sylonin_d1d1d6e5fe4e296f01c8add1) · [GitHub (Sylonin)](https://github.com/Sylonin)
 
 </div>
 </div>
 
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
+</div>
+
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="tandoor" data-released="2026-12-03" data-updated="2026-12-03">
+<div class="app-card" data-type="watchapp" data-title="tandoor" data-released="2026-12-03" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/14758dadd8a747768273b82f" data-search-exclude><img src="../images/apps/14758dadd8a747768273b82f.png" alt="Tandoor" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-14758dadd8a747768273b82f"><a href="https://apps.repebble.com/14758dadd8a747768273b82f">Tandoor</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-14758dadd8a747768273b82f"><a href="https://apps.repebble.com/14758dadd8a747768273b82f">Tandoor</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://github.com/Sylonin/pebble-tandoor" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-03</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-03</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Tandoor (tandoor.dev) is a self-hosted recipe manager. This app connects your watch to your own Tandoor 2 server through your phone. - Browse your meal plan for the week, search by voice, or go…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="simkl timeline" data-released="2026-12-09" data-updated="2026-12-09">
+<a class="app-shot" href="https://apps.repebble.com/f8f9f42df2954a38a1cb7a56" data-search-exclude><img src="../images/apps/f8f9f42df2954a38a1cb7a56.png" alt="Simkl Timeline" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f8f9f42df2954a38a1cb7a56"><a href="https://apps.repebble.com/f8f9f42df2954a38a1cb7a56">Simkl Timeline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/Sylonin/simkl-timeline" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Simkl Timeline puts the upcoming episodes and movie releases from your Simkl lists on your Pebble timeline. - New episodes of the TV shows and anime on your Watching and Plan to Watch lists, at…</p>
 </div>
 </div>
 </div>

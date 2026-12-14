@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · **J** · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*30 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*32 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -126,7 +126,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-69514fb711ece50009816c83"><a href="https://apps.rebble.io/en_US/application/69514fb711ece50009816c83">Jealous</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
 <a class="app-source" href="https://github.com/ir33k/jealous" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/irek.html" title="More from this developer">irek</a> · <a href="https://forum.rebble.io/t/364" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-dev">by <a href="../developers/irek-66f326.html" title="More from this developer">irek</a> · <a href="https://forum.rebble.io/t/364" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2025-12-28</span> <span title="Latest release in the app store">Updated 2025-12-28</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">My take on watchface with tall font and weather. - Digital time 24/12h with optional seconds - Up to 8 lines of text on left and right side with date, time, health, icons, weather and more - Quick…</p>
@@ -174,6 +174,28 @@ hide:
 <div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2015-05-25</span> <span title="Latest release in the app store">Updated 2015-05-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">最下面三个数字为主页主推产品试用倒计时的天、小时、分钟。</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/cae6bbbcaebc4d0f921d9074" data-search-exclude><img src="../images/apps/cae6bbbcaebc4d0f921d9074.png" alt="JMA Weather" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-cae6bbbcaebc4d0f921d9074"><a href="https://apps.repebble.com/cae6bbbcaebc4d0f921d9074">JMA Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.46</span></h2>
+<a class="app-source" href="https://github.com/ishikawakens/JMA-Weather" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/classic-mainspring.html" title="More from this developer">Classic Mainspring</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">JMA Weather shows the official forecast published by the Japan Meteorological Agency (JMA) — the same forecast as on the JMA website — plus the current temperature from AMeDAS observations, on…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/5b23bf409d3e4e0595c6759a" data-search-exclude><img src="../images/apps/5b23bf409d3e4e0595c6759a.png" alt="JMA Weather 2" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5b23bf409d3e4e0595c6759a"><a href="https://apps.repebble.com/5b23bf409d3e4e0595c6759a">JMA Weather 2</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.44</span></h2>
+<a class="app-source" href="https://github.com/ishikawakens/JMA-Weather-2" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/classic-mainspring.html" title="More from this developer">Classic Mainspring</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">JMA Weather 2 shows the official forecast published by the Japan Meteorological Agency (JMA) — the same forecast as on the JMA website — plus the current temperature from AMeDAS observations, on…</p>
 </div>
 </div>
 <div class="app-card">

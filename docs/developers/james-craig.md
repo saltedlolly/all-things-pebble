@@ -13,7 +13,7 @@ hide:
 
 # James Craig
 
-*3 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/james-craig_de5ceb3f1b004b1688f845ff) · [GitHub (jamescrg)](https://github.com/jamescrg)
 

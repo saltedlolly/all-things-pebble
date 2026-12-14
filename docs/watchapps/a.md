@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*62 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*65 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -181,7 +181,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-4e2096c555b940458a7f2fea"><a href="https://apps.repebble.com/4e2096c555b940458a7f2fea">Aeropress 442</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
 <a class="app-source" href="https://github.com/somlaigabor/pebble_aeropress" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/somlaigabor.html" title="More from this developer">somlaigabor</a></div>
+<div class="app-dev">by <a href="../developers/somlai-gabor.html" title="More from this developer">somlai.gabor</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-16</span> <span title="Latest release in the app store">Updated 2026-08-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A timer set to 4-4-2 minutes for making coffee with an AeroPress</p>
@@ -240,6 +240,17 @@ hide:
 <div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2015-09-17</span> <span title="Latest release in the app store">Updated 2015-09-17</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">AGR summon from call of duty black ops! select from 3 deployments: Press &quot;up&quot; to call in Black Bird Press &quot;down&quot; to call in RC XD Press &quot;Middle&quot; to summon AGR Works for all versions of pebble…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.rebble.io/en_US/application/6b1d51bef885ae000954efd4" data-search-exclude><img src="../images/apps/6b1d51bef885ae000954efd4.png" alt="AI" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b1d51bef885ae000954efd4"><a href="https://apps.rebble.io/en_US/application/6b1d51bef885ae000954efd4">AI</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/notaejung-dev/pebble-ai" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/taejung.html" title="More from this developer">taejung</a> · <a href="https://forum.rebble.io/t/1605" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span> <span>Rebble App Store</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Ask Claude or Gemini by voice and read the answer on your Pebble Time 2. Pick a model (Claude Sonnet / Opus, Gemini Flash / Hydrogen), speak, and scroll through the reply on the watch. FOR…</p>
 </div>
 </div>
 <div class="app-card">
@@ -397,6 +408,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/28a2251feef54dc79953fa84" data-search-exclude><img src="../images/apps/28a2251feef54dc79953fa84.png" alt="Anemone" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-28a2251feef54dc79953fa84"><a href="https://apps.repebble.com/28a2251feef54dc79953fa84">Anemone</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/supchris86/anemone" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/chris-williams.html" title="More from this developer">Chris Williams</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-11</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A Jellyfin remote for Pebble, with hand-drawn art. Control Jellyfin Media Player on your PC, Jellyfin Web, Android TV, phones and music players on your own Jellyfin server from your wrist: play…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/b0593b021ec14a9fb33207e5" data-search-exclude><img src="../images/apps/b0593b021ec14a9fb33207e5.png" alt="Anki-pebble" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-b0593b021ec14a9fb33207e5"><a href="https://apps.repebble.com/b0593b021ec14a9fb33207e5">Anki-pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
@@ -511,7 +533,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-4b99f08452124d629e2b57c7"><a href="https://apps.repebble.com/4b99f08452124d629e2b57c7">Apuntador</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
 <a class="app-source" href="https://github.com/Rucolastico/pebble-apuntador" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/turbo-crystal-gazer.html" title="More from this developer">Turbo Crystal-Gazer</a></div>
+<div class="app-dev">by <a href="../developers/rucolastico.html" title="More from this developer">Rucolastico</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-13</span> <span title="Latest release in the app store">Updated 2026-10-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Control your slides from your wrist. Apuntador turns your Pebble into a presentation remote for a Linux computer (PowerPoint, LibreOffice Impress or OnlyOffice). • Down / Up: next / previous slide…</p>
@@ -608,10 +630,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/f96217ed9b8a41bfb25e2700" data-search-exclude><img src="../images/apps/f96217ed9b8a41bfb25e2700.png" alt="Aura Cityscape Weather" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-f96217ed9b8a41bfb25e2700"><a href="https://apps.repebble.com/f96217ed9b8a41bfb25e2700">Aura Cityscape Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-f96217ed9b8a41bfb25e2700"><a href="https://apps.repebble.com/f96217ed9b8a41bfb25e2700">Aura Cityscape Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/mabaeyens/aura-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/miguel-angel-baeyens.html" title="More from this developer">Miguel Angel Baeyens</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-10-17</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Aura Cityscape Weather turns the forecast into a small town. The sun or the moon rides its real arc over the skyline, and the sky and every layer of the scene change with the hour, from dawn…</p>
 </div>
@@ -619,10 +641,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/0a9a48594f2845d4a911ff41" data-search-exclude><img src="../images/apps/0a9a48594f2845d4a911ff41.png" alt="Aura Sky Weather" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-0a9a48594f2845d4a911ff41"><a href="https://apps.repebble.com/0a9a48594f2845d4a911ff41">Aura Sky Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-0a9a48594f2845d4a911ff41"><a href="https://apps.repebble.com/0a9a48594f2845d4a911ff41">Aura Sky Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/mabaeyens/aura-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/miguel-angel-baeyens.html" title="More from this developer">Miguel Angel Baeyens</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-10-17</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">The dashboard limit is 1,600 characters (per the official Pebble docs); this text is under it. Aura Sky Weather turns the weather into a sky. The whole screen is a sky painted from the real time…</p>
 </div>
@@ -680,6 +702,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2014-10-23</span> <span title="Latest release in the app store">Updated 2026-05-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Whenever you need an unorthodox insult line - this app will be there for you. Select insult style from - Arabian - Shakespearean - Modern - Mediterranean. Based on autoinsult.com</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/8f960599a2d24b03b7d45060" data-search-exclude><span class="app-noshot">No screenshot</span></a>
+<div class="app-info">
+<h2 class="app-name" id="app-8f960599a2d24b03b7d45060"><a href="https://apps.repebble.com/8f960599a2d24b03b7d45060">Autumn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/supchris86/autumn" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/chris-williams.html" title="More from this developer">Chris Williams</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">Use your Pebble to lock/unlock your August door lock. (After downloading be sure to go to Settings for Autumn within the Pebble app and log into August.com).</p>
 </div>
 </div>
 <div class="app-card">

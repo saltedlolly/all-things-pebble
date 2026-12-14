@@ -13,7 +13,7 @@ hide:
 
 # Nicolas da Luz Duque
 
-*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/nicolas-da-luz-duque_2595040e08bb0d36e5d3d57b) · [GitHub (NicolasDaLuzDuque)](https://github.com/NicolasDaLuzDuque)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*51 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*55 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -111,6 +111,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/2ace239ab1934f9bb47399a8" data-search-exclude><img src="../images/apps/2ace239ab1934f9bb47399a8.png" alt="LCARS Console" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-2ace239ab1934f9bb47399a8"><a href="https://apps.repebble.com/2ace239ab1934f9bb47399a8">LCARS Console</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<a class="app-source" href="https://github.com/rbuckbailey/lcars-launcher-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/sforzando.html" title="More from this developer">Sforzando!</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">LCARS Console launcher goes with your LCARS watchface. Assign it to any QuickLaunch button to pop up your personalized launcher menu. You can set up one &quot;default&quot; menu, or create a different menu…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/cbe38f74149e4e698192a9da" data-search-exclude><img src="../images/apps/cbe38f74149e4e698192a9da.png" alt="LCD Racer" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-cbe38f74149e4e698192a9da"><a href="https://apps.repebble.com/cbe38f74149e4e698192a9da">LCD Racer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
@@ -141,6 +152,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-07-09</span> <span title="Latest release in the app store">Updated 2026-09-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">LEGEND OF PEBBLE A first-person dungeon crawler RPG for your wrist. THE STORY You check the time. The watch flares. The world twists. You wake in a rift ruled by the Signal Keepers. Ten floors…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/a2b657def0584c2d90397c04" data-search-exclude><img src="../images/apps/a2b657def0584c2d90397c04.png" alt="Leggle" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a2b657def0584c2d90397c04"><a href="https://apps.repebble.com/a2b657def0584c2d90397c04">Leggle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/leggle" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/catein.html" title="More from this developer">CATEIN</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-13</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Build LEGO sets with the instructions on your wrist. Say or type a set number and Leggle finds the official building instructions on lego.com. It shows them one step at a time, cut out of the…</p>
 </div>
 </div>
 <div class="app-card">
@@ -421,10 +443,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/b8319da1343f40b9a3000650" data-search-exclude><img src="../images/apps/b8319da1343f40b9a3000650.png" alt="LLM Thing" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b8319da1343f40b9a3000650"><a href="https://apps.repebble.com/b8319da1343f40b9a3000650">LLM Thing</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.2</span></h2>
+<h2 class="app-name" id="app-b8319da1343f40b9a3000650"><a href="https://apps.repebble.com/b8319da1343f40b9a3000650">LLM Thing</a> <span class="app-version" title="Latest version" data-search-exclude>v0.3.3</span></h2>
 <a class="app-source" href="https://github.com/SeeSharpSi/llm_thing" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/silas.html" title="More from this developer">Silas</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-11-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Dictate prompts on your Pebble and get answers from an OpenAI-compatible model. Supports web search, geolocation, Timeline, Health, memories, remote MCP tools, and Pebble plugin sources and…</p>
 </div>
@@ -518,6 +540,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/a17e5c53b15141efaf15edcb" data-search-exclude><img src="../images/apps/a17e5c53b15141efaf15edcb.png" alt="Lotus Breathwork" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a17e5c53b15141efaf15edcb"><a href="https://apps.repebble.com/a17e5c53b15141efaf15edcb">Lotus Breathwork</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/swansky42/lotusbreathingapp" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/resonant-way.html" title="More from this developer">Resonant Way</a> · <a href="https://forum.rebble.io/t/1598" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
+<p class="app-desc">Lotus Breathwork Watchface encourages you to find moments of calm throughout your day by providing breath break exercises. Start the app to take a breath break. Repeat the breath exercise as many…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/4a1b7995c8d142f099d98dbb" data-search-exclude><img src="../images/apps/4a1b7995c8d142f099d98dbb.gif" alt="Lovense Remote" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-4a1b7995c8d142f099d98dbb"><a href="https://apps.repebble.com/4a1b7995c8d142f099d98dbb">Lovense Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
@@ -526,6 +559,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">CC0-1.0</span> <span title="First published in the app store">Released 2026-09-16</span> <span title="Latest release in the app store">Updated 2026-11-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Control your Lovense toy discreetly from your wrist. Choose an open Basic remote-control face, or a Discrete face (Analog or Digital) that looks like an ordinary watch to everyone but you —…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/115ecc66128744d78b65780f" data-search-exclude><img src="../images/apps/115ecc66128744d78b65780f.png" alt="Lullabet" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-115ecc66128744d78b65780f"><a href="https://apps.repebble.com/115ecc66128744d78b65780f">Lullabet</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/7rulnik/pebble-lullabet" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/valentin-semirulnik.html" title="More from this developer">Valentin Semirulnik</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-11</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">One random word to fall asleep with. Look at it, close your eyes, and think of words starting with each of its letters: the cognitive shuffle technique. Russian and English.</p>
 </div>
 </div>
 <div class="app-card">
@@ -542,10 +586,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/a7e1cad620804edbb52ee761" data-search-exclude><img src="../images/apps/a7e1cad620804edbb52ee761.png" alt="Luped Remote" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-a7e1cad620804edbb52ee761"><a href="https://apps.repebble.com/a7e1cad620804edbb52ee761">Luped Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.11</span></h2>
+<h2 class="app-name" id="app-a7e1cad620804edbb52ee761"><a href="https://apps.repebble.com/a7e1cad620804edbb52ee761">Luped Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.13</span></h2>
 <a class="app-source" href="https://github.com/dabear/LupedPebbleWatchFace" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/bjrn-inge-vikhammermo-berg.html" title="More from this developer">Bjørn Inge Vikhammermo Berg</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-04</span> <span title="Latest release in the app store">Updated 2026-11-09</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-04</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Luped Remote is the button-driven companion to the Luped CGM watchface for Pebble Time 2 and Pebble Round 2. It shows the latest glucose, trend, IOB and COB from your iPhone app and sends it…</p>
 </div>

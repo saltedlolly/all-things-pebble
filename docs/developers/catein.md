@@ -13,7 +13,7 @@ hide:
 
 # CATEIN
 
-*7 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*8 watchfaces and 4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/catein_5451ddc920d58674e460e802) · [GitHub (CATEIN)](https://github.com/CATEIN)
 
@@ -21,11 +21,33 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/catein_5451ddc920d5
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>10</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>7</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>3</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>12</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>8</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>4</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="leggle" data-released="2026-12-13" data-updated="2026-12-13">
+<a class="app-shot" href="https://apps.repebble.com/a2b657def0584c2d90397c04" data-search-exclude><img src="../images/apps/a2b657def0584c2d90397c04.png" alt="Leggle" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a2b657def0584c2d90397c04"><a href="https://apps.repebble.com/a2b657def0584c2d90397c04">Leggle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/leggle" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-13</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Build LEGO sets with the instructions on your wrist. Say or type a set number and Leggle finds the official building instructions on lego.com. It shows them one step at a time, cut out of the…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="gyotaku" data-released="2026-12-09" data-updated="2026-12-12">
+<a class="app-shot" href="https://apps.repebble.com/b759ba9ff9df480082c81aec" data-search-exclude><img src="../images/apps/b759ba9ff9df480082c81aec.png" alt="Gyotaku" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b759ba9ff9df480082c81aec"><a href="https://apps.repebble.com/b759ba9ff9df480082c81aec">Gyotaku</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/Gyotaku" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Gyotaku is a watchface that draws you a brand-new fish. Every hour (or every 12 hours, or every minute - your choice) Gyotaku generates a unique, procedurally drawn fish, with fins, scales, spots…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="wikiface" data-released="2026-12-05" data-updated="2026-12-05">
 <a class="app-shot" href="https://apps.repebble.com/26c0a766a10c466b977bcf51" data-search-exclude><img src="../images/apps/26c0a766a10c466b977bcf51.gif" alt="Wikiface" loading="lazy"></a>
 <div class="app-info">

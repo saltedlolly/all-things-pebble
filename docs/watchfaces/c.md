@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · **C** · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*226 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*228 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -122,12 +122,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/f810a004e5b14c04a0cfa07c" data-search-exclude><img src="../images/apps/f810a004e5b14c04a0cfa07c.png" alt="Calligraphy (Minimal v2)" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/f810a004e5b14c04a0cfa07c" data-search-exclude><img src="../images/apps/f810a004e5b14c04a0cfa07c.gif" alt="Calligraphy (Minimal v2)" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-f810a004e5b14c04a0cfa07c"><a href="https://apps.repebble.com/f810a004e5b14c04a0cfa07c">Calligraphy (Minimal v2)</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1</span></h2>
+<h2 class="app-name" id="app-f810a004e5b14c04a0cfa07c"><a href="https://apps.repebble.com/f810a004e5b14c04a0cfa07c">Calligraphy (Minimal v2)</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/tew42/pebble-calligraphy" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/cosmic-oscillator.html" title="More from this developer">Cosmic Oscillator</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MPL-2.0</span> <span title="First published in the app store">Released 2026-08-13</span> <span title="Latest release in the app store">Updated 2026-08-13</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MPL-2.0</span> <span title="First published in the app store">Released 2026-08-13</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">This watchface represents the hour and minute hands as a single continuous calligraphic stroke. Radial sections at both ends are joined by a dynamically shaped minimum-bending spline, with the…</p>
 </div>
@@ -606,6 +606,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/2accd35362e94bc5aebb0ff3" data-search-exclude><img src="../images/apps/2accd35362e94bc5aebb0ff3.png" alt="Christmas Pebble Junkies" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-2accd35362e94bc5aebb0ff3"><a href="https://apps.repebble.com/2accd35362e94bc5aebb0ff3">Christmas Pebble Junkies</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/ajack2001my/Christmas" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/adrian-chiang.html" title="More from this developer">Adrian Chiang</a> · <a href="https://forum.rebble.io/t/1588" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Just a Christmas watchface that tell the time, date, and how many days to the next Christmas. Is aware of local day/night and changes accordingly. Tap/flip for a simple animation.</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/56cbab646e84e5d684000054" data-search-exclude><img src="../images/apps/56cbab646e84e5d684000054.png" alt="Chrono Ring" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-56cbab646e84e5d684000054"><a href="https://apps.repebble.com/56cbab646e84e5d684000054">Chrono Ring</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8</span></h2>
@@ -669,6 +680,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2014-01-16</span> <span title="Latest release in the app store">Updated 2025-07-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">YAWWF (Yet Another Weather Watch Face) It uses Yahoo! Weather, has 48 weather conditions and updates every 30 minutes. Configuration options: - Choose a colours for top/bottom halves - Weather…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/29549dd8ba2c481ebc1cb760" data-search-exclude><img src="../images/apps/29549dd8ba2c481ebc1cb760.png" alt="Cifra" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-29549dd8ba2c481ebc1cb760"><a href="https://apps.repebble.com/29549dd8ba2c481ebc1cb760">Cifra</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/Rucolastico/pebble-cifra" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/rucolastico.html" title="More from this developer">Rucolastico</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Inspired by Bold Hour, a watchface for the original Pebbles that I loved, but that sadly never got updated for the new models. So we made this tribute. Inspirada en Bold Hour, una carátula para…</p>
 </div>
 </div>
 <div class="app-card">
@@ -2203,10 +2225,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/ffdc822b40d24c16b4247eb4" data-search-exclude><img src="../images/apps/ffdc822b40d24c16b4247eb4.png" alt="Crisp Weather" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-ffdc822b40d24c16b4247eb4"><a href="https://apps.repebble.com/ffdc822b40d24c16b4247eb4">Crisp Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.1</span></h2>
+<h2 class="app-name" id="app-ffdc822b40d24c16b4247eb4"><a href="https://apps.repebble.com/ffdc822b40d24c16b4247eb4">Crisp Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.2</span></h2>
 <a class="app-source" href="https://github.com/nick1udwig/crisp-weather" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/nick1udwig.html" title="More from this developer">nick1udwig</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-11</span> <span title="Latest release in the app store">Updated 2026-11-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-11</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Built starting from the excellent Crisp watchface - Hour ticks are temperature or weather type, if there&#x27;s a change (e.g. sunny -&gt; cloudy displays a cloud) - The end of the hour hand displays the…</p>
 </div>

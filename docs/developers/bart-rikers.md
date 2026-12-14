@@ -13,7 +13,7 @@ hide:
 
 # Bart Rikers
 
-*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/bart-rikers_e528ff97401e038eb8619247) · [GitHub (bartrikers6224)](https://github.com/bartrikers6224)
 

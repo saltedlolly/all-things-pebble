@@ -13,23 +13,39 @@ hide:
 
 # Joshakin
 
-*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/joshakin_e8c421cbd3e2fc79066d6418) · [GitHub (Joshakin1)](https://github.com/Joshakin1)
 
 </div>
 </div>
 
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>1</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
+</div>
+
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="masl watchface" data-released="2026-11-17" data-updated="2026-11-20">
+<div class="app-card" data-type="watchface" data-title="masl watchface" data-released="2026-11-17" data-updated="2026-12-10">
 <a class="app-shot" href="https://apps.repebble.com/5a81db53e3ec415793d6cc70" data-search-exclude><img src="../images/apps/5a81db53e3ec415793d6cc70.png" alt="MASL Watchface" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5a81db53e3ec415793d6cc70"><a href="https://apps.repebble.com/5a81db53e3ec415793d6cc70">MASL Watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-5a81db53e3ec415793d6cc70"><a href="https://apps.repebble.com/5a81db53e3ec415793d6cc70">MASL Watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://github.com/Joshakin1/pebble-masl-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">A watchface for Major Arena Soccer League fans. Pick your team and its logo fills the face, with the next game underneath. Don&#x27;t pick a team to get the league&#x27;s next game, with both logos on a…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="masl scores" data-released="2026-12-10" data-updated="2026-12-10">
+<a class="app-shot" href="https://apps.repebble.com/c8a2a9c8648048c2ba5bc8e4" data-search-exclude><img src="../images/apps/c8a2a9c8648048c2ba5bc8e4.png" alt="MASL Scores" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c8a2a9c8648048c2ba5bc8e4"><a href="https://apps.repebble.com/c8a2a9c8648048c2ba5bc8e4">MASL Scores</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Joshakin1/pebble-masl-scores" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">An app for Major Arena Soccer League fans. See the schedule, live and final scores, and the division standings, with team logos on color watches. SCHEDULE AND SCORES • Up to 30 recent and upcoming…</p>
 </div>
 </div>
 </div>

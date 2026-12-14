@@ -13,7 +13,7 @@ hide:
 
 # Laurent Dinclaux
 
-*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/laurent-dinclaux_9496cb13574a3964b0079f36) · [GitHub (loxK)](https://github.com/loxK)
 
@@ -26,26 +26,26 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/laurent-dinclaux_94
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="phone &amp; sms" data-released="2026-10-27" data-updated="2026-10-27">
+<div class="app-card" data-type="watchapp" data-title="phone &amp; sms" data-released="2026-10-27" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/17f971c5ad5e4d0babfb4742" data-search-exclude><img src="../images/apps/17f971c5ad5e4d0babfb4742.gif" alt="Phone &amp; SMS" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-17f971c5ad5e4d0babfb4742"><a href="https://apps.repebble.com/17f971c5ad5e4d0babfb4742">Phone &amp; SMS</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-17f971c5ad5e4d0babfb4742"><a href="https://apps.repebble.com/17f971c5ad5e4d0babfb4742">Phone &amp; SMS</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
 <a class="app-source" href="https://github.com/loxK/pebble-phone-sms" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-27</span> <span title="Latest release in the app store">Updated 2026-10-27</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-27</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Calls, contacts and text messages on your Pebble watch. Private by design: the Android companion has no internet access. ⭐ Favorites displayed as cards with contact photos 📇 Contact directory…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchapp" data-title="moon phase" data-released="2026-06-30" data-updated="2026-10-20">
+<div class="app-card" data-type="watchapp" data-title="moon phase" data-released="2026-06-30" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/86a2d34ade9646dfb84d51af" data-search-exclude><img src="../images/apps/86a2d34ade9646dfb84d51af.gif" alt="Moon Phase" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-86a2d34ade9646dfb84d51af"><a href="https://apps.repebble.com/86a2d34ade9646dfb84d51af">Moon Phase</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-86a2d34ade9646dfb84d51af"><a href="https://apps.repebble.com/86a2d34ade9646dfb84d51af">Moon Phase</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/loxK/Pebble-Moon-Phase" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-30</span> <span title="Latest release in the app store">Updated 2026-10-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-30</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">See the Moon exactly as it looks in the sky tonight, right on your wrist. Moon Phase draws the Moon the way you&#x27;d actually see it: the real illuminated shape, oriented for your hemisphere. Then it…</p>
+<p class="app-desc">See the Moon exactly as it looks in the sky tonight, right on your wrist. Moon Phase draws the real illuminated shape, oriented for your hemisphere, then tells you what&#x27;s next and when. Everything…</p>
 </div>
 </div>
 </div>

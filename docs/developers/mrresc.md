@@ -13,7 +13,7 @@ hide:
 
 # MrReSc
 
-*2 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mrresc_edb16e1f846c567204ba5552) · [GitHub (MrReSc)](https://github.com/MrReSc)
 
@@ -26,24 +26,24 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mrresc_edb16e1f846c
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="simply digital" data-released="2026-09-08" data-updated="2026-09-08">
-<a class="app-shot" href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0" data-search-exclude><img src="../images/apps/20fb37887e0f4c429abf4fa0.png" alt="Simply Digital" loading="lazy"></a>
+<div class="app-card" data-type="watchface" data-title="simply digital" data-released="2026-09-08" data-updated="2026-12-14">
+<a class="app-shot" href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0" data-search-exclude><img src="../images/apps/20fb37887e0f4c429abf4fa0.gif" alt="Simply Digital" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-20fb37887e0f4c429abf4fa0"><a href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0">Simply Digital</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-20fb37887e0f4c429abf4fa0"><a href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0">Simply Digital</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.2</span></h2>
 <a class="app-source" href="https://github.com/MrReSc/simply-digital" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-08</span> <span title="Latest release in the app store">Updated 2026-09-08</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-08</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">A monochrome seven-segment clock with Health data and local sun times.</p>
+<p class="app-desc">Retro seven-segment watchface for Pebble Time 2. Choose a light or dark theme, switch automatically with Quiet Time or sun times, and set a custom backlight color in the Pebble app. Shows battery…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="pebble like time" data-released="2026-09-05" data-updated="2026-09-05">
+<div class="app-card" data-type="watchface" data-title="pebble like time" data-released="2026-09-05" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/24899b140df14a9b88915204" data-search-exclude><img src="../images/apps/24899b140df14a9b88915204.png" alt="Pebble Like Time" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-24899b140df14a9b88915204"><a href="https://apps.repebble.com/24899b140df14a9b88915204">Pebble Like Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-24899b140df14a9b88915204"><a href="https://apps.repebble.com/24899b140df14a9b88915204">Pebble Like Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
 <a class="app-source" href="https://github.com/MrReSc/pebble-like-time" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-05</span> <span title="Latest release in the app store">Updated 2026-09-05</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-05</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A crisp clock with battery, date, Health stats and locally calculated sun times.</p>
 </div>

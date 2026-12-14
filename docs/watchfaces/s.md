@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*338 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*340 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -1772,14 +1772,14 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0" data-search-exclude><img src="../images/apps/20fb37887e0f4c429abf4fa0.png" alt="Simply Digital" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0" data-search-exclude><img src="../images/apps/20fb37887e0f4c429abf4fa0.gif" alt="Simply Digital" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-20fb37887e0f4c429abf4fa0"><a href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0">Simply Digital</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-20fb37887e0f4c429abf4fa0"><a href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0">Simply Digital</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.2</span></h2>
 <a class="app-source" href="https://github.com/MrReSc/simply-digital" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/mrresc.html" title="More from this developer">MrReSc</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-08</span> <span title="Latest release in the app store">Updated 2026-09-08</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-08</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">A monochrome seven-segment clock with Health data and local sun times.</p>
+<p class="app-desc">Retro seven-segment watchface for Pebble Time 2. Choose a light or dark theme, switch automatically with Quiet Time or sun times, and set a custom backlight color in the Pebble app. Shows battery…</p>
 </div>
 </div>
 <div class="app-card">
@@ -2084,10 +2084,21 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-a049fb6f319947f7af242d57"><a href="https://apps.repebble.com/a049fb6f319947f7af242d57">Slides of Cheese</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.2</span></h2>
 <a class="app-source" href="https://github.com/discentem/slides-of-cheese" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/discentem.html" title="More from this developer">discentem</a></div>
+<div class="app-dev">by <a href="../developers/bk.html" title="More from this developer">BK</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Slides of Cheese but color</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/a3d11bd5109b4639a1016d06" data-search-exclude><img src="../images/apps/a3d11bd5109b4639a1016d06.png" alt="Slides Of Chinese" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a3d11bd5109b4639a1016d06"><a href="https://apps.repebble.com/a3d11bd5109b4639a1016d06">Slides Of Chinese</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/CNMJH/slides-of-chinese" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/aminuosi.html" title="More from this developer">Aminuosi</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">中文版菜单。</p>
 </div>
 </div>
 <div class="app-card">
@@ -2687,10 +2698,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/2b03259d03b14c1c8e139371" data-search-exclude><img src="../images/apps/2b03259d03b14c1c8e139371.png" alt="Spectrum" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-2b03259d03b14c1c8e139371"><a href="https://apps.repebble.com/2b03259d03b14c1c8e139371">Spectrum</a> <span class="app-version" title="Latest version" data-search-exclude>v6.2.0</span></h2>
+<h2 class="app-name" id="app-2b03259d03b14c1c8e139371"><a href="https://apps.repebble.com/2b03259d03b14c1c8e139371">Spectrum</a> <span class="app-version" title="Latest version" data-search-exclude>v6.3.0</span></h2>
 <a class="app-source" href="https://codeberg.org/beppi/Spectrum" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/beppi.html" title="More from this developer">beppi</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-06-24</span> <span title="Latest release in the app store">Updated 2026-12-01</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-06-24</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Spectrum brings the look of misregistered colour to a black Pebble Time 2 display. Each white digit has a magenta impression on the left and a cyan one on the right. A rainbow battery meter runs…</p>
 </div>
@@ -2979,6 +2990,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-17</span> <span title="Latest release in the app store">Updated 2026-07-22</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Squintless is an accessibility-first watch face for Pebble Time 2. It exists for one job: let you tell the time instantly. No date. No weather. No step count. No seconds. No icons. No decorative…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/06d21eecf093461e87004542" data-search-exclude><img src="../images/apps/06d21eecf093461e87004542.gif" alt="Squircle" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-06d21eecf093461e87004542"><a href="https://apps.repebble.com/06d21eecf093461e87004542">Squircle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://codefloe.com/alxrdn/pebble-watchfaces" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/alxrdn.html" title="More from this developer">alxrdn</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Squircle is an analog watchface for the Pebble Time 2. Its dial is a square with rounded corners, and you choose how it looks. - The 12 numbers, or only 12, 3, 6 and 9. - Eight fonts, each normal…</p>
 </div>
 </div>
 <div class="app-card">

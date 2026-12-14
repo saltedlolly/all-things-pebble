@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · **G** · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*72 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*73 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -289,10 +289,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/fc26309e8f9a44f9b70fbc9d" data-search-exclude><img src="../images/apps/fc26309e8f9a44f9b70fbc9d.gif" alt="Ghibli Time" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-fc26309e8f9a44f9b70fbc9d"><a href="https://apps.repebble.com/fc26309e8f9a44f9b70fbc9d">Ghibli Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.1</span></h2>
+<h2 class="app-name" id="app-fc26309e8f9a44f9b70fbc9d"><a href="https://apps.repebble.com/fc26309e8f9a44f9b70fbc9d">Ghibli Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.7.0</span></h2>
 <a class="app-source" href="https://github.com/tomrav/pebble-image-faces" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/case.html" title="More from this developer">Case</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-08-08</span> <span title="Latest release in the app store">Updated 2026-10-15</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-08-08</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Studio Ghibli&#x27;s friends, films and paintings drift past your wrist. For Pebble Time 2 and Pebble Round 2, with every image cut from the original art for each screen. The collection: - 67 images…</p>
 </div>
@@ -388,10 +388,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/334f1266fd1c4c97bbd2e502" data-search-exclude><img src="../images/apps/334f1266fd1c4c97bbd2e502.gif" alt="Glitch" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-334f1266fd1c4c97bbd2e502"><a href="https://apps.repebble.com/334f1266fd1c4c97bbd2e502">Glitch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.3</span></h2>
+<h2 class="app-name" id="app-334f1266fd1c4c97bbd2e502"><a href="https://apps.repebble.com/334f1266fd1c4c97bbd2e502">Glitch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.4</span></h2>
 <a class="app-source" href="https://github.com/JimmyMultani/pebble-watchfaces" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/suboptimal.html" title="More from this developer">Suboptimal</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-18</span> <span title="Latest release in the app store">Updated 2026-11-16</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-18</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">A pixel-art watchface with dot-matrix digits and corner-bracket complications for weather, heart rate, steps, and battery. Design and digit shapes modeled on M8 by Tasos Papalyras (rdnt), a Wear…</p>
 </div>
@@ -573,12 +573,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/6ae4a20bd0da320009c4591a" data-search-exclude><img src="../images/apps/6ae4a20bd0da320009c4591a.png" alt="Gravity" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/6ae4a20bd0da320009c4591a" data-search-exclude><img src="../images/apps/6ae4a20bd0da320009c4591a.png" alt="Gravity" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6ae4a20bd0da320009c4591a"><a href="https://apps.rebble.io/en_US/application/6ae4a20bd0da320009c4591a">Gravity</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-6ae4a20bd0da320009c4591a"><a href="https://apps.repebble.com/6ae4a20bd0da320009c4591a">Gravity</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
 <a class="app-source" href="https://github.com/b123400/pebble-gravity" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/b123400.html" title="More from this developer">b123400</a> · <a href="https://forum.rebble.io/t/1470" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-30</span> <span title="Latest release in the app store">Updated 2026-10-30</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-10-30</span> <span title="Latest release in the app store">Updated 2026-10-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">This watch faces doesn&#x27;t have any hand, instead dots are drawn to where the hands usually are, by gravity. You can customise the colour, force intensity, and density of the dots.</p>
 </div>
@@ -801,6 +801,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-07-15</span> <span title="Latest release in the app store">Updated 2015-07-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Gwyneth&#x27;s personalized NS watchface</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/b759ba9ff9df480082c81aec" data-search-exclude><img src="../images/apps/b759ba9ff9df480082c81aec.png" alt="Gyotaku" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b759ba9ff9df480082c81aec"><a href="https://apps.repebble.com/b759ba9ff9df480082c81aec">Gyotaku</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/CATEIN/Gyotaku" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/catein.html" title="More from this developer">CATEIN</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Gyotaku is a watchface that draws you a brand-new fish. Every hour (or every 12 hours, or every minute - your choice) Gyotaku generates a unique, procedurally drawn fish, with fins, scales, spots…</p>
 </div>
 </div>
 </div>

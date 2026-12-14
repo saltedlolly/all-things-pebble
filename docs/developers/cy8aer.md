@@ -13,9 +13,9 @@ hide:
 
 # cy8aer
 
-*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/unknown_2ebba66a03204551ec2015dc) · [GitHub (cy8aer)](https://github.com/cy8aer)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/cy8aer_2ebba66a03204551ec2015dc) · [GitHub (cy8aer)](https://github.com/cy8aer)
 
 </div>
 </div>

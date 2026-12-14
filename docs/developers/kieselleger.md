@@ -13,7 +13,7 @@ hide:
 
 # Kieselleger
 
-*35 watchfaces and 3 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*35 watchfaces and 3 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/kieselleger_56f70d3fe58879cfd4000013) · [GitHub (ProggroP)](https://github.com/ProggroP)
 

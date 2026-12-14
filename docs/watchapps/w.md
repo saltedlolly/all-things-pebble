@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · **W** · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*81 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*82 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -179,10 +179,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5baaf5505dcf4454bdab0478" data-search-exclude><img src="../images/apps/5baaf5505dcf4454bdab0478.png" alt="WatchieTalkie2" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5baaf5505dcf4454bdab0478"><a href="https://apps.repebble.com/5baaf5505dcf4454bdab0478">WatchieTalkie2</a> <span class="app-version" title="Latest version" data-search-exclude>v1.10.0</span></h2>
+<h2 class="app-name" id="app-5baaf5505dcf4454bdab0478"><a href="https://apps.repebble.com/5baaf5505dcf4454bdab0478">WatchieTalkie2</a> <span class="app-version" title="Latest version" data-search-exclude>v1.11.0</span></h2>
 <a class="app-source" href="https://github.com/sgitaize/Pebble-WatchieTalkie" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sgitaize.html" title="More from this developer">sgitaize</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-28</span> <span title="Latest release in the app store">Updated 2026-11-28</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-28</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Walkie-talkie for your Pebble – with text. Pick a friend, press SELECT, speak: your words arrive as a text message on their watch. End-to-end encrypted, open source, and you can run your own…</p>
 </div>
@@ -201,10 +201,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/118306d513e84941bec5a622" data-search-exclude><img src="../images/apps/118306d513e84941bec5a622.png" alt="Watchy Button Lock" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-118306d513e84941bec5a622"><a href="https://apps.repebble.com/118306d513e84941bec5a622">Watchy Button Lock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-118306d513e84941bec5a622"><a href="https://apps.repebble.com/118306d513e84941bec5a622">Watchy Button Lock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/chrisdiana/pebble-watchy-button-lock" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/chris-diana.html" title="More from this developer">Chris Diana</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A simple clock that helps prevent accidental button presses. Watchy Button Lock displays clean digital time, a compact date, and a small padlock. Ordinary Back, Up, Select, and Down presses are…</p>
 </div>
@@ -674,10 +674,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/7ee7208cdc8c49a280326abd" data-search-exclude><img src="../images/apps/7ee7208cdc8c49a280326abd.png" alt="Wrist AI Evo" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-7ee7208cdc8c49a280326abd"><a href="https://apps.repebble.com/7ee7208cdc8c49a280326abd">Wrist AI Evo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.1.5</span></h2>
+<h2 class="app-name" id="app-7ee7208cdc8c49a280326abd"><a href="https://apps.repebble.com/7ee7208cdc8c49a280326abd">Wrist AI Evo</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.1.6</span></h2>
 <a class="app-source" href="https://github.com/deusaw/Pebble-Wrist-AI" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/asterwyn.html" title="More from this developer">Asterwyn</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-10-22</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Wrist AI Evo — Turn wonder into words. A clearer page for your next thought. Wrist AI Evo brings a Paper-inspired interface to Wrist AI, with full-screen reading, quiet typography, colour accents…</p>
 </div>
@@ -834,6 +834,17 @@ hide:
 <div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-05-21</span> <span title="Latest release in the app store">Updated 2026-09-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Wristotle turns your Pebble&#x27;s dictation button into a voice command surface. Press the button, speak, and the Wristotle companion app on your Android phone handles it — calls, texts, reminders…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558" data-search-exclude><img src="../images/apps/4ae79cecf1f54e4fb0d83558.png" alt="Wristrix" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-4ae79cecf1f54e4fb0d83558"><a href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558">Wristrix</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.1</span></h2>
+<a class="app-source" href="https://github.com/gymnae/wristrix/" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/gunnar.html" title="More from this developer">Gunnar</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Matrix chats on your wrist, ready to answer. Hold one button and speak: your reply is sent. Or pick a quick reply, or react with an emoji. • Whole conversations, encrypted ones too • Photos, with…</p>
 </div>
 </div>
 <div class="app-card">

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · **T** · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*269 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*271 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -135,10 +135,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.1.0</span></h2>
+<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.3.0</span></h2>
 <a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
 </div>
@@ -639,6 +639,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/fcfe6f2b96554bf2a605553d" data-search-exclude><img src="../images/apps/fcfe6f2b96554bf2a605553d.png" alt="Text Watch" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-fcfe6f2b96554bf2a605553d"><a href="https://apps.repebble.com/fcfe6f2b96554bf2a605553d">Text Watch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/mKenfenheuer/pebble-textwatch" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/maximilian-kenfenheuer.html" title="More from this developer">Maximilian Kenfenheuer</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
+<p class="app-desc">Time in Words</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52d0d4593b9c7bd0ce0000c9" data-search-exclude><img src="../images/apps/52d0d4593b9c7bd0ce0000c9.gif" alt="Text Watch - Customizable with Date and Weather" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-52d0d4593b9c7bd0ce0000c9"><a href="https://apps.repebble.com/52d0d4593b9c7bd0ce0000c9">Text Watch - Customizable with Date and Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
@@ -872,10 +883,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/f6d36dafc1d740e0bc876f90" data-search-exclude><img src="../images/apps/f6d36dafc1d740e0bc876f90.png" alt="TH10me" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-f6d36dafc1d740e0bc876f90"><a href="https://apps.repebble.com/f6d36dafc1d740e0bc876f90">TH10me</a> <span class="app-version" title="Latest version" data-search-exclude>v2.3.0</span></h2>
+<h2 class="app-name" id="app-f6d36dafc1d740e0bc876f90"><a href="https://apps.repebble.com/f6d36dafc1d740e0bc876f90">TH10me</a> <span class="app-version" title="Latest version" data-search-exclude>v2.4.0</span></h2>
 <a class="app-source" href="https://gitlab.com/larsfp/th10me" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/lars-falk-petersen.html" title="More from this developer">Lars Falk-Petersen</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">agpl-3.0</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-11-11</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">agpl-3.0</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">The original TH10c seems abandoned, so I recreated it. Features - Adjustable colors for dial/numerals, hour hand, minute hand, seconds dot, and date. - Optional solid hands: fill the hour and…</p>
 </div>
@@ -1717,6 +1728,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/5cfe9bc76d2e4e5f8a1612f8" data-search-exclude><img src="../images/apps/5cfe9bc76d2e4e5f8a1612f8.gif" alt="Timeboxed 2" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5cfe9bc76d2e4e5f8a1612f8"><a href="https://apps.repebble.com/5cfe9bc76d2e4e5f8a1612f8">Timeboxed 2</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/mrath/timeboxed2-watchface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/mikkel-rath-hansen.html" title="More from this developer">Mikkel Rath Hansen</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Timeboxed 2 brings the much-loved Timeboxed watchface to the current generation of Pebble watches. It keeps everything that made the original great: a big, clear clock surrounded by up to six…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/5a717e90461a8da66a00047b" data-search-exclude><img src="../images/apps/5a717e90461a8da66a00047b.png" alt="TimeBurner Rave - itmitica" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-5a717e90461a8da66a00047b"><a href="https://apps.rebble.io/en_US/application/5a717e90461a8da66a00047b">TimeBurner Rave - itmitica</a> <span class="app-version" title="Latest version" data-search-exclude>v1.99</span></h2>
@@ -1785,10 +1807,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/b5a83c82762942b7904cda3b" data-search-exclude><img src="../images/apps/b5a83c82762942b7904cda3b.png" alt="Timeline Retrograde" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b5a83c82762942b7904cda3b"><a href="https://apps.repebble.com/b5a83c82762942b7904cda3b">Timeline Retrograde</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-b5a83c82762942b7904cda3b"><a href="https://apps.repebble.com/b5a83c82762942b7904cda3b">Timeline Retrograde</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
 <a class="app-source" href="https://github.com/Vision9074/pebble-watchface-timeline-retrograde" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/vision9074.html" title="More from this developer">vision9074</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-05</span> <span title="Latest release in the app store">Updated 2026-08-15</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-05</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Inspired by the Xeric Timeline Retrograde Automatic watches. Has predefined color options from their watches. Supports all rectangular Pebbles!</p>
 </div>

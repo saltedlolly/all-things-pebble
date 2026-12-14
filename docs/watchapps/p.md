@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · **P** · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*219 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*223 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -174,6 +174,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-07-06</span> <span title="Latest release in the app store">Updated 2015-11-04</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">Patris is a game inspired by the famous classic falling blocks. The game is automatically saved when you exit the app and you can change level in the menu. This app was developed using formal…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/f1fcd925732d43babc691654" data-search-exclude><img src="../images/apps/f1fcd925732d43babc691654.png" alt="Pay" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f1fcd925732d43babc691654"><a href="https://apps.repebble.com/f1fcd925732d43babc691654">Pay</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/supchris86/pay" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/chris-williams.html" title="More from this developer">Chris Williams</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<p class="app-desc">Pay turns your Pebble into a payment system. Keep up to 8 payment QR codes on your wrist with PebPay. Configure your Lightning, LNURL, Venmo, Cash App, or custom payment URLs once on your phone…</p>
 </div>
 </div>
 <div class="app-card">
@@ -386,6 +397,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/febd31ab5138472c91c3f186" data-search-exclude><img src="../images/apps/febd31ab5138472c91c3f186.png" alt="Pebble Health Connect" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-febd31ab5138472c91c3f186"><a href="https://apps.repebble.com/febd31ab5138472c91c3f186">Pebble Health Connect</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.1</span></h2>
+<a class="app-source" href="https://github.com/wiggly-sheets/google-health-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/zeb.html" title="More from this developer">Zeb</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Steps, sleep, heart rate, battery and more from your Google Health account, cached on your Pebble watch. Five pages, configurable stats, and unit, theme, and text-size settings.</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/cbdd9cc7fab247d5b9a20d84" data-search-exclude><img src="../images/apps/cbdd9cc7fab247d5b9a20d84.png" alt="Pebble MA" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-cbdd9cc7fab247d5b9a20d84"><a href="https://apps.repebble.com/cbdd9cc7fab247d5b9a20d84">Pebble MA</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.0</span></h2>
@@ -416,6 +438,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-14</span> <span title="Latest release in the app store">Updated 2026-07-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Never miss a dose — for you, your family, or your pets. PebbleMeds delivers quiet, wrist-based medication reminders with simple one-button confirmations. It&#x27;s designed for people managing multiple…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/5e488bff142c4570a3fafbf2" data-search-exclude><img src="../images/apps/5e488bff142c4570a3fafbf2.png" alt="Pebble Mouse" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5e488bff142c4570a3fafbf2"><a href="https://apps.repebble.com/5e488bff142c4570a3fafbf2">Pebble Mouse</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/TheBart91/pebble-mouse" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/thebart91.html" title="More from this developer">TheBart91</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-11</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Use the touchscreen of your Pebble Time 2 as a trackpad for Android. Move the cursor, tap, long press, drag, scroll, go back, open Home or recent apps, and dictate text straight into the active…</p>
 </div>
 </div>
 <div class="app-card">
@@ -515,6 +548,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-01-07</span> <span title="Latest release in the app store">Updated 2015-01-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">NOTE: THIS APP IS ONLY COMPATIBLE WITH ANDROID A simple app for all your lap-keeping needs! This watch app lets you keep a track-record of your runs, by acting much like a chronometer. The run…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/006c860afefb4c1395028a61" data-search-exclude><img src="../images/apps/006c860afefb4c1395028a61.png" alt="Pebble Screen Mirror" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-006c860afefb4c1395028a61"><a href="https://apps.repebble.com/006c860afefb4c1395028a61">Pebble Screen Mirror</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
+<a class="app-source" href="https://github.com/dmyn1993/pebble-screen-mirror" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/dmyn1993.html" title="More from this developer">dmyn1993</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Mirror your Android phone&#x27;s screen to Pebble Time 2 and control it from your wrist. Screen Mirror shows live phone content on the watch and turns touches and buttons into phone input: - Colour…</p>
 </div>
 </div>
 <div class="app-card">
@@ -982,10 +1026,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/ad4971e345854b909b73b1a9" data-search-exclude><img src="../images/apps/ad4971e345854b909b73b1a9.png" alt="PebbleNTN - Maps Nav Notification To Navigation" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-ad4971e345854b909b73b1a9"><a href="https://apps.repebble.com/ad4971e345854b909b73b1a9">PebbleNTN - Maps Nav Notification To Navigation</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.89</span></h2>
+<h2 class="app-name" id="app-ad4971e345854b909b73b1a9"><a href="https://apps.repebble.com/ad4971e345854b909b73b1a9">PebbleNTN - Maps Nav Notification To Navigation</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.94</span></h2>
 <a class="app-source" href="https://github.com/optio/PebbleNTN" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sacha.html" title="More from this developer">Sacha</a> · <a href="https://forum.rebble.io/t/1172" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-16</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-16</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Turn-by-turn directions from your phone&#x27;s navigation app, on your Pebble. PebbleNTN reads navigation notifications on your Android phone and shows the next turn, distance, street name and ETA on…</p>
 </div>
@@ -1499,10 +1543,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/17f971c5ad5e4d0babfb4742" data-search-exclude><img src="../images/apps/17f971c5ad5e4d0babfb4742.gif" alt="Phone &amp; SMS" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-17f971c5ad5e4d0babfb4742"><a href="https://apps.repebble.com/17f971c5ad5e4d0babfb4742">Phone &amp; SMS</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-17f971c5ad5e4d0babfb4742"><a href="https://apps.repebble.com/17f971c5ad5e4d0babfb4742">Phone &amp; SMS</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
 <a class="app-source" href="https://github.com/loxK/pebble-phone-sms" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/laurent-dinclaux.html" title="More from this developer">Laurent Dinclaux</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-27</span> <span title="Latest release in the app store">Updated 2026-10-27</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-27</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Calls, contacts and text messages on your Pebble watch. Private by design: the Android companion has no internet access. ⭐ Favorites displayed as cards with contact photos 📇 Contact directory…</p>
 </div>
@@ -1908,7 +1952,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-e238969c7fd34ef39d992b6d"><a href="https://apps.repebble.com/e238969c7fd34ef39d992b6d">PoiBoi</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
 <a class="app-source" href="https://github.com/repomaa/poiboi" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/repomaa.html" title="More from this developer">repomaa</a></div>
+<div class="app-dev">by <a href="../developers/moddable.html" title="More from this developer">Moddable</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-05-25</span> <span title="Latest release in the app store">Updated 2026-05-25</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2</div>
 <p class="app-desc">A radar-like poi explorer. Point your hand at interesting things around you and PoiBoi will home in on the corresponding POI from OpenStreetMaps.</p>
@@ -1974,7 +2018,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-6c46a2c833bc45a7872d51ab"><a href="https://apps.repebble.com/6c46a2c833bc45a7872d51ab">PoketchCoinFlip+</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
 <a class="app-source" href="https://github.com/QuinnDaniels/PoketchCoinFlipperPlus" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/quinndaniels.html" title="More from this developer">QuinnDaniels</a></div>
+<div class="app-dev">by <a href="../developers/danielss1-etsu-edu.html" title="More from this developer">danielss1@etsu.edu</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-20</span> <span title="Latest release in the app store">Updated 2026-07-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A fork of GamerJrdn&#x27;s recreation of the Poketch&#x27;s coin flipping app for the Pebble with the goal of adding features centered around Pebble Time 2 . This is the first app that I&#x27;ve ever worked on…</p>
@@ -2379,10 +2423,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/914097cb3c8d4a5c8a9d198f" data-search-exclude><img src="../images/apps/914097cb3c8d4a5c8a9d198f.png" alt="PushTo Tool" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-914097cb3c8d4a5c8a9d198f"><a href="https://apps.repebble.com/914097cb3c8d4a5c8a9d198f">PushTo Tool</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.2</span></h2>
+<h2 class="app-name" id="app-914097cb3c8d4a5c8a9d198f"><a href="https://apps.repebble.com/914097cb3c8d4a5c8a9d198f">PushTo Tool</a> <span class="app-version" title="Latest version" data-search-exclude>v0.6.1</span></h2>
 <a class="app-source" href="https://github.com/ewsandor/Pebble-PushTo-Tool" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sandor-laboratories.html" title="More from this developer">Sandor Laboratories</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-18</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">A handy wrist-worn PushTo tool for amateur astronomy. Pebble PushTo Tool provides live, high-contrast altitude and azimuth readings to help you locate celestial objects with a Dobsonian or other…</p>
 </div>

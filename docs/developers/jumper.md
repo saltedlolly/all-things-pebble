@@ -13,7 +13,7 @@ hide:
 
 # jumper
 
-*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6af31bc3043283000a51113e/1) · [GitHub (hrnga)](https://github.com/hrnga)
 

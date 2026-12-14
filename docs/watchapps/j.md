@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · **J** · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*15 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*16 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -75,6 +75,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-06-21</span> <span title="Latest release in the app store">Updated 2015-06-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Simple app to get an overview of your Jenkins jobs.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/c4df17063f1c48c290b907af" data-search-exclude><img src="../images/apps/c4df17063f1c48c290b907af.png" alt="JMA Weather App" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c4df17063f1c48c290b907af"><a href="https://apps.repebble.com/c4df17063f1c48c290b907af">JMA Weather App</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.39</span></h2>
+<a class="app-source" href="https://github.com/ishikawakens/JMA-Weather-App" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/classic-mainspring.html" title="More from this developer">Classic Mainspring</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">JMA Weather App shows the official forecast published by the Japan Meteorological Agency (JMA) — the same forecast as on the JMA website — on your Pebble. No weather models or third-party…</p>
 </div>
 </div>
 <div class="app-card">

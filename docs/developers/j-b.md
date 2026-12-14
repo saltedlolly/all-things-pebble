@@ -13,48 +13,59 @@ hide:
 
 # J\_B
 
-*4 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface and 4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/j-b_68ecfdbe1c671100088152be) · [GitHub (JunderscoreB)](https://github.com/JunderscoreB) · [Website (forum.repebble.com)](https://forum.repebble.com/t/release-dad-jokes-guaranteed-eye-rolls-for-your-pebble/1677)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/j-b_68ecfdbe1c671100088152be) · [GitHub (JunderscoreB)](https://github.com/JunderscoreB) · [Website (community.roonlabs.com)](https://community.roonlabs.com/t/pebble-smartwatch-app-and-corresponding-roon-extension/313874)
 
 </div>
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>4</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>4</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>5</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>4</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="dad jokes" data-released="2026-09-17" data-updated="2026-12-03">
-<a class="app-shot" href="https://apps.repebble.com/47158bcba0984d6ca2628543" data-search-exclude><img src="../images/apps/47158bcba0984d6ca2628543.png" alt="Dad Jokes" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-47158bcba0984d6ca2628543"><a href="https://apps.repebble.com/47158bcba0984d6ca2628543">Dad Jokes</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.3</span></h2>
-<a class="app-source" href="https://github.com/JunderscoreB/dad-jokes" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-17</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Get ready to roll your eyes and groan. Dad Jokes delivers over 1100 of the finest, most agonizingly punny dad jokes right to your wrist. Built from the ground up for the 2026 Core Devices Pebble…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="roon remote for pebble" data-released="2026-01-20" data-updated="2026-10-09">
+<div class="app-card" data-type="watchapp" data-title="roon remote for pebble" data-released="2026-01-20" data-updated="2026-12-11">
 <a class="app-shot" href="https://apps.repebble.com/696edc515cd4fc0009ce6f5c" data-search-exclude><img src="../images/apps/696edc515cd4fc0009ce6f5c.png" alt="Roon Remote for Pebble" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-696edc515cd4fc0009ce6f5c"><a href="https://apps.repebble.com/696edc515cd4fc0009ce6f5c">Roon Remote for Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
+<h2 class="app-name" id="app-696edc515cd4fc0009ce6f5c"><a href="https://apps.repebble.com/696edc515cd4fc0009ce6f5c">Roon Remote for Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.2</span></h2>
 <a class="app-source" href="https://github.com/JunderscoreB/pebble-roon-remote" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/532" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-01-20</span> <span title="Latest release in the app store">Updated 2026-10-09</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-01-20</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Roon Remote is a Pebble app that connects seamlessly to your Roon Core, letting you manage your audiophile endpoints without ever reaching for your phone. KEY FEATURES - Complete Playback Control…</p>
+<p class="app-desc">Roon Remote is a Pebble app that connects seamlessly to your Roon Core, letting you manage your audiophile endpoints right from your wrist without ever reaching for your phone. KEY FEATURES …</p>
 </div>
 </div>
-<div class="app-card" data-type="watchapp" data-title="bac2sober" data-released="2026-08-07" data-updated="2026-10-04">
+<div class="app-card" data-type="watchface" data-title="roon face" data-released="2026-12-10" data-updated="2026-12-11">
+<a class="app-shot" href="https://apps.repebble.com/6f5adb17452d4cd8ade10c6f" data-search-exclude><img src="../images/apps/6f5adb17452d4cd8ade10c6f.png" alt="Roon Face" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6f5adb17452d4cd8ade10c6f"><a href="https://apps.repebble.com/6f5adb17452d4cd8ade10c6f">Roon Face</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.2</span></h2>
+<a class="app-source" href="https://github.com/JunderscoreB/pebble-roon-watchface" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-10</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Roon Face is a Pebble watchface for Pebble Time 2 and Pebble Round 2 that brings live Roon Now Playing metadata and wrist-flick touch controls right to your wrist—no need to open an app or reach…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="dad jokes" data-released="2026-09-17" data-updated="2026-12-10">
+<a class="app-shot" href="https://apps.repebble.com/47158bcba0984d6ca2628543" data-search-exclude><img src="../images/apps/47158bcba0984d6ca2628543.png" alt="Dad Jokes" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-47158bcba0984d6ca2628543"><a href="https://apps.repebble.com/47158bcba0984d6ca2628543">Dad Jokes</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<a class="app-source" href="https://github.com/JunderscoreB/dad-jokes" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-17</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Get ready to roll your eyes and groan. Dad Jokes delivers over 1,360 of the finest, most agonizingly punny dad jokes right to your wrist—stored 100% offline on your watch. Built from the ground up…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="bac2sober" data-released="2026-08-07" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/3bc29e330de34d74b6f52c2a" data-search-exclude><img src="../images/apps/3bc29e330de34d74b6f52c2a.png" alt="BAC2Sober" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3bc29e330de34d74b6f52c2a"><a href="https://apps.repebble.com/3bc29e330de34d74b6f52c2a">BAC2Sober</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.2</span></h2>
+<h2 class="app-name" id="app-3bc29e330de34d74b6f52c2a"><a href="https://apps.repebble.com/3bc29e330de34d74b6f52c2a">BAC2Sober</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/JunderscoreB/BAC2Sober" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-10-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-07</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">BAC2Sober is a premium, real-time blood alcohol tracking companion for your Pebble smartwatch. Built with a focus on speed, privacy, and native Pebble aesthetics, it utilizes the trusted Widmark…</p>
 </div>

@@ -13,7 +13,7 @@ hide:
 
 # Alar Mäerand
 
-*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alar-m-erand_819c46ec62e9dff78254070a) · [GitHub (alarmatwork)](https://github.com/alarmatwork)
 

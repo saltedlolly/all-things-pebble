@@ -13,7 +13,7 @@ hide:
 
 # RandyTheSilly
 
-*2 watchfaces and 4 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/randythesilly_68e97cfa1c6711000953d795) · [Website (git.wetfence.xyz)](https://git.wetfence.xyz/RandyTheSilly)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/randythesilly_68e97
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="trigalarm" data-released="2026-08-30" data-updated="2026-12-13">
+<a class="app-shot" href="https://apps.repebble.com/ed22b4471337441096cdb89e" data-search-exclude><img src="../images/apps/ed22b4471337441096cdb89e.png" alt="Trigalarm" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ed22b4471337441096cdb89e"><a href="https://apps.repebble.com/ed22b4471337441096cdb89e">Trigalarm</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://git.wetfence.xyz/RandyTheSilly/Trigalarm" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App · <a href="https://forum.rebble.io/t/1299" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-08-30</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Trigalarm is a habit-correcting alarm for heavy sleepers that forces you to solve for theta in right triangles. It&#x27;s the perfect amount of thought to activate your brain in the morning! ## MAJOR…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="maan on my wrist xl" data-released="2026-03-29" data-updated="2026-10-31">
 <a class="app-shot" href="https://apps.repebble.com/69c990b93406d0000832e53b" data-search-exclude><img src="../images/apps/69c990b93406d0000832e53b.gif" alt="Maan On My Wrist XL" loading="lazy"></a>
 <div class="app-info">
@@ -37,24 +48,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/randythesilly_68e97
 <p class="app-desc">This is an unofficial and greatly expanded port of the &quot;Maan On My Wrist&quot; watchface to all color Pebbles, including the new Pebble Time 2/Round 2. Every half hour, one half of the creature will…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchapp" data-title="trigalarm" data-released="2026-08-30" data-updated="2026-08-30">
-<a class="app-shot" href="https://apps.repebble.com/ed22b4471337441096cdb89e" data-search-exclude><img src="../images/apps/ed22b4471337441096cdb89e.png" alt="Trigalarm" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-ed22b4471337441096cdb89e"><a href="https://apps.repebble.com/ed22b4471337441096cdb89e">Trigalarm</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
-<a class="app-source" href="https://git.wetfence.xyz/RandyTheSilly/Trigalarm" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App · <a href="https://forum.rebble.io/t/1299" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-08-30</span> <span title="Latest release in the app store">Updated 2026-08-30</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Trigalarm is a habit-correcting alarm for heavy sleepers that forces you to solve for theta in right triangles. It&#x27;s the perfect amount of thought to activate your brain in the morning! ## The…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="subnet helper" data-released="2026-04-12" data-updated="2026-08-24">
+<div class="app-card" data-type="watchapp" data-title="subnet helper" data-released="2026-04-14" data-updated="2026-08-24">
 <a class="app-shot" href="https://apps.repebble.com/3a5c54b7fe3e48d8ba6b234d" data-search-exclude><img src="../images/apps/3a5c54b7fe3e48d8ba6b234d.png" alt="Subnet Helper" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-3a5c54b7fe3e48d8ba6b234d"><a href="https://apps.repebble.com/3a5c54b7fe3e48d8ba6b234d">Subnet Helper</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://git.wetfence.xyz/RandyTheSilly/Subnet-Helper" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/874" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-08-24</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-04-14</span> <span title="Latest release in the app store">Updated 2026-08-24</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Remember subnets on your wrist, not in your head. Main purpose is translating between CIDR notation and traditional masks. Also shows some other useful info, especially on Chalk, Emery, and Gabbro.</p>
 </div>

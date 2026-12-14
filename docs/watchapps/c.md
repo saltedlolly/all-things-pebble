@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · **C** · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*108 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*111 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -553,10 +553,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/e885815d93414b89a61cca0f" data-search-exclude><img src="../images/apps/e885815d93414b89a61cca0f.gif" alt="Circuit Training Tracker" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-e885815d93414b89a61cca0f"><a href="https://apps.repebble.com/e885815d93414b89a61cca0f">Circuit Training Tracker</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.13</span></h2>
+<h2 class="app-name" id="app-e885815d93414b89a61cca0f"><a href="https://apps.repebble.com/e885815d93414b89a61cca0f">Circuit Training Tracker</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.15</span></h2>
 <a class="app-source" href="https://github.com/horstf/circuit-training-tracker" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/richh.html" title="More from this developer">richh</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-08</span> <span title="Latest release in the app store">Updated 2026-11-16</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
 <p class="app-desc">This app is designed for gym exercises as well as circuit training classes. It&#x27;s been made so I can easily track my progress during Lifted exercises classes. I then added workouts to be able to do…</p>
 </div>
@@ -592,6 +592,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-11</span> <span title="Latest release in the app store">Updated 2026-11-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Presentation clicker for a laptop. Down/Up change slides; hold Up to blank the screen, hold Down to start the slideshow. A talk timer buzzes 1, 2, 3, 1... times at each interval (every 5 minutes…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/3d288c21f13a461d808b5553" data-search-exclude><img src="../images/apps/3d288c21f13a461d808b5553.png" alt="Clock" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-3d288c21f13a461d808b5553"><a href="https://apps.repebble.com/3d288c21f13a461d808b5553">Clock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/supchris86/mailflare/tree/main/pebble/clock" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/chris-williams.html" title="More from this developer">Chris Williams</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-10</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Mailflare&#x27;s Clock on your wrist: the same alarms, timer, stopwatch, Bedtime and world clocks as clock.williamsfyi.com, kept in sync with your Mailflare account. The screens (bold ringing screen)…</p>
 </div>
 </div>
 <div class="app-card">
@@ -738,6 +749,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b19a1920db98a000a141167" data-search-exclude><img src="../images/apps/6b19a1920db98a000a141167.png" alt="Combinator" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b19a1920db98a000a141167"><a href="https://apps.repebble.com/6b19a1920db98a000a141167">Combinator</a> <span class="app-version" title="Latest version" data-search-exclude>v1.14.1</span></h2>
+<a class="app-source" href="https://github.com/astosia" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1597" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Combinator is a plugin that combines readings from your other plugins into short lines of text. I built this so I could fit multiple outputs from plugins into single lines/slots on Tangent and my…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5672298346ebacd2e6000082" data-search-exclude><img src="../images/apps/5672298346ebacd2e6000082.png" alt="Commander for Pebble" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-5672298346ebacd2e6000082"><a href="https://apps.repebble.com/5672298346ebacd2e6000082">Commander for Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.7</span></h2>
@@ -845,6 +867,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-28</span> <span title="Latest release in the app store">Updated 2026-10-02</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Explore modeled satellite geometry on Pebble Time 2. Constellation propagates public CelesTrak elements with SGP4 to show GPS, Galileo, GLONASS, and BeiDou positions. It is an educational…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/3d5c7fa61c104f67a66b0708" data-search-exclude><img src="../images/apps/3d5c7fa61c104f67a66b0708.png" alt="Contractions" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-3d5c7fa61c104f67a66b0708"><a href="https://apps.repebble.com/3d5c7fa61c104f67a66b0708">Contractions</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/ManApart/pebble-contractions" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/manapart.html" title="More from this developer">Manapart</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Inspired by the older Contractions App, I wanted something that specifically would give me a countdown to the expected next contraction. Note that this explicitly targets Pebble Time 2. It should…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1156,14 +1189,14 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/57cd93babe5ad0720c00037d" data-search-exclude><img src="../images/apps/57cd93babe5ad0720c00037d.png" alt="Currency Exchange" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/57cd93babe5ad0720c00037d" data-search-exclude><img src="../images/apps/57cd93babe5ad0720c00037d.png" alt="Currency Exchange" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-57cd93babe5ad0720c00037d"><a href="https://apps.rebble.io/en_US/application/57cd93babe5ad0720c00037d">Currency Exchange</a> <span class="app-version" title="Latest version" data-search-exclude>v3.4</span></h2>
+<h2 class="app-name" id="app-57cd93babe5ad0720c00037d"><a href="https://apps.repebble.com/57cd93babe5ad0720c00037d">Currency Exchange</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2.1</span></h2>
 <a class="app-source" href="https://github.com/marcelkohl/pebbleCurrencyExchangeApp" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/marcel-kohls.html" title="More from this developer">Marcel Kohls</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2016-09-05</span> <span title="Latest release in the app store">Updated 2025-10-31</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2016-09-05</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">World Currency Exchange Converter. Up to 33 currencies.</p>
+<p class="app-desc">World Currency Exchange Converter. Up to 32 currencies.</p>
 </div>
 </div>
 <div class="app-card">

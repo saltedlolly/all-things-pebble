@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*106 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*109 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -177,6 +177,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/c8a2a9c8648048c2ba5bc8e4" data-search-exclude><img src="../images/apps/c8a2a9c8648048c2ba5bc8e4.png" alt="MASL Scores" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c8a2a9c8648048c2ba5bc8e4"><a href="https://apps.repebble.com/c8a2a9c8648048c2ba5bc8e4">MASL Scores</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Joshakin1/pebble-masl-scores" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/joshakin.html" title="More from this developer">Joshakin</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">An app for Major Arena Soccer League fans. See the schedule, live and final scores, and the division standings, with team logos on color watches. SCHEDULE AND SCORES • Up to 30 recent and upcoming…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/552aaf2078b9ce4416000042" data-search-exclude><img src="../images/apps/552aaf2078b9ce4416000042.png" alt="Maze" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-552aaf2078b9ce4416000042"><a href="https://apps.repebble.com/552aaf2078b9ce4416000042">Maze</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1</span></h2>
@@ -229,6 +240,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2021-08-08</span> <span title="Latest release in the app store">Updated 2022-04-13</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Simple app to get reminders to take your medicine</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/f74688c58490416e8a3b8630" data-search-exclude><img src="../images/apps/f74688c58490416e8a3b8630.png" alt="Meeting Alarm" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f74688c58490416e8a3b8630"><a href="https://apps.repebble.com/f74688c58490416e8a3b8630">Meeting Alarm</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<a class="app-source" href="https://github.com/joboyx/pebble-meeting-alarm" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/joboyx.html" title="More from this developer">joboyx</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-11</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Meeting Alarm rings your Pebble Time 2 one minute before each meeting in your calendar. A full-screen alarm shows the meeting, and the watch vibrates until you press a button or the ring time…</p>
 </div>
 </div>
 <div class="app-card">
@@ -498,10 +520,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/aaa6d001f0804661b582b085" data-search-exclude><img src="../images/apps/aaa6d001f0804661b582b085.png" alt="Mica — AI Voice Assistant" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-aaa6d001f0804661b582b085"><a href="https://apps.repebble.com/aaa6d001f0804661b582b085">Mica — AI Voice Assistant</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.2</span></h2>
+<h2 class="app-name" id="app-aaa6d001f0804661b582b085"><a href="https://apps.repebble.com/aaa6d001f0804661b582b085">Mica — AI Voice Assistant</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.11</span></h2>
 <a class="app-source" href="https://github.com/rickyxu83/mica-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ricky-xu.html" title="More from this developer">ricky xu</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-12-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Bring your own AI key. A voice AI terminal on your wrist, in English &amp; Chinese. Mica is a voice assistant for Pebble Time 2, styled like a two-way radio. Its home screen is a radio channel…</p>
 </div>
@@ -729,10 +751,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb" data-search-exclude><img src="../images/apps/bcfb9e6ed2a648569ddc50bb.png" alt="MN Metro Bus" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bcfb9e6ed2a648569ddc50bb"><a href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb">MN Metro Bus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.3</span></h2>
+<h2 class="app-name" id="app-bcfb9e6ed2a648569ddc50bb"><a href="https://apps.repebble.com/bcfb9e6ed2a648569ddc50bb">MN Metro Bus</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.5</span></h2>
 <a class="app-source" href="https://github.com/drraccoony/pebbleMetro" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/drraccoon.html" title="More from this developer">DrRaccoon</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Live Metro Transit bus and train times for the Twin Cities, right on your wrist.Live Metro Transit bus and train times for the Twin Cities, right on your wrist. • Nearby: the closest stops to you…</p>
 </div>
@@ -850,12 +872,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/86a2d34ade9646dfb84d51af" data-search-exclude><img src="../images/apps/86a2d34ade9646dfb84d51af.gif" alt="Moon Phase" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-86a2d34ade9646dfb84d51af"><a href="https://apps.repebble.com/86a2d34ade9646dfb84d51af">Moon Phase</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-86a2d34ade9646dfb84d51af"><a href="https://apps.repebble.com/86a2d34ade9646dfb84d51af">Moon Phase</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/loxK/Pebble-Moon-Phase" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/laurent-dinclaux.html" title="More from this developer">Laurent Dinclaux</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-30</span> <span title="Latest release in the app store">Updated 2026-10-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-30</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">See the Moon exactly as it looks in the sky tonight, right on your wrist. Moon Phase draws the Moon the way you&#x27;d actually see it: the real illuminated shape, oriented for your hemisphere. Then it…</p>
+<p class="app-desc">See the Moon exactly as it looks in the sky tonight, right on your wrist. Moon Phase draws the real illuminated shape, oriented for your hemisphere, then tells you what&#x27;s next and when. Everything…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1032,6 +1054,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-11-29</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Muninn is an extremely lightweight battery tracking and prediction app. It uses the Wakeup API (every 6 hours) instead of the Background Worker to monitor trends and provide insight without…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.rebble.io/en_US/application/6b1d519034f9d800092bac7e" data-search-exclude><img src="../images/apps/6b1d519034f9d800092bac7e.png" alt="Muse Chat" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b1d519034f9d800092bac7e"><a href="https://apps.rebble.io/en_US/application/6b1d519034f9d800092bac7e">Muse Chat</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/notaejung-dev/pebble-muse" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/taejung.html" title="More from this developer">taejung</a> · <a href="https://forum.rebble.io/t/1604" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span> <span>Rebble App Store</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Talk to the Muse app from your Pebble Time 2. Press Select, speak with the watch&#x27;s dictation, and your message goes to Muse through the companion phone app. Muse&#x27;s replies come back to the watch…</p>
 </div>
 </div>
 <div class="app-card">

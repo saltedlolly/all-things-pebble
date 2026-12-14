@@ -13,7 +13,7 @@ hide:
 
 # KOJIPU
 
-*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/kojipu_e69bbd1fe7b3fb79f624601c) · [GitHub (kojipu-kk)](https://github.com/kojipu-kk) · [Website (kojipu.com)](https://kojipu.com)
 
@@ -21,14 +21,14 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/kojipu_e69bbd1fe7b3
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="kojipu" data-released="2026-12-03" data-updated="2026-12-07">
+<div class="app-card" data-type="watchface" data-title="kojipu" data-released="2026-12-03" data-updated="2026-12-08">
 <a class="app-shot" href="https://apps.repebble.com/241bd3d4b645486083eee6f7" data-search-exclude><img src="../images/apps/241bd3d4b645486083eee6f7.gif" alt="KOJIPU" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-241bd3d4b645486083eee6f7"><a href="https://apps.repebble.com/241bd3d4b645486083eee6f7">KOJIPU</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.1</span></h2>
+<h2 class="app-name" id="app-241bd3d4b645486083eee6f7"><a href="https://apps.repebble.com/241bd3d4b645486083eee6f7">KOJIPU</a> <span class="app-version" title="Latest version" data-search-exclude>v2.3.1</span></h2>
 <a class="app-source" href="https://github.com/kojipu-kk/kojipu-watch" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1568" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-03</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-03</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
 <p class="app-desc">A completely customisable watchface for the Pebble Time 2. Choose every row, item and colour, with a live preview. YOUR LAYOUT - Up to eight rows in any order, large or small clock - Over 35 kinds…</p>
 </div>
 </div>

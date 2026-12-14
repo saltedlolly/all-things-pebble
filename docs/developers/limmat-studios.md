@@ -13,7 +13,7 @@ hide:
 
 # Limmat Studios
 
-*1 watchface and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/limmat-studios_084d805d53dfc43bb0b4e5c6) · [GitHub (Limmat-Studios)](https://github.com/Limmat-Studios)
 
@@ -26,15 +26,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/limmat-studios_084d
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="roundy" data-released="2026-12-07" data-updated="2026-12-07">
+<div class="app-card" data-type="watchface" data-title="roundy" data-released="2026-12-07" data-updated="2026-12-08">
 <a class="app-shot" href="https://apps.repebble.com/154dc06933ea4db88289c1fa" data-search-exclude><img src="../images/apps/154dc06933ea4db88289c1fa.gif" alt="Roundy" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-154dc06933ea4db88289c1fa"><a href="https://apps.repebble.com/154dc06933ea4db88289c1fa">Roundy</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.4</span></h2>
+<h2 class="app-name" id="app-154dc06933ea4db88289c1fa"><a href="https://apps.repebble.com/154dc06933ea4db88289c1fa">Roundy</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/Limmat-Studios/pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time Round</div>
-<p class="app-desc">Five faces for your round Pebble in one, drawn for its paper-like screen: flat colour, sharp type and nothing that moves until the minute does. - Five styles to pick from: Card (a Pebble timeline…</p>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time Round</div>
+<p class="app-desc">Four faces in one, drawn for Pebble&#x27;s paper-like screen: flat colour, sharp type and nothing that moves until the minute does. - Four styles to pick from: Card (a Pebble timeline card), Bubble (a…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="caelia" data-released="2026-12-02" data-updated="2026-12-02">

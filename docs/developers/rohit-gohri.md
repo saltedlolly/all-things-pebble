@@ -13,7 +13,7 @@ hide:
 
 # Rohit Gohri
 
-*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/rohit-gohri_eb494b74106a27cd7191b2bd) · [GitHub (rohit-gohri)](https://github.com/rohit-gohri)
 

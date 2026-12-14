@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*202 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*202 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -16,7 +16,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-21086d4ccce74bbbbaedd11a"><a href="https://apps.repebble.com/21086d4ccce74bbbbaedd11a">M.A.D edition 2 watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5</span></h2>
 <a class="app-source" href="https://github.com/profweini/pebble-mad-watchface" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/profweini.html" title="More from this developer">profweini</a></div>
+<div class="app-dev">by <a href="../developers/digitalexpertise-eu.html" title="More from this developer">digitalexpertise.eu</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-21</span> <span title="Latest release in the app store">Updated 2026-07-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Mimicks the M.A.D. edition 2 by MB&amp;F. Including: - Jumping hours, smooth minutes - Spinning rotator It works on my Time 2 (2026), Steel (2015), and Classic (2013)</p>
@@ -25,7 +25,7 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/b4a2940c67f44211b6df9146" data-search-exclude><img src="../images/apps/b4a2940c67f44211b6df9146.gif" alt="M3 Expressive" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b4a2940c67f44211b6df9146"><a href="https://apps.repebble.com/b4a2940c67f44211b6df9146">M3 Expressive</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-b4a2940c67f44211b6df9146"><a href="https://apps.repebble.com/b4a2940c67f44211b6df9146">M3 Expressive</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
 <a class="app-source" href="https://github.com/Gerjannn/m3-expressive" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/gerjan-dekker.html" title="More from this developer">Gerjan Dekker</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-07</span></div>
@@ -311,10 +311,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5a81db53e3ec415793d6cc70" data-search-exclude><img src="../images/apps/5a81db53e3ec415793d6cc70.png" alt="MASL Watchface" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5a81db53e3ec415793d6cc70"><a href="https://apps.repebble.com/5a81db53e3ec415793d6cc70">MASL Watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-5a81db53e3ec415793d6cc70"><a href="https://apps.repebble.com/5a81db53e3ec415793d6cc70">MASL Watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://github.com/Joshakin1/pebble-masl-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/joshakin.html" title="More from this developer">Joshakin</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-11-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-17</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">A watchface for Major Arena Soccer League fans. Pick your team and its logo fills the face, with the next game underneath. Don&#x27;t pick a team to get the league&#x27;s next game, with both logos on a…</p>
 </div>
@@ -456,7 +456,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-aea24cf36e484878ae9c806e"><a href="https://apps.repebble.com/aea24cf36e484878ae9c806e">Max&#x27;s minimalist watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.7</span></h2>
 <a class="app-source" href="https://github.com/Max-q-rockets/MinimalistPebbleTime2Face" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/max-q-rockets.html" title="More from this developer">Max-q-rockets</a></div>
+<div class="app-dev">by <a href="../developers/max-b7e3fa.html" title="More from this developer">Max</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-11</span> <span title="Latest release in the app store">Updated 2026-08-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Minimalist watchface displaying battery, heart rate and step count, as well as sunrise and sunset time.</p>
@@ -467,7 +467,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-f439f879e2484bfca6959309"><a href="https://apps.repebble.com/f439f879e2484bfca6959309">Max&#x27;s Watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.4</span></h2>
 <a class="app-source" href="https://github.com/maxharrison/watchface" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/maxharrison.html" title="More from this developer">maxharrison</a></div>
+<div class="app-dev">by <a href="../developers/max-harrison.html" title="More from this developer">Max Harrison</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-04</span> <span title="Latest release in the app store">Updated 2026-06-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">My minimal Pebble watchface.</p>
@@ -478,7 +478,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-46984ddb0fbf4d84982863d3"><a href="https://apps.repebble.com/46984ddb0fbf4d84982863d3">max-infowatch</a> <span class="app-version" title="Latest version" data-search-exclude>v2</span></h2>
 <a class="app-source" href="https://github.com/maxharrison/infowatch" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/maxharrison.html" title="More from this developer">maxharrison</a></div>
+<div class="app-dev">by <a href="../developers/max-harrison.html" title="More from this developer">Matt Rossman</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-07-21</span> <span title="Latest release in the app store">Updated 2026-07-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">just a personal fork of ForcasWatch 2</p>
@@ -489,7 +489,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-4d975333927945509bebe83f"><a href="https://apps.repebble.com/4d975333927945509bebe83f">max-infowatch</a> <span class="app-version" title="Latest version" data-search-exclude>v1</span></h2>
 <a class="app-source" href="https://github.com/maxharrison/infowatch" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/maxharrison.html" title="More from this developer">maxharrison</a></div>
+<div class="app-dev">by <a href="../developers/max-harrison.html" title="More from this developer">Matt Rossman</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-07-21</span> <span title="Latest release in the app store">Updated 2026-07-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">just a personal fork of ForcasWatch 2</p>
@@ -775,7 +775,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-7bec989c6c01406e98acfcd2"><a href="https://apps.repebble.com/7bec989c6c01406e98acfcd2">Metro Analog</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.1</span></h2>
 <a class="app-source" href="https://github.com/max-tet/pebble-metro-analog" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/max.html" title="More from this developer">Max</a></div>
+<div class="app-dev">by <a href="../developers/max-21ce23.html" title="More from this developer">Max</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-20</span> <span title="Latest release in the app store">Updated 2026-10-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A Metro tile grid for the Pebble Time 2. An analog clock with all twelve numerals fills the top left, and the remaining tiles carry the ISO date with week number, current weather with high and…</p>
@@ -927,10 +927,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5eb5c96eb62346b3b041ca37" data-search-exclude><img src="../images/apps/5eb5c96eb62346b3b041ca37.gif" alt="mgs-codec" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5eb5c96eb62346b3b041ca37"><a href="https://apps.repebble.com/5eb5c96eb62346b3b041ca37">mgs-codec</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-5eb5c96eb62346b3b041ca37"><a href="https://apps.repebble.com/5eb5c96eb62346b3b041ca37">mgs-codec</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/FouzR/mgs-codec-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/fouzr.html" title="More from this developer">FouzR</a> · <a href="https://forum.rebble.io/t/869" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-13</span> <span title="Latest release in the app store">Updated 2026-08-03</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-13</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">MGS Codec inspired watchface Features - Sunrise/Sunset times on the top left corner - Long date on the top right corner( Mon 10 2026) - Steps on the bottom left corner - Temperature on the bottom…</p>
 </div>
@@ -1224,10 +1224,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/63792649c6c24a000a815e70" data-search-exclude><img src="../images/apps/63792649c6c24a000a815e70.gif" alt="Minimalin Reborn" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-63792649c6c24a000a815e70"><a href="https://apps.repebble.com/63792649c6c24a000a815e70">Minimalin Reborn</a> <span class="app-version" title="Latest version" data-search-exclude>v2.12.0</span></h2>
+<h2 class="app-name" id="app-63792649c6c24a000a815e70"><a href="https://apps.repebble.com/63792649c6c24a000a815e70">Minimalin Reborn</a> <span class="app-version" title="Latest version" data-search-exclude>v2.13.0</span></h2>
 <a class="app-source" href="https://github.com/lanrat/minimalin-reborn" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/vorsk.html" title="More from this developer">vorsk</a> · <a href="https://forum.rebble.io/t/760" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2022-11-19</span> <span title="Latest release in the app store">Updated 2026-09-17</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2022-11-19</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Minimalin is a fully customizable watchface that blends analog and digital for a modern and elegant look.Minimalin uses Nupe, a custom font with numbers and icons, optimized with bitmap mapping to…</p>
 </div>
@@ -1389,10 +1389,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52bb213af9846878c200015b" data-search-exclude><img src="../images/apps/52bb213af9846878c200015b.gif" alt="Modern" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.9</span></h2>
+<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.10</span></h2>
 <a class="app-source" href="https://github.com/zalewszczak/pebble-modern-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ukasz-zalewski.html" title="More from this developer">Łukasz Zalewski</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2</div>
 <p class="app-desc">NEW: Round support! Modern is back, built for another decade of pebbles. Now with latest bells and whistles: - weather info - astronomy info (moon phase, planets, meteor showers, ISS, Aurora KP…</p>
 </div>

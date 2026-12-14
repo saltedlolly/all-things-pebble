@@ -13,7 +13,7 @@ hide:
 
 # Chris Diana
 
-*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-diana_4bdb6b90ceaa845ebe52aa89) · [GitHub (chrisdiana)](https://github.com/chrisdiana)
 
@@ -26,13 +26,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-diana_4bdb6b9
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="watchy button lock" data-released="2026-12-06" data-updated="2026-12-06">
+<div class="app-card" data-type="watchapp" data-title="watchy button lock" data-released="2026-12-06" data-updated="2026-12-14">
 <a class="app-shot" href="https://apps.repebble.com/118306d513e84941bec5a622" data-search-exclude><img src="../images/apps/118306d513e84941bec5a622.png" alt="Watchy Button Lock" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-118306d513e84941bec5a622"><a href="https://apps.repebble.com/118306d513e84941bec5a622">Watchy Button Lock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-118306d513e84941bec5a622"><a href="https://apps.repebble.com/118306d513e84941bec5a622">Watchy Button Lock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/chrisdiana/pebble-watchy-button-lock" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-06</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A simple clock that helps prevent accidental button presses. Watchy Button Lock displays clean digital time, a compact date, and a small padlock. Ordinary Back, Up, Select, and Down presses are…</p>
 </div>

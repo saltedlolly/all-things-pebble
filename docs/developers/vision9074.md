@@ -13,7 +13,7 @@ hide:
 
 # vision9074
 
-*2 watchfaces and 1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/vision9074_e7a26c7cc7610e75672e26e7) · [GitHub (Vision9074)](https://github.com/Vision9074)
 
@@ -26,35 +26,35 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/vision9074_e7a26c7c
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="timeline retrograde" data-released="2026-08-05" data-updated="2026-08-15">
+<div class="app-card" data-type="watchface" data-title="timeline retrograde" data-released="2026-08-05" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/b5a83c82762942b7904cda3b" data-search-exclude><img src="../images/apps/b5a83c82762942b7904cda3b.png" alt="Timeline Retrograde" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-b5a83c82762942b7904cda3b"><a href="https://apps.repebble.com/b5a83c82762942b7904cda3b">Timeline Retrograde</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-b5a83c82762942b7904cda3b"><a href="https://apps.repebble.com/b5a83c82762942b7904cda3b">Timeline Retrograde</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
 <a class="app-source" href="https://github.com/Vision9074/pebble-watchface-timeline-retrograde" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-05</span> <span title="Latest release in the app store">Updated 2026-08-15</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-05</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Inspired by the Xeric Timeline Retrograde Automatic watches. Has predefined color options from their watches. Supports all rectangular Pebbles!</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="retroscope jump hour" data-released="2026-08-05" data-updated="2026-08-15">
+<div class="app-card" data-type="watchface" data-title="retroscope jump hour" data-released="2026-08-05" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/41c511043e0745108f3e2696" data-search-exclude><img src="../images/apps/41c511043e0745108f3e2696.png" alt="Retroscope Jump Hour" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-41c511043e0745108f3e2696"><a href="https://apps.repebble.com/41c511043e0745108f3e2696">Retroscope Jump Hour</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-41c511043e0745108f3e2696"><a href="https://apps.repebble.com/41c511043e0745108f3e2696">Retroscope Jump Hour</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.1</span></h2>
 <a class="app-source" href="https://github.com/Vision9074/pebble-watchface-retroscope" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-05</span> <span title="Latest release in the app store">Updated 2026-08-15</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-05</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Inspired by the Xeric Retrograde Jump Hour watches. Has predefined color options from their watches. Supports all rectangular Pebble watches!</p>
 </div>
 </div>
-<div class="app-card" data-type="watchapp" data-title="hubitat control" data-released="2026-08-12" data-updated="2026-08-12">
+<div class="app-card" data-type="watchapp" data-title="hubitat control" data-released="2026-08-12" data-updated="2026-12-09">
 <a class="app-shot" href="https://apps.repebble.com/5090015e5ff24c0c9f46af74" data-search-exclude><img src="../images/apps/5090015e5ff24c0c9f46af74.png" alt="Hubitat Control" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5090015e5ff24c0c9f46af74"><a href="https://apps.repebble.com/5090015e5ff24c0c9f46af74">Hubitat Control</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-5090015e5ff24c0c9f46af74"><a href="https://apps.repebble.com/5090015e5ff24c0c9f46af74">Hubitat Control</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://github.com/Vision9074/pebble-app-hubitat-control" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-12</span> <span title="Latest release in the app store">Updated 2026-08-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-08-12</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Control your Hubitat home from your wrist. A Pebble watch app for lights, dimmers, speakers, locks, garage doors, shades, and sensors, talking to your hub through its built-in Maker API app — over…</p>
 </div>

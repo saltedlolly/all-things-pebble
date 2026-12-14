@@ -13,14 +13,41 @@ hide:
 
 # Adrian Chiang
 
-*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/adrian-chiang_b944d7d3482009db609f13f3) · [GitHub (ajack2001my)](https://github.com/ajack2001my)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/adrian-chiang_b944d7d3482009db609f13f3) · [GitHub (ajack2001my)](https://github.com/ajack2001my) · [Website (facebook.com)](https://www.facebook.com/groups/pebble-junkies)
 
 </div>
+</div>
+
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>3</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="pebble junkies" data-released="2026-12-08" data-updated="2026-12-08">
+<a class="app-shot" href="https://apps.repebble.com/c2ade4e4ceae4011b7150890" data-search-exclude><img src="../images/apps/c2ade4e4ceae4011b7150890.png" alt="Pebble Junkies" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-c2ade4e4ceae4011b7150890"><a href="https://apps.repebble.com/c2ade4e4ceae4011b7150890">Pebble Junkies</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
+<a class="app-source" href="https://github.com/ajack2001my/pebble-junkies" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1594" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Simple watchface with settings.</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="christmas pebble junkies" data-released="2026-12-07" data-updated="2026-12-08">
+<a class="app-shot" href="https://apps.repebble.com/2accd35362e94bc5aebb0ff3" data-search-exclude><img src="../images/apps/2accd35362e94bc5aebb0ff3.png" alt="Christmas Pebble Junkies" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-2accd35362e94bc5aebb0ff3"><a href="https://apps.repebble.com/2accd35362e94bc5aebb0ff3">Christmas Pebble Junkies</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/ajack2001my/Christmas" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1588" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Just a Christmas watchface that tell the time, date, and how many days to the next Christmas. Is aware of local day/night and changes accordingly. Tap/flip for a simple animation.</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="old eyes" data-released="2026-10-12" data-updated="2026-12-04">
 <a class="app-shot" href="https://apps.repebble.com/12b5466ad2f74cb783d761cb" data-search-exclude><img src="../images/apps/12b5466ad2f74cb783d761cb.png" alt="Old Eyes" loading="lazy"></a>
 <div class="app-info">

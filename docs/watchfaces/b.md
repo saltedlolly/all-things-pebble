@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*184 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*184 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -903,6 +903,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/8648c48d3ba747b1a3441048" data-search-exclude><img src="../images/apps/8648c48d3ba747b1a3441048.gif" alt="BigBeachWatch Dynamic" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-8648c48d3ba747b1a3441048"><a href="https://apps.repebble.com/8648c48d3ba747b1a3441048">BigBeachWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.07.00</span></h2>
+<a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic/" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/snrkl-labs.html" title="More from this developer">snrkl labs</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">A tropical bay drawn in pixel art that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. (Stormy is done, but waiting for Pebble to add &quot;Stormy&quot; as…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5511c304c496d8aa9f00002c" data-search-exclude><img src="../images/apps/5511c304c496d8aa9f00002c.png" alt="BigDotz" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-5511c304c496d8aa9f00002c"><a href="https://apps.repebble.com/5511c304c496d8aa9f00002c">BigDotz</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4</span></h2>
@@ -927,10 +938,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bebba97cf158462aa7db80f5" data-search-exclude><img src="../images/apps/bebba97cf158462aa7db80f5.png" alt="BigFireWatch Dynamic" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.05.00</span></h2>
+<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.07.00</span></h2>
 <a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/snrkl-labs.html" title="More from this developer">snrkl labs</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-11-24</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A fire-lookout tower in the mountains, drawn in pixel art, that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. The tower shows your watch status…</p>
 </div>
@@ -1279,10 +1290,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5502d67eaab67c67a50000c6" data-search-exclude><img src="../images/apps/5502d67eaab67c67a50000c6.gif" alt="Binary Watch" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5502d67eaab67c67a50000c6"><a href="https://apps.repebble.com/5502d67eaab67c67a50000c6">Binary Watch</a> <span class="app-version" title="Latest version" data-search-exclude>v4.7.0</span></h2>
+<h2 class="app-name" id="app-5502d67eaab67c67a50000c6"><a href="https://apps.repebble.com/5502d67eaab67c67a50000c6">Binary Watch</a> <span class="app-version" title="Latest version" data-search-exclude>v4.8.0</span></h2>
 <a class="app-source" href="https://github.com/delda/pebble-BinaryWatchFace" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/davide-dell-erba.html" title="More from this developer">Davide Dell&#x27;Erba</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-03-13</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-03-13</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A binary clock is a clock that displays the time in a binary format. The first row is for hours, the second for minutes. Configurable options: - Colors palette - Different shapes for dots …</p>
 </div>
@@ -1897,30 +1908,19 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-72ce0dc7c99a43aab1250c9c"><a href="https://apps.repebble.com/72ce0dc7c99a43aab1250c9c">BRUTAL</a> <span class="app-version" title="Latest version" data-search-exclude>v5.3.0</span></h2>
 <a class="app-source" href="https://git.benstokman.me/benjistokman/brutal" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/benjistokman.html" title="More from this developer">benjistokman</a></div>
+<div class="app-dev">by <a href="../developers/irek-8969b2.html" title="More from this developer">irek</a> · <a href="https://forum.rebble.io/t/275" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-09-09</span> <span title="Latest release in the app store">Updated 2026-09-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Fork of BRUTAL watch face to support Flint and Emery platforms</p>
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.rebble.io/en_US/application/67c751c6d2acb30009a3c812" data-search-exclude><img src="../images/apps/67c751c6d2acb30009a3c812.png" alt="BRUTAL" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-67c751c6d2acb30009a3c812"><a href="https://apps.rebble.io/en_US/application/67c751c6d2acb30009a3c812">BRUTAL</a> <span class="app-version" title="Latest version" data-search-exclude>v5.4</span></h2>
-<a class="app-source" href="https://github.com/ir33k/brutal" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/irek.html" title="More from this developer">irek</a> · <a href="https://forum.rebble.io/t/275" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2025-03-04</span> <span title="Latest release in the app store">Updated 2026-08-27</span> <span>Rebble App Store</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Basic watchface with big time made with custom fonts resembling huge buildings of brutalist architecture. Created during Rebble Hackathon #002. - Big digital time 12h/24h - Customizable text lines…</p>
-</div>
-</div>
-<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/8cd850ae97844eaa98e94e2e" data-search-exclude><img src="../images/apps/8cd850ae97844eaa98e94e2e.png" alt="BrutalTimeStyle" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-8cd850ae97844eaa98e94e2e"><a href="https://apps.repebble.com/8cd850ae97844eaa98e94e2e">BrutalTimeStyle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3</span></h2>
+<h2 class="app-name" id="app-8cd850ae97844eaa98e94e2e"><a href="https://apps.repebble.com/8cd850ae97844eaa98e94e2e">BrutalTimeStyle</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0</span></h2>
 <a class="app-source" href="https://www.github.com/PebbleYYC/BrutalTimeStyle" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/pebbleyyc.html" title="More from this developer">PebbleYYC</a> · <a href="https://forum.rebble.io/t/928" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-29</span> <span title="Latest release in the app store">Updated 2026-05-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-29</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">This is just a combination of two of my favourite watchfaces: Timestyle (by Freakified) and Brutal (by Irek). ALL credit actually goes to them. I&#x27;ve loved using this, and thought I&#x27;d share. If I&#x27;m…</p>
 </div>

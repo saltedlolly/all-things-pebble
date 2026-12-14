@@ -13,7 +13,7 @@ hide:
 
 # rootatoskr
 
-*2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/rootatoskr_276bd734350723cfd8060775) · [GitHub (rootatoskr)](https://github.com/rootatoskr)
 

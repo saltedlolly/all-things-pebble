@@ -13,7 +13,7 @@ hide:
 
 # Norulab
 
-*1 watchface · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/norulab_a96f38dabd7ed5b78bf28318) · [GitHub (Norulab)](https://github.com/Norulab) · [Website (norulab.com)](https://norulab.com/)
 

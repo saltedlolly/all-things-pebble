@@ -13,7 +13,7 @@ hide:
 
 # Alec Hudson
 
-*3 watchfaces · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alec-hudson_4462b3475108118213285c80) · [GitHub (alechudson)](https://github.com/alechudson)
 

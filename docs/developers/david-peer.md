@@ -13,7 +13,7 @@ hide:
 
 # David Peer
 
-*4 watchfaces and 2 apps · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*4 watchfaces and 2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/david-peer_68fb6df5d3c6e4000885b8f5) · [GitHub (peerdavid)](https://github.com/peerdavid) · [Website (paypal.com)](https://www.paypal.com/donate/?hosted_button_id=Y4PDJU84LC3N2)
 
@@ -26,15 +26,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/david-peer_68fb6df5
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="pebble mesh" data-released="2026-02-28" data-updated="2026-11-19">
+<div class="app-card" data-type="watchface" data-title="pebble mesh" data-released="2026-02-28" data-updated="2026-12-14">
 <a class="app-shot" href="https://apps.repebble.com/20546b1dc76e4eb0aa4cbc1f" data-search-exclude><img src="../images/apps/20546b1dc76e4eb0aa4cbc1f.gif" alt="Pebble Mesh" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-20546b1dc76e4eb0aa4cbc1f"><a href="https://apps.repebble.com/20546b1dc76e4eb0aa4cbc1f">Pebble Mesh</a> <span class="app-version" title="Latest version" data-search-exclude>v1.68</span></h2>
+<h2 class="app-name" id="app-20546b1dc76e4eb0aa4cbc1f"><a href="https://apps.repebble.com/20546b1dc76e4eb0aa4cbc1f">Pebble Mesh</a> <span class="app-version" title="Latest version" data-search-exclude>v1.75</span></h2>
 <a class="app-source" href="https://github.com/peerdavid/pebble-mesh" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/592" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-02-28</span> <span title="Latest release in the app store">Updated 2026-11-19</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-02-28</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time</div>
-<p class="app-desc">Pebble Mesh is an open-source, retro-digital watch face designed for maximum clarity and essential stats. This face features a signature dot-matrix grid background that gives it a crisp…</p>
+<p class="app-desc">Pebble Mesh is an open-source, minimal watch face designed for maximum clarity and essential stats. This face features a signature dot-matrix grid background that gives it a crisp, monochrome, and…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="librehealth" data-released="2026-03-15" data-updated="2026-11-19">

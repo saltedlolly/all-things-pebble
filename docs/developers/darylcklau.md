@@ -13,9 +13,9 @@ hide:
 
 # darylcklau
 
-*1 app · Last updated 2026-12-07 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/unknown_2833203106a2553262c4c93b) · [GitHub (darylcklau)](https://github.com/darylcklau)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/darylcklau_2833203106a2553262c4c93b) · [GitHub (darylcklau)](https://github.com/darylcklau)
 
 </div>
 </div>
