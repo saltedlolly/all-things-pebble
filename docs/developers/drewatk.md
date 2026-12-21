@@ -13,7 +13,7 @@ hide:
 
 # drewatk
 
-*2 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/drewatk_57597dd706738d271e000020) · [GitHub (drewatk)](https://github.com/drewatk)
 

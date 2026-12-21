@@ -13,7 +13,7 @@ hide:
 
 # Nolan Foster
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/nolan-foster_cd49c75134a78749095da344) · [GitHub (NolanFoster)](https://github.com/NolanFoster)
 

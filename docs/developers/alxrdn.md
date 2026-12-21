@@ -13,7 +13,7 @@ hide:
 
 # alxrdn
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alxrdn_d54f6d2f33d474088cb23369)
 
@@ -21,13 +21,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alxrdn_d54f6d2f33d4
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="squircle" data-released="2026-12-14" data-updated="2026-12-14">
+<div class="app-card" data-type="watchface" data-title="squircle" data-released="2026-12-14" data-updated="2026-12-16">
 <a class="app-shot" href="https://apps.repebble.com/06d21eecf093461e87004542" data-search-exclude><img src="../images/apps/06d21eecf093461e87004542.gif" alt="Squircle" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-06d21eecf093461e87004542"><a href="https://apps.repebble.com/06d21eecf093461e87004542">Squircle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-06d21eecf093461e87004542"><a href="https://apps.repebble.com/06d21eecf093461e87004542">Squircle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://codefloe.com/alxrdn/pebble-watchfaces" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Squircle is an analog watchface for the Pebble Time 2. Its dial is a square with rounded corners, and you choose how it looks. - The 12 numbers, or only 12, 3, 6 and 9. - Eight fonts, each normal…</p>
 </div>

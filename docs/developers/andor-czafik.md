@@ -13,7 +13,7 @@ hide:
 
 # Andor Czafik
 
-*4 watchfaces and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*4 watchfaces and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/andor-czafik_56dc8ce0c74e8e218b00001f) · [GitHub (czandor)](https://github.com/czandor) · [Website (czandor.hu)](http://czandor.hu/pebble/ninetime/)
 

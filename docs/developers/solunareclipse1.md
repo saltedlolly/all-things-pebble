@@ -13,7 +13,7 @@ hide:
 
 # solunareclipse1
 
-*2 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/solunareclipse1_66993dda99ef950007b711b9) · [Codeberg (solunareclipse1)](https://codeberg.org/solunareclipse1)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*202 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*204 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -119,6 +119,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-11-22</span> <span title="Latest release in the app store">Updated 2014-11-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">This Watchface helps you to keep monitoring your web app&#x27;s status through New Relic API.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/cb4bd18ea88046edab35c026" data-search-exclude><img src="../images/apps/cb4bd18ea88046edab35c026.png" alt="Magnetique by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-cb4bd18ea88046edab35c026"><a href="https://apps.repebble.com/cb4bd18ea88046edab35c026">Magnetique by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Mechanical dots flip in a diagonal wave across the hour and minute rows. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1224,10 +1235,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/63792649c6c24a000a815e70" data-search-exclude><img src="../images/apps/63792649c6c24a000a815e70.gif" alt="Minimalin Reborn" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-63792649c6c24a000a815e70"><a href="https://apps.repebble.com/63792649c6c24a000a815e70">Minimalin Reborn</a> <span class="app-version" title="Latest version" data-search-exclude>v2.13.0</span></h2>
+<h2 class="app-name" id="app-63792649c6c24a000a815e70"><a href="https://apps.repebble.com/63792649c6c24a000a815e70">Minimalin Reborn</a> <span class="app-version" title="Latest version" data-search-exclude>v2.14.0</span></h2>
 <a class="app-source" href="https://github.com/lanrat/minimalin-reborn" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/vorsk.html" title="More from this developer">vorsk</a> · <a href="https://forum.rebble.io/t/760" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2022-11-19</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2022-11-19</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Minimalin is a fully customizable watchface that blends analog and digital for a modern and elegant look.Minimalin uses Nupe, a custom font with numbers and icons, optimized with bitmap mapping to…</p>
 </div>
@@ -1290,10 +1301,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/6617645c46ea9f09c2b1558c" data-search-exclude><img src="../images/apps/6617645c46ea9f09c2b1558c.png" alt="Minitrix2" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6617645c46ea9f09c2b1558c"><a href="https://apps.rebble.io/en_US/application/6617645c46ea9f09c2b1558c">Minitrix2</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.0</span></h2>
+<h2 class="app-name" id="app-6617645c46ea9f09c2b1558c"><a href="https://apps.rebble.io/en_US/application/6617645c46ea9f09c2b1558c">Minitrix2</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.1</span></h2>
 <a class="app-source" href="https://github.com/lavglaab/minitrix2-pebble/" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/lavendork.html" title="More from this developer">lavendork</a> · <a href="https://forum.rebble.io/t/989" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2024-04-11</span> <span title="Latest release in the app store">Updated 2026-07-25</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2024-04-11</span> <span title="Latest release in the app store">Updated 2026-12-17</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">The ultimate Ben 10 watch face for Pebble! A successor to my first Pebble watch face, with even cooler looks. Features: - Light changes color for Recharge Mode (low battery) and DNA Scan Mode…</p>
 </div>
@@ -1389,10 +1400,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52bb213af9846878c200015b" data-search-exclude><img src="../images/apps/52bb213af9846878c200015b.gif" alt="Modern" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.10</span></h2>
+<h2 class="app-name" id="app-52bb213af9846878c200015b"><a href="https://apps.repebble.com/52bb213af9846878c200015b">Modern</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.11</span></h2>
 <a class="app-source" href="https://github.com/zalewszczak/pebble-modern-watchface" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/ukasz-zalewski.html" title="More from this developer">Łukasz Zalewski</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-25</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2</div>
 <p class="app-desc">NEW: Round support! Modern is back, built for another decade of pebbles. Now with latest bells and whistles: - weather info - astronomy info (moon phase, planets, meteor showers, ISS, Aurora KP…</p>
 </div>
@@ -1455,12 +1466,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6a57546ab6d159000924963b" data-search-exclude><img src="../images/apps/6a57546ab6d159000924963b.png" alt="ModernAnalogWatch" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a57546ab6d159000924963b"><a href="https://apps.repebble.com/6a57546ab6d159000924963b">ModernAnalogWatch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.3</span></h2>
+<h2 class="app-name" id="app-6a57546ab6d159000924963b"><a href="https://apps.repebble.com/6a57546ab6d159000924963b">ModernAnalogWatch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/EladDv/ModernAnalog" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/eladdvash.html" title="More from this developer">EladDvash</a> · <a href="https://forum.rebble.io/t/1158" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-07-15</span> <span title="Latest release in the app store">Updated 2026-07-17</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Modern Analog is a configurable hybrid digital watchface for Pebble Time 2. It keeps the visual rhythm of a classic clock face without using hands: the current hour is highlighted in white, while…</p>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-07-15</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Modern Analog is a configurable hybrid digital watchface for Pebble Time 2 and Pebble Round 2. It keeps the visual rhythm of a classic clock face without using hands: the current hour is…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1675,12 +1686,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6aad8bd5d8f3d60008ca0b99" data-search-exclude><img src="../images/apps/6aad8bd5d8f3d60008ca0b99.gif" alt="Monolith" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6aad8bd5d8f3d60008ca0b99"><a href="https://apps.repebble.com/6aad8bd5d8f3d60008ca0b99">Monolith</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
+<h2 class="app-name" id="app-6aad8bd5d8f3d60008ca0b99"><a href="https://apps.repebble.com/6aad8bd5d8f3d60008ca0b99">Monolith</a> <span class="app-version" title="Latest version" data-search-exclude>v1.9.0</span></h2>
 <a class="app-source" href="https://github.com/astosia/monolith" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1369" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-18</span> <span title="Latest release in the app store">Updated 2026-09-21</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-18</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Simple watchface with really large easy to read digits, and configurable layout and colours. Live preview in Settings page Features: - Show or hide battery meter (line at the bottom of the screen)…</p>
+<p class="app-desc">Simple watchface with really big easy to read time, and configurable layout and colours. Now with live preview in Settings page Features: - Show or hide battery meter (line at the bottom of the…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1912,6 +1923,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-30</span> <span title="Latest release in the app store">Updated 2026-09-09</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Mosaic Grid turns the Pebble Time 2 display into a compact modernist poster. A smooth launch animation builds the grid from a red canvas: the time panel slides in from the left, then the lower…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/87d94cb79a404f768ee6d434" data-search-exclude><img src="../images/apps/87d94cb79a404f768ee6d434.png" alt="Motel 59 by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-87d94cb79a404f768ee6d434"><a href="https://apps.repebble.com/87d94cb79a404f768ee6d434">Motel 59 by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">An angled neon sign shows the time between two stars. A spark slides along the top rail. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
 </div>
 </div>
 <div class="app-card">

@@ -13,14 +13,184 @@ hide:
 
 # Norulab
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*16 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/norulab_a96f38dabd7ed5b78bf28318) · [GitHub (Norulab)](https://github.com/Norulab) · [Website (norulab.com)](https://norulab.com/)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/norulab_a96f38dabd7ed5b78bf28318) · [GitHub (Norulab)](https://github.com/Norulab) · [Website (norulab.com)](https://norulab.com/en/watch-faces/#atelier-15)
 
 </div>
+</div>
+
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>16</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>16</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="siq by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/f2ab33a4588646e1821dad67" data-search-exclude><img src="../images/apps/f2ab33a4588646e1821dad67.png" alt="Siq by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f2ab33a4588646e1821dad67"><a href="https://apps.repebble.com/f2ab33a4588646e1821dad67">Siq by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A tiny caravan crosses the canyon below a sun that sinks through the hour. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="semaine by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/289b10a828d34eef818f0ef4" data-search-exclude><img src="../images/apps/289b10a828d34eef818f0ef4.png" alt="Semaine by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-289b10a828d34eef818f0ef4"><a href="https://apps.repebble.com/289b10a828d34eef818f0ef4">Semaine by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Seven bars mark Monday through Sunday. The current day grows as the hours pass. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="quai 08 by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/79764cfdac024d43883c4d7a" data-search-exclude><img src="../images/apps/79764cfdac024d43883c4d7a.png" alt="Quai 08 by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-79764cfdac024d43883c4d7a"><a href="https://apps.repebble.com/79764cfdac024d43883c4d7a">Quai 08 by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The two panels show hours and minutes, with the day of the month above the split board. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="plein jour by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/260af6f5a4bc4d8d895d23c8" data-search-exclude><img src="../images/apps/260af6f5a4bc4d8d895d23c8.png" alt="Plein jour by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-260af6f5a4bc4d8d895d23c8"><a href="https://apps.repebble.com/260af6f5a4bc4d8d895d23c8">Plein jour by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The outer ring turns once per day. Stacked digits show hours above minutes. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="palmette by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/dbf5e105956e4e81914fbf75" data-search-exclude><img src="../images/apps/dbf5e105956e4e81914fbf75.png" alt="Palmette by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-dbf5e105956e4e81914fbf75"><a href="https://apps.repebble.com/dbf5e105956e4e81914fbf75">Palmette by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Two hands sweep a fan-shaped dial. The shorter hand shows hours and the accent hand shows minutes. Tap your watch to replay the short animation. Runs offline with no phone connection or settings…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="motel 59 by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/87d94cb79a404f768ee6d434" data-search-exclude><img src="../images/apps/87d94cb79a404f768ee6d434.png" alt="Motel 59 by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-87d94cb79a404f768ee6d434"><a href="https://apps.repebble.com/87d94cb79a404f768ee6d434">Motel 59 by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">An angled neon sign shows the time between two stars. A spark slides along the top rail. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="magnetique by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/cb4bd18ea88046edab35c026" data-search-exclude><img src="../images/apps/cb4bd18ea88046edab35c026.png" alt="Magnetique by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-cb4bd18ea88046edab35c026"><a href="https://apps.repebble.com/cb4bd18ea88046edab35c026">Magnetique by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Mechanical dots flip in a diagonal wave across the hour and minute rows. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="ligne de fuite by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/5af3df6c45d944b78b409965" data-search-exclude><img src="../images/apps/5af3df6c45d944b78b409965.png" alt="Ligne de fuite by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5af3df6c45d944b78b409965"><a href="https://apps.repebble.com/5af3df6c45d944b78b409965">Ligne de fuite by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A pixel coupe drives toward the setting sun. Its rear lights pulse below the digital time. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="impulsion by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/21c9a38f2fd94a1899f44384" data-search-exclude><img src="../images/apps/21c9a38f2fd94a1899f44384.png" alt="Impulsion by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-21c9a38f2fd94a1899f44384"><a href="https://apps.repebble.com/21c9a38f2fd94a1899f44384">Impulsion by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">An animated pulse follows the waveform. Read the hours above the crest and minutes below. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="en marge by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/bf22d8cd805b44cb9ec34695" data-search-exclude><img src="../images/apps/bf22d8cd805b44cb9ec34695.png" alt="En marge by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-bf22d8cd805b44cb9ec34695"><a href="https://apps.repebble.com/bf22d8cd805b44cb9ec34695">En marge by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Read hours above minutes. The small number in the margin is the day of the month. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="eclisse by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/be9e6396b2cd476ab9b7090b" data-search-exclude><img src="../images/apps/be9e6396b2cd476ab9b7090b.png" alt="Eclisse by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-be9e6396b2cd476ab9b7090b"><a href="https://apps.repebble.com/be9e6396b2cd476ab9b7090b">Eclisse by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A small balance wheel oscillates under the crossed bridge of an analog dial. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="echappee by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/4b29f9269d7d400fb1eb5984" data-search-exclude><img src="../images/apps/4b29f9269d7d400fb1eb5984.png" alt="Echappee by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-4b29f9269d7d400fb1eb5984"><a href="https://apps.repebble.com/4b29f9269d7d400fb1eb5984">Echappee by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Two racing numbers carry the hours and minutes along a diagonal. Stripes race in opposite directions. Tap your watch to replay the short animation. Runs offline with no phone connection or…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="bauhaus by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/46eebf5317a64f83ad148181" data-search-exclude><img src="../images/apps/46eebf5317a64f83ad148181.png" alt="Bauhaus by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-46eebf5317a64f83ad148181"><a href="https://apps.repebble.com/46eebf5317a64f83ad148181">Bauhaus by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Read hours in the middle and minutes in a moving round window. The minute stays readable in motion. Tap your watch to replay the short animation. Runs offline with no phone connection or settings…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="banquise by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/158cde98dc86426d829914d7" data-search-exclude><img src="../images/apps/158cde98dc86426d829914d7.png" alt="Banquise by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-158cde98dc86426d829914d7"><a href="https://apps.repebble.com/158cde98dc86426d829914d7">Banquise by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Read the hours in the sky and minutes under the ice. The little orca dives deeper through the hour. Tap your watch to replay the short animation. Runs offline with no phone connection or settings…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="balise by norulab" data-released="2026-12-20" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/19ed9db7f8094131b96284eb" data-search-exclude><img src="../images/apps/19ed9db7f8094131b96284eb.png" alt="Balise by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-19ed9db7f8094131b96284eb"><a href="https://apps.repebble.com/19ed9db7f8094131b96284eb">Balise by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The radar follows the minute hand. Read the battery level in the small gauge below the time. Tap your watch to replay the short animation. Runs offline with no phone connection or settings…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="papier by norulab" data-released="2026-12-03" data-updated="2026-12-03">
 <a class="app-shot" href="https://apps.repebble.com/88b952f496c0410ea3f84a84" data-search-exclude><img src="../images/apps/88b952f496c0410ea3f84a84.png" alt="Papier by Norulab" loading="lazy"></a>
 <div class="app-info">

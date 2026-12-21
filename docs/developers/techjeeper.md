@@ -13,7 +13,7 @@ hide:
 
 # TechJeeper
 
-*21 watchfaces and 10 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*21 watchfaces and 10 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/techjeeper_e91bf961199602727bb7cf3a) · [GitHub (TechJeeper)](https://github.com/TechJeeper)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/techjeeper_e91bf961
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="koi pond zenith" data-released="2026-11-03" data-updated="2026-12-19">
+<a class="app-shot" href="https://apps.repebble.com/41397a74a81f4c2dbe96634c" data-search-exclude><img src="../images/apps/41397a74a81f4c2dbe96634c.png" alt="Koi Pond Zenith" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-41397a74a81f4c2dbe96634c"><a href="https://apps.repebble.com/41397a74a81f4c2dbe96634c">Koi Pond Zenith</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<a class="app-source" href="https://github.com/TechJeeper/Koi-Pond-Zenith" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-03</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
+<p class="app-desc">Koi Pond Zenith is a calm top-down pond where two koi swim the rim like clock hands. White koi marks the hour. Orange koi marks the minute. An optional lily on the ring tracks the seconds.</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="jeep trails" data-released="2026-11-15" data-updated="2026-11-15">
 <a class="app-shot" href="https://apps.repebble.com/08c15e25a12c450c9def19d2" data-search-exclude><img src="../images/apps/08c15e25a12c450c9def19d2.png" alt="Jeep Trails" loading="lazy"></a>
 <div class="app-info">
@@ -112,17 +123,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/techjeeper_e91bf961
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-03</span> <span title="Latest release in the app store">Updated 2026-11-03</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
 <p class="app-desc">Pixel Constellations turns your wrist into a night sky. Stars slowly draw pixelated lines between each other, forming constellations that spell out the digital time. Each minute the sky redraws —…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="koi pond zenith" data-released="2026-11-03" data-updated="2026-11-03">
-<a class="app-shot" href="https://apps.repebble.com/41397a74a81f4c2dbe96634c" data-search-exclude><img src="../images/apps/41397a74a81f4c2dbe96634c.png" alt="Koi Pond Zenith" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-41397a74a81f4c2dbe96634c"><a href="https://apps.repebble.com/41397a74a81f4c2dbe96634c">Koi Pond Zenith</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
-<a class="app-source" href="https://github.com/TechJeeper/Koi-Pond-Zenith" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-03</span> <span title="Latest release in the app store">Updated 2026-11-03</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
-<p class="app-desc">Koi Pond Zenith is a calm top-down pond where two koi swim the rim like clock hands. White koi marks the hour. Orange koi marks the minute. An optional lily on the ring tracks the seconds.</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="steampunk owl face" data-released="2026-11-02" data-updated="2026-11-02">

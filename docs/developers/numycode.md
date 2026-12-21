@@ -13,7 +13,7 @@ hide:
 
 # numycode
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/numycode_27fc064a25e9563aff7fcf90) · [GitHub (numycode)](https://github.com/numycode)
 

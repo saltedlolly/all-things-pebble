@@ -13,7 +13,7 @@ hide:
 
 # KOJIPU
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/kojipu_e69bbd1fe7b3fb79f624601c) · [GitHub (kojipu-kk)](https://github.com/kojipu-kk) · [Website (kojipu.com)](https://kojipu.com)
 

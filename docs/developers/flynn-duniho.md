@@ -13,9 +13,9 @@ hide:
 
 # Flynn Duniho
 
-*5 watchfaces and 6 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*5 watchfaces and 6 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
-Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/67bd48a737d408000a74f7d7/1) · [Pebble App Store](https://apps.repebble.com/apps/dev/flynn-duniho_67bd48a737d408000a74f7d7) · [GitHub (FlynnD273)](https://github.com/FlynnD273) · [Website (flynnd273.github.io)](https://flynnd273.github.io/)
+Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/67bd48a737d408000a74f7d7/1) · [GitHub (FlynnD273)](https://github.com/FlynnD273) · [Website (flynnd273.github.io)](https://flynnd273.github.io/)
 
 </div>
 </div>
@@ -71,12 +71,12 @@ Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/67bd48a737d4080
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="smooth counter" data-released="2026-02-05" data-updated="2026-03-03">
-<a class="app-shot" href="https://apps.repebble.com/69840d77623fe200090616d3" data-search-exclude><img src="../images/apps/69840d77623fe200090616d3.gif" alt="Smooth Counter" loading="lazy"></a>
+<a class="app-shot" href="https://apps.rebble.io/en_US/application/69840d77623fe200090616d3" data-search-exclude><img src="../images/apps/69840d77623fe200090616d3.png" alt="Smooth Counter" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69840d77623fe200090616d3"><a href="https://apps.repebble.com/69840d77623fe200090616d3">Smooth Counter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2</span></h2>
+<h2 class="app-name" id="app-69840d77623fe200090616d3"><a href="https://apps.rebble.io/en_US/application/69840d77623fe200090616d3">Smooth Counter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2</span></h2>
 <a class="app-source" href="https://github.com/FlynnD273/smooth-counter" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/614" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-02-05</span> <span title="Latest release in the app store">Updated 2026-03-03</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-02-05</span> <span title="Latest release in the app store">Updated 2026-03-03</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A simple counter app with nice animations that lets you highlight every N numbers.</p>
 </div>

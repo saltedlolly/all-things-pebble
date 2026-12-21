@@ -13,7 +13,7 @@ hide:
 
 # Eric BERGELIN
 
-*2 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eric-bergelin_52cc26b045ffdd1c56000157)
 

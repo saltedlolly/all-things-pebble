@@ -13,7 +13,7 @@ hide:
 
 # EchoLalia
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/echolalia_10533604cb53ab9af777b71c) · [GitHub (echo-lalia)](https://github.com/echo-lalia)
 

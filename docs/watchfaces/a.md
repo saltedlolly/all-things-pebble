@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · **A** · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*146 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*149 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -515,6 +515,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-28</span> <span title="Latest release in the app store">Updated 2026-09-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A calm watchface built around the two things you actually look down for: what&#x27;s coming up, and what the sky is doing. Three blocks on a plain field, nothing else. DATE - weekday and day number…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/9442833d465f4165aa428afc" data-search-exclude><img src="../images/apps/9442833d465f4165aa428afc.png" alt="Almanac 2" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-9442833d465f4165aa428afc"><a href="https://apps.repebble.com/9442833d465f4165aa428afc">Almanac 2</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.0</span></h2>
+<a class="app-source" href="https://github.com/RevMikeG/Almanac" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/revmikeg.html" title="More from this developer">RevMikeG</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-21</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">A clean, uncluttered watchface built around the two things you want to know at a glance: what&#x27;s coming up and what the weather is doing. Enhanced with native calendar integration for Sailfish OS…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1112,6 +1123,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/eb15c8e059634e178feab3d6" data-search-exclude><img src="../images/apps/eb15c8e059634e178feab3d6.png" alt="Arc" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-eb15c8e059634e178feab3d6"><a href="https://apps.repebble.com/eb15c8e059634e178feab3d6">Arc</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/famichu/PebbleArc" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/famichu.html" title="More from this developer">famichu</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Arc is a round watchface for the Pebble Round 2 (gabbro), laid out at the native 260x260 size: a large thin clock, a date line you can write Japanese-style with kanji weekdays or US-style, and up…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52bdadff83ed912a860000a1" data-search-exclude><img src="../images/apps/52bdadff83ed912a860000a1.png" alt="Arc" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-52bdadff83ed912a860000a1"><a href="https://apps.repebble.com/52bdadff83ed912a860000a1">Arc</a> <span class="app-version" title="Latest version" data-search-exclude>v3.3</span></h2>
@@ -1200,6 +1222,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/1e756e7534434c33b4334243" data-search-exclude><img src="../images/apps/1e756e7534434c33b4334243.png" alt="ArcDot" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-1e756e7534434c33b4334243"><a href="https://apps.repebble.com/1e756e7534434c33b4334243">ArcDot</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.2</span></h2>
+<a class="app-source" href="https://github.com/robotfishe/pebble-arcdot" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/robotfishe.html" title="More from this developer">robotfishe</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-19</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">ArcDot is a dot-matrix-style watchface built for the Pebble Round 2 with a focus on useful, glanceable information. An arc along the top of the face tracks your agenda for the next 12 hours, with…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/fe84cab39618424480b5b4f6" data-search-exclude><img src="../images/apps/fe84cab39618424480b5b4f6.gif" alt="Archery" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-fe84cab39618424480b5b4f6"><a href="https://apps.repebble.com/fe84cab39618424480b5b4f6">Archery</a> <span class="app-version" title="Latest version" data-search-exclude>v1.10</span></h2>
@@ -1235,10 +1268,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/40d48d07d398413fbe331dc3" data-search-exclude><img src="../images/apps/40d48d07d398413fbe331dc3.png" alt="ARCs" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-40d48d07d398413fbe331dc3"><a href="https://apps.repebble.com/40d48d07d398413fbe331dc3">ARCs</a> <span class="app-version" title="Latest version" data-search-exclude>v3.2.0</span></h2>
+<h2 class="app-name" id="app-40d48d07d398413fbe331dc3"><a href="https://apps.repebble.com/40d48d07d398413fbe331dc3">ARCs</a> <span class="app-version" title="Latest version" data-search-exclude>v3.4.0</span></h2>
 <a class="app-source" href="https://github.com/thementalgoose/pebble-arcs" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/jordan-fisher.html" title="More from this developer">Jordan Fisher</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Simple pebble watchface with indicator arcs in 4 corners of the display - Support for 12/24h times - Support for all watch types and sizes - Configurable colors for each indicators - Configurable…</p>
 </div>

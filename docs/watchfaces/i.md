@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · **I** · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*56 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*57 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -146,10 +146,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/79af33b3bee04389846691c7" data-search-exclude><img src="../images/apps/79af33b3bee04389846691c7.png" alt="Implant" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-79af33b3bee04389846691c7"><a href="https://apps.repebble.com/79af33b3bee04389846691c7">Implant</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-79af33b3bee04389846691c7"><a href="https://apps.repebble.com/79af33b3bee04389846691c7">Implant</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/boredcircuits/implant" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/bored-circuits.html" title="More from this developer">Bored Circuits</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-04</span> <span title="Latest release in the app store">Updated 2026-10-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-04</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">We are the Borg. Lower your shields and surrender your Pebble. Your technological and biological distinctiveness will be added to our own. Resistance is futile. After assimilation, your implant…</p>
 </div>
@@ -174,6 +174,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-01-15</span> <span title="Latest release in the app store">Updated 2014-01-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Imprécise is a french textual watchface, printing hour with a variable (im)precision. Date of the year is shown at the top of the screen. A line at the bottom shows the battery charge (the shorter…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/21c9a38f2fd94a1899f44384" data-search-exclude><img src="../images/apps/21c9a38f2fd94a1899f44384.png" alt="Impulsion by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-21c9a38f2fd94a1899f44384"><a href="https://apps.repebble.com/21c9a38f2fd94a1899f44384">Impulsion by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">An animated pulse follows the waveform. Read the hours above the crest and minutes below. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
 </div>
 </div>
 <div class="app-card">

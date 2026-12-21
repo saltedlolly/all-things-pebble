@@ -13,7 +13,7 @@ hide:
 
 # Linerly
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/linerly_6933d1b1d049f400089f6b4e) · [Codeberg (nontrinsic)](https://codeberg.org/nontrinsic) · [Website (nontrinsic.linerly.xyz)](https://nontrinsic.linerly.xyz)
 

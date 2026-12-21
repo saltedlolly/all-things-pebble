@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · **T** · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*271 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*273 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -135,10 +135,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.3.0</span></h2>
+<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.5.0</span></h2>
 <a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
 </div>
@@ -797,7 +797,7 @@ hide:
 <div class="app-info">
 <h2 class="app-name" id="app-52ebb98e7d49766c72000025"><a href="https://apps.repebble.com/52ebb98e7d49766c72000025">TextWatch NO</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.</span></h2>
 <a class="app-source" href="https://github.com/iFlips/TextWatchNO" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/flips.html" title="More from this developer">Flips</a></div>
+<div class="app-dev">by <a href="../developers/flips-a2ecb7.html" title="More from this developer">Flips</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-01-31</span> <span title="Latest release in the app store">Updated 2014-02-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">A Norwegian version of TextWatch. Credits to the Pebble team for making the original watchface and Pebble forums user mmdumi for adding the source to GitHub.</p>
@@ -1376,6 +1376,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b21500d2f0438000906d63f" data-search-exclude><img src="../images/apps/6b21500d2f0438000906d63f.png" alt="Tide" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b21500d2f0438000906d63f"><a href="https://apps.repebble.com/6b21500d2f0438000906d63f">Tide</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/b123400/pebble-tide" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/b123400.html" title="More from this developer">b123400</a> · <a href="https://forum.rebble.io/t/1621" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-15</span> <span title="Latest release in the app store">Updated 2026-12-15</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A Pebble watch face that&#x27;s roughly the right time. It looks like a normal digital watch, but the time rises and falls like the tide: sometimes a few minutes ahead, sometimes a few minutes behind…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/048b7d4f35024867bc0099e8" data-search-exclude><img src="../images/apps/048b7d4f35024867bc0099e8.png" alt="Tide" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-048b7d4f35024867bc0099e8"><a href="https://apps.repebble.com/048b7d4f35024867bc0099e8">Tide</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
@@ -1417,6 +1428,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-04-26</span> <span title="Latest release in the app store">Updated 2025-04-26</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">a moderately useful watchface. displays the time in: - &quot;at which airport is it just past noon right now?&quot; o&#x27;clock (with an &quot;it&#x27;s 5pm somewhere&quot; option) - atproto tid - swatch internet time</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/f273edc3739b4ae1ae84f153" data-search-exclude><img src="../images/apps/f273edc3739b4ae1ae84f153.png" alt="tiid" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f273edc3739b4ae1ae84f153"><a href="https://apps.repebble.com/f273edc3739b4ae1ae84f153">tiid</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/warpr/tiid" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/kuno-woudt.html" title="More from this developer">Kuno Woudt</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">A watchface for people who have friends, family or coworkers all around the world. Six time zones are always visible around the edge, so you can see what time it is around the world. UTC is a…</p>
 </div>
 </div>
 <div class="app-card">
@@ -2390,12 +2412,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50" data-search-exclude><img src="../images/apps/3762c7ebd25c4f2e8f7dca50.png" alt="Travel Time" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-3762c7ebd25c4f2e8f7dca50"><a href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50">Travel Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.2</span></h2>
+<h2 class="app-name" id="app-3762c7ebd25c4f2e8f7dca50"><a href="https://apps.repebble.com/3762c7ebd25c4f2e8f7dca50">Travel Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.3</span></h2>
 <a class="app-source" href="https://github.com/AdamBearWA/PebbleTravelTime" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/adambearwa.html" title="More from this developer">AdamBearWA</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-13</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-06-13</span> <span title="Latest release in the app store">Updated 2026-12-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Shows local time and heart bpm as well as the time in up to 3 other cities</p>
+<p class="app-desc">Travel Time is a big clock showing your current local time, and a list of city times that you choose. On watches with a heart-rate sensor, your live heart rate sits just above the clock. Add…</p>
 </div>
 </div>
 <div class="app-card">

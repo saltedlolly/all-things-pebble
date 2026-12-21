@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*55 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*56 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -64,6 +64,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-03-06</span> <span title="Latest release in the app store">Updated 2026-03-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">You&#x27;re trapped in a hostile facility overrun by alien creatures. Move through the corridors, find and shoot every enemy before they reach you. Survive long enough to clear the level. Controls: up…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/11b9ed73c27f43b9b7a83ef7" data-search-exclude><img src="../images/apps/11b9ed73c27f43b9b7a83ef7.png" alt="Last Light App" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-11b9ed73c27f43b9b7a83ef7"><a href="https://apps.repebble.com/11b9ed73c27f43b9b7a83ef7">Last Light App</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.4</span></h2>
+<a class="app-source" href="https://github.com/882352340891237/last-light" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/987643987659853.html" title="More from this developer">987643987659853</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-21</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">The app version of the Last Light watchface. Pebble watchfaces can&#x27;t use touch yet, so this app runs the same face as a watch app, where taps and swipes work. Open it when you want more than the…</p>
 </div>
 </div>
 <div class="app-card">
@@ -553,10 +564,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/4a1b7995c8d142f099d98dbb" data-search-exclude><img src="../images/apps/4a1b7995c8d142f099d98dbb.gif" alt="Lovense Remote" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-4a1b7995c8d142f099d98dbb"><a href="https://apps.repebble.com/4a1b7995c8d142f099d98dbb">Lovense Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-4a1b7995c8d142f099d98dbb"><a href="https://apps.repebble.com/4a1b7995c8d142f099d98dbb">Lovense Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/MrArron/Lovense-Pebble-Control" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/arron.html" title="More from this developer">Arron</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">CC0-1.0</span> <span title="First published in the app store">Released 2026-09-16</span> <span title="Latest release in the app store">Updated 2026-11-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">CC0-1.0</span> <span title="First published in the app store">Released 2026-09-16</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Control your Lovense toy discreetly from your wrist. Choose an open Basic remote-control face, or a Discrete face (Analog or Digital) that looks like an ordinary watch to everyone but you —…</p>
 </div>

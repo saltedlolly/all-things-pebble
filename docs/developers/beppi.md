@@ -13,7 +13,7 @@ hide:
 
 # beppi
 
-*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/beppi_d57c492e47aa8fb3ebfdc89a) · [Codeberg (beppi)](https://codeberg.org/beppi)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/beppi_d57c492e47aa8
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="runlog" data-released="2026-11-30" data-updated="2026-12-17">
+<a class="app-shot" href="https://apps.repebble.com/df51d55d06774252bd995f65" data-search-exclude><img src="../images/apps/df51d55d06774252bd995f65.png" alt="RunLog" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-df51d55d06774252bd995f65"><a href="https://apps.repebble.com/df51d55d06774252bd995f65">RunLog</a> <span class="app-version" title="Latest version" data-search-exclude>v4.3.0</span></h2>
+<a class="app-source" href="https://codeberg.org/beppi/pebble-runlog" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Record runs, walks, bike rides and hikes on Pebble Time 2 using your phone&#x27;s GPS. See distance, pace or cycling speed, ascent and heart rate on your wrist. Review routes and splits in the Pebble…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="spectrum" data-released="2026-06-24" data-updated="2026-12-14">
 <a class="app-shot" href="https://apps.repebble.com/2b03259d03b14c1c8e139371" data-search-exclude><img src="../images/apps/2b03259d03b14c1c8e139371.png" alt="Spectrum" loading="lazy"></a>
 <div class="app-info">
@@ -35,17 +46,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/beppi_d57c492e47aa8
 <div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-06-24</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Spectrum brings the look of misregistered colour to a black Pebble Time 2 display. Each white digit has a magenta impression on the left and a cyan one on the right. A rainbow battery meter runs…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="runlog" data-released="2026-11-30" data-updated="2026-12-02">
-<a class="app-shot" href="https://apps.repebble.com/df51d55d06774252bd995f65" data-search-exclude><img src="../images/apps/df51d55d06774252bd995f65.png" alt="RunLog" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-df51d55d06774252bd995f65"><a href="https://apps.repebble.com/df51d55d06774252bd995f65">RunLog</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2.0</span></h2>
-<a class="app-source" href="https://codeberg.org/beppi/pebble-runlog" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Record runs, walks, bike rides and hikes on Pebble Time 2 using your phone&#x27;s GPS. See distance, pace or cycling speed, ascent and heart rate on your wrist. Review routes and splits in the Pebble…</p>
 </div>
 </div>
 </div>

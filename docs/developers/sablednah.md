@@ -13,7 +13,7 @@ hide:
 
 # SableDnah
 
-*3 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sablednah_7a50fe5f56940fd851d819d9) · [GitHub (Sablednah)](https://github.com/Sablednah)
 

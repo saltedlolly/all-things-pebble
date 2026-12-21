@@ -13,7 +13,7 @@ hide:
 
 # Mikkel Rath Hansen
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/mikkel-rath-hansen_12ba7140490e2e348a2ac377) · [GitHub (mrath)](https://github.com/mrath)
 

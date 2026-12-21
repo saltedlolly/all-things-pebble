@@ -13,7 +13,7 @@ hide:
 
 # Bored Circuits
 
-*2 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/bored-circuits_8308cdcf0a562e5b408085dc) · [GitHub (boredcircuits)](https://github.com/boredcircuits)
 
@@ -26,26 +26,26 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/bored-circuits_8308
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="hey! listen!" data-released="2026-11-08" data-updated="2026-11-08">
-<a class="app-shot" href="https://apps.repebble.com/a845ae429a724c919a87e249" data-search-exclude><img src="../images/apps/a845ae429a724c919a87e249.png" alt="Hey! Listen!" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-a845ae429a724c919a87e249"><a href="https://apps.repebble.com/a845ae429a724c919a87e249">Hey! Listen!</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
-<a class="app-source" href="https://github.com/boredcircuits/hey_listen" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-08</span> <span title="Latest release in the app store">Updated 2026-11-08</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Now you, too, can have your very own fairy! The medallions mark your step progress through the day. Try to match your daily average to get all of them. Made and released in honor of the remake of…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="implant" data-released="2026-10-04" data-updated="2026-10-04">
+<div class="app-card" data-type="watchface" data-title="implant" data-released="2026-10-04" data-updated="2026-12-19">
 <a class="app-shot" href="https://apps.repebble.com/79af33b3bee04389846691c7" data-search-exclude><img src="../images/apps/79af33b3bee04389846691c7.png" alt="Implant" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-79af33b3bee04389846691c7"><a href="https://apps.repebble.com/79af33b3bee04389846691c7">Implant</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-79af33b3bee04389846691c7"><a href="https://apps.repebble.com/79af33b3bee04389846691c7">Implant</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/boredcircuits/implant" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-04</span> <span title="Latest release in the app store">Updated 2026-10-04</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-04</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">We are the Borg. Lower your shields and surrender your Pebble. Your technological and biological distinctiveness will be added to our own. Resistance is futile. After assimilation, your implant…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="hey! listen!" data-released="2026-11-08" data-updated="2026-12-19">
+<a class="app-shot" href="https://apps.repebble.com/a845ae429a724c919a87e249" data-search-exclude><img src="../images/apps/a845ae429a724c919a87e249.png" alt="Hey! Listen!" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a845ae429a724c919a87e249"><a href="https://apps.repebble.com/a845ae429a724c919a87e249">Hey! Listen!</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
+<a class="app-source" href="https://github.com/boredcircuits/hey_listen" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-08</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Now you, too, can have your very own fairy! - The medallions mark your step progress through the day. Try to match your daily average to get all of them. - The hearts work as a battery meter (1/4…</p>
 </div>
 </div>
 </div>

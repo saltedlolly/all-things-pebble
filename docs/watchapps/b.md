@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*112 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*113 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -487,10 +487,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/0d3a55a0696e4bc38724f369" data-search-exclude><img src="../images/apps/0d3a55a0696e4bc38724f369.png" alt="Billy" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-0d3a55a0696e4bc38724f369"><a href="https://apps.repebble.com/0d3a55a0696e4bc38724f369">Billy</a> <span class="app-version" title="Latest version" data-search-exclude>v0.7.1</span></h2>
+<h2 class="app-name" id="app-0d3a55a0696e4bc38724f369"><a href="https://apps.repebble.com/0d3a55a0696e4bc38724f369">Billy</a> <span class="app-version" title="Latest version" data-search-exclude>v0.7.3</span></h2>
 <a class="app-source" href="https://github.com/TomBolger/Billy" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/tombolger.html" title="More from this developer">TomBolger</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-10-07</span> <span title="Latest release in the app store">Updated 2026-11-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-10-07</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Billy is a spiritual successor to the legendary Bobby, itself an homage to the mythical Snowy the Dog. Katherine Berry has stepped away from Pebble development, but she generously left Bobby open…</p>
 </div>
@@ -892,14 +892,14 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/d92eb7823b4643b2b15e2ec0" data-search-exclude><img src="../images/apps/d92eb7823b4643b2b15e2ec0.png" alt="Break Speed" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/1c434adf84dc4053a3e0c7d2" data-search-exclude><img src="../images/apps/1c434adf84dc4053a3e0c7d2.png" alt="Breadcrumb" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-d92eb7823b4643b2b15e2ec0"><a href="https://apps.repebble.com/d92eb7823b4643b2b15e2ec0">Break Speed</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
-<a class="app-source" href="https://github.com/ewsandor/Pebble-Break-Speed" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/sandor-laboratories.html" title="More from this developer">Sandor Laboratories</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
-<p class="app-desc">Measure your pool break speed with your Pebble watch! Break Speed is a pool and billiards training app that uses your watch’s microphone to estimate cue ball speed. It times the sounds of the cue…</p>
+<h2 class="app-name" id="app-1c434adf84dc4053a3e0c7d2"><a href="https://apps.repebble.com/1c434adf84dc4053a3e0c7d2">Breadcrumb</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/supchris86/breadcrumb" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/chris-williams.html" title="More from this developer">Chris Williams</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Pocket-Sized Navigator: Adorable turn-by-turn directions and a tiny live map living right on your wrist. (Works best with CoMaps) • Zero Phone Baggage: Completely standalone—no companion app…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1175,6 +1175,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-11-26</span> <span title="Latest release in the app store">Updated 2016-01-14</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Bussavganger i sanntid for buss i Trondheim. Viser stoppene nærmest deg, enten til eller fra byen.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/fb6d9018841c4344afb24530" data-search-exclude><img src="../images/apps/fb6d9018841c4344afb24530.png" alt="Bussin" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-fb6d9018841c4344afb24530"><a href="https://apps.repebble.com/fb6d9018841c4344afb24530">Bussin</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/TranquilMarmot/bussin" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/tranquilmarmot.html" title="More from this developer">TranquilMarmot</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-17</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">OneBusAway for Seattle This will find all of the bus stops closest to you and display the arrival times of the next few buses. Currently, only Seattle is supported via Puget Sound Region OneBusAway.</p>
 </div>
 </div>
 <div class="app-card">

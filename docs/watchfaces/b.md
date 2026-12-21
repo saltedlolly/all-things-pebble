@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · **B** · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*184 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*188 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -56,6 +56,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/19ed9db7f8094131b96284eb" data-search-exclude><img src="../images/apps/19ed9db7f8094131b96284eb.png" alt="Balise by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-19ed9db7f8094131b96284eb"><a href="https://apps.repebble.com/19ed9db7f8094131b96284eb">Balise by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The radar follows the minute hand. Read the battery level in the small gauge below the time. Tap your watch to replay the short animation. Runs offline with no phone connection or settings…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/573674d776951a3d05000005" data-search-exclude><img src="../images/apps/573674d776951a3d05000005.png" alt="Band" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-573674d776951a3d05000005"><a href="https://apps.repebble.com/573674d776951a3d05000005">Band</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2</span></h2>
@@ -64,6 +75,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2016-05-14</span> <span title="Latest release in the app store">Updated 2016-09-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A (really) simple watchface. Time, date, disconnect indicator, and colour options.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/158cde98dc86426d829914d7" data-search-exclude><img src="../images/apps/158cde98dc86426d829914d7.png" alt="Banquise by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-158cde98dc86426d829914d7"><a href="https://apps.repebble.com/158cde98dc86426d829914d7">Banquise by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Read the hours in the sky and minutes under the ice. The little orca dives deeper through the hour. Tap your watch to replay the short animation. Runs offline with no phone connection or settings…</p>
 </div>
 </div>
 <div class="app-card">
@@ -339,6 +361,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-28</span> <span title="Latest release in the app store">Updated 2026-08-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Bauhaus turns the time into an abstract composition. A red disc carries the hour and stands where that hour falls on the dial. A blue field carries the minute. A black rule travels once around the…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/46eebf5317a64f83ad148181" data-search-exclude><img src="../images/apps/46eebf5317a64f83ad148181.png" alt="Bauhaus by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-46eebf5317a64f83ad148181"><a href="https://apps.repebble.com/46eebf5317a64f83ad148181">Bauhaus by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Read hours in the middle and minutes in a moving round window. The minute stays readable in motion. Tap your watch to replay the short animation. Runs offline with no phone connection or settings…</p>
 </div>
 </div>
 <div class="app-card">
@@ -905,10 +938,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/8648c48d3ba747b1a3441048" data-search-exclude><img src="../images/apps/8648c48d3ba747b1a3441048.gif" alt="BigBeachWatch Dynamic" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-8648c48d3ba747b1a3441048"><a href="https://apps.repebble.com/8648c48d3ba747b1a3441048">BigBeachWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.07.00</span></h2>
+<h2 class="app-name" id="app-8648c48d3ba747b1a3441048"><a href="https://apps.repebble.com/8648c48d3ba747b1a3441048">BigBeachWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.10.00</span></h2>
 <a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic/" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/snrkl-labs.html" title="More from this developer">snrkl labs</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A tropical bay drawn in pixel art that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. (Stormy is done, but waiting for Pebble to add &quot;Stormy&quot; as…</p>
 </div>
@@ -938,10 +971,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bebba97cf158462aa7db80f5" data-search-exclude><img src="../images/apps/bebba97cf158462aa7db80f5.png" alt="BigFireWatch Dynamic" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.07.00</span></h2>
+<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.10.00</span></h2>
 <a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/snrkl-labs.html" title="More from this developer">snrkl labs</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A fire-lookout tower in the mountains, drawn in pixel art, that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. The tower shows your watch status…</p>
 </div>
@@ -1290,10 +1323,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5502d67eaab67c67a50000c6" data-search-exclude><img src="../images/apps/5502d67eaab67c67a50000c6.gif" alt="Binary Watch" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-5502d67eaab67c67a50000c6"><a href="https://apps.repebble.com/5502d67eaab67c67a50000c6">Binary Watch</a> <span class="app-version" title="Latest version" data-search-exclude>v4.8.0</span></h2>
+<h2 class="app-name" id="app-5502d67eaab67c67a50000c6"><a href="https://apps.repebble.com/5502d67eaab67c67a50000c6">Binary Watch</a> <span class="app-version" title="Latest version" data-search-exclude>v4.9.0</span></h2>
 <a class="app-source" href="https://github.com/delda/pebble-BinaryWatchFace" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/davide-dell-erba.html" title="More from this developer">Davide Dell&#x27;Erba</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-03-13</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-03-13</span> <span title="Latest release in the app store">Updated 2026-12-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A binary clock is a clock that displays the time in a binary format. The first row is for hours, the second for minutes. Configurable options: - Colors palette - Different shapes for dots …</p>
 </div>
@@ -1472,6 +1505,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-06-23</span> <span title="Latest release in the app store">Updated 2015-06-23</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">A minimalist watchface made for Centre for Budapest Transport (Budapesti Közlekedési Központ) enthusiasts.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.rebble.io/en_US/application/6b253ab65f140500091aa069" data-search-exclude><img src="../images/apps/6b253ab65f140500091aa069.png" alt="Black Hole Observer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b253ab65f140500091aa069"><a href="https://apps.rebble.io/en_US/application/6b253ab65f140500091aa069">Black Hole Observer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/tskisd" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/tskisd.html" title="More from this developer">tskisd</a> · <a href="https://forum.rebble.io/t/1629" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-18</span> <span>Rebble App Store</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Watch what happens at 12:59. The light circling the black hole slows almost to a stop. At 13:00, the new time appears right on cue as the old digits stretch into thin strands and fall into the…</p>
 </div>
 </div>
 <div class="app-card">

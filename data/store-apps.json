@@ -1551,10 +1551,10 @@
   "description": "Diplays Claude IA usage gauges",
   "screenshot_url": "https://assets.repebble.com/screenshots/4b4d43bf086642d883b38d89/emery/ce5110b2-f21f-406d-ac6b-d24bb4205d11.png",
   "store_updated": {
-   "pebble": "2026-08-15"
+   "pebble": "2026-12-15"
   },
   "source_online": true,
-  "version": "1.3.0",
+  "version": "1.3.1",
   "platforms": [
    "gabbro",
    "emery",
@@ -2940,13 +2940,15 @@
   "author": "Chris Williams",
   "source": "https://github.com/supchris86/autumn",
   "source_from": "source",
-  "description": "Use your Pebble to lock/unlock your August door lock. (After downloading be sure to go to Settings for Autumn within the Pebble app and log into August.com).",
-  "screenshot_url": null,
-  "version": "1.2.0",
+  "description": "Use your Pebble to lock/unlock your August door locks. The is the absolute fastest way to just get in the house!",
+  "screenshot_url": "https://assets.repebble.com/screenshots/8f960599a2d24b03b7d45060/emery/94555a4f-26bd-4f19-9910-877d17451a15.png",
+  "version": "2.7.2",
   "platforms": [
+   "gabbro",
    "emery",
    "flint",
    "diorite",
+   "chalk",
    "basalt",
    "aplite"
   ],
@@ -2954,12 +2956,13 @@
    "pebble": "242ba9815f97a7181f9b96b6"
   },
   "store_updated": {
-   "pebble": "2026-12-09"
+   "pebble": "2026-12-17"
   },
   "store_released": {
    "pebble": "2026-12-09"
   },
-  "source_online": true
+  "source_online": true,
+  "screenshot": "images/apps/8f960599a2d24b03b7d45060.png"
  },
  "bef7d77b0578433281ca1b40": {
   "id": "bef7d77b0578433281ca1b40",
@@ -4549,7 +4552,7 @@
   "source_from": "source",
   "description": "Billy is a spiritual successor to the legendary Bobby, itself an homage to the mythical Snowy the Dog. Katherine Berry has stepped away from Pebble development, but she generously left Bobby open source. I have attempted to take the reins and update it with my own spin. Billy has several modes. Just install it, and it's Bobby with a more powerful, up to date Gemini model and a few other…",
   "screenshot_url": "https://assets.repebble.com/screenshots/0d3a55a0696e4bc38724f369/emery/1b45c4f2-25f0-4564-b769-bbe80675a49f.png",
-  "version": "0.7.1",
+  "version": "0.7.3",
   "platforms": [
    "gabbro",
    "emery",
@@ -4562,7 +4565,7 @@
    "pebble": "0e985d2ac18230a88bcbe6b8"
   },
   "store_updated": {
-   "pebble": "2026-11-20"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-10-07"
@@ -5906,34 +5909,38 @@
   "website": "https://github.com/ctrl-githero/pebble-brainrot-brake",
   "source_online": true
  },
- "d92eb7823b4643b2b15e2ec0": {
-  "id": "d92eb7823b4643b2b15e2ec0",
+ "1c434adf84dc4053a3e0c7d2": {
+  "id": "1c434adf84dc4053a3e0c7d2",
   "type": "watchapp",
   "stores": [
    "pebble"
   ],
-  "first_seen": "2026-12-14",
-  "screenshot": "images/apps/d92eb7823b4643b2b15e2ec0.png",
-  "title": "Break Speed",
-  "author": "Sandor Laboratories",
-  "source": "https://github.com/ewsandor/Pebble-Break-Speed",
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/1c434adf84dc4053a3e0c7d2.png",
+  "title": "Breadcrumb",
+  "author": "Chris Williams",
+  "source": "https://github.com/supchris86/breadcrumb",
   "source_from": "source",
-  "description": "Measure your pool break speed with your Pebble watch! Break Speed is a pool and billiards training app that uses your watch’s microphone to estimate cue ball speed. It times the sounds of the cue strike and the cue ball hitting the rack, then uses your selected table size and cue ball position to calculate your estimated break speed in MPH or km/h. Practice your break shot, compare results and…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/d92eb7823b4643b2b15e2ec0/emery/4876ff65-992d-4db7-bb00-0cd64e44026c.png",
-  "version": "0.1.0",
+  "description": "Pocket-Sized Navigator: Adorable turn-by-turn directions and a tiny live map living right on your wrist. (Works best with CoMaps) • Zero Phone Baggage: Completely standalone—no companion app needed to hit the road. • Choose Your Adventure: Ready for walking, driving, or cruising on two wheels. • Quick-Launch Favorites: Pick your destination straight from your saved spots. • Talk to Your Wrist…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/1c434adf84dc4053a3e0c7d2/emery/2e264d9d-1caf-4ee7-a73c-61bc9d2812d3.png",
+  "version": "1.0.0",
   "platforms": [
    "gabbro",
    "emery",
-   "flint"
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
   ],
   "developer_ids": {
-   "pebble": "7d370006cbdb31721550d79d"
+   "pebble": "242ba9815f97a7181f9b96b6"
   },
   "store_updated": {
-   "pebble": "2026-12-08"
+   "pebble": "2026-12-18"
   },
   "store_released": {
-   "pebble": "2026-12-08"
+   "pebble": "2026-12-18"
   },
   "source_online": true
  },
@@ -6862,6 +6869,36 @@
    "pebble": "2015-11-26",
    "rebble": "2015-11-26"
   }
+ },
+ "fb6d9018841c4344afb24530": {
+  "id": "fb6d9018841c4344afb24530",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/fb6d9018841c4344afb24530.png",
+  "title": "Bussin",
+  "author": "TranquilMarmot",
+  "source": "https://github.com/TranquilMarmot/bussin",
+  "source_from": "source",
+  "description": "OneBusAway for Seattle This will find all of the bus stops closest to you and display the arrival times of the next few buses. Currently, only Seattle is supported via Puget Sound Region OneBusAway.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/fb6d9018841c4344afb24530/emery/27cc6d54-a86d-4919-a35e-cf4c9303e06d.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "1922f7b718d1e6de662ec0e6"
+  },
+  "store_updated": {
+   "pebble": "2026-12-17"
+  },
+  "store_released": {
+   "pebble": "2026-12-17"
+  },
+  "source_online": true
  },
  "5501ea1adff303f37a000061": {
   "id": "5501ea1adff303f37a000061",
@@ -7893,10 +7930,10 @@
   "description": "Launch Tasker tasks from your watch Android companion app is needed. It allows users to define a list of tasks that then show up on a watch and can be remotely activated. Tasks can also be put into sub-folders for better organisation. Main goal of this app is speed. It syncs data to the watch, rather than streaming it. Consequently, lists are available immediately upon opening, there is no…",
   "screenshot_url": "https://assets2.rebble.io/200x228/6956a6bcc098f80009188b1d",
   "store_updated": {
-   "rebble": "2026-12-04"
+   "rebble": "2026-12-18"
   },
   "source_online": true,
-  "version": "1.0",
+  "version": "1.10",
   "platforms": [
    "emery",
    "flint",
@@ -8161,6 +8198,37 @@
    "rebble": "2016-06-14"
   },
   "website": "https://github.com/cheeseisdisgusting/cbschedule"
+ },
+ "de8042cf61c9484abf9c1bc3": {
+  "id": "de8042cf61c9484abf9c1bc3",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/de8042cf61c9484abf9c1bc3.png",
+  "title": "Celebrate Today",
+  "author": "Bernardas Ališauskas",
+  "source": "https://github.com/Granitosaurus/celebratetoday-pebble",
+  "source_from": "source",
+  "description": "Shows what is being celebrated on any calendar day: national days, awareness days, quirky observations and more. Each event is crowdsourced from celebratetoday.app website where you can add your own entries and import them into your pebble app! - Browse days with Up/Down, cycle events with Select, hold Select for a short description. - The Official calendar is built in, so it works with no…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/de8042cf61c9484abf9c1bc3/emery/babd4733-9ab7-4a4d-95c9-e6b2d47053c4.png",
+  "version": "2.0.1",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "ee6ecffbf47037020c106c29"
+  },
+  "store_updated": {
+   "pebble": "2026-12-16"
+  },
+  "store_released": {
+   "pebble": "2026-12-16"
+  },
+  "website": "https://celebratetoday.app/",
+  "source_online": true
  },
  "558c4421fd0cf8e9890000cc": {
   "id": "558c4421fd0cf8e9890000cc",
@@ -13070,13 +13138,16 @@
   "description": "My take on a hybrid digivice + vital bracelet (VB) Digimon app + something more! Follows the 25th anniversary BE DIM vital bracelet digivolution chart right now if you want to take a peek at how to digivolve to something specific. :) ________________________________ Button guide cheat sheet: Main screen buttons: Up: Battle Menu Middle: Select Option Hold Middle: Manual Sleep, useful for…",
   "screenshot_url": "https://assets.repebble.com/screenshots/5b595252b47f4f28ae51c39d/emery/8cce1771-9706-4682-8562-304c47c04a58.png",
   "store_updated": {
-   "pebble": "2026-12-12"
+   "pebble": "2026-12-21"
   },
   "source_online": true,
-  "version": "1.63",
+  "version": "1.66",
   "platforms": [
    "gabbro",
-   "emery"
+   "emery",
+   "flint",
+   "diorite",
+   "basalt"
   ],
   "developer_ids": {
    "pebble": "cf9b8101421543277d0bbc02"
@@ -13479,6 +13550,36 @@
    "rebble": "2014-08-16"
   },
   "website": "http://satragno.com/dota2timer.html"
+ },
+ "7adec8a7b59b4951a7ff5687": {
+  "id": "7adec8a7b59b4951a7ff5687",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/7adec8a7b59b4951a7ff5687.png",
+  "title": "Dots for Pebble",
+  "author": "Sơn Phạm",
+  "source": "https://github.com/phamson02/pebble-dots",
+  "source_from": "source",
+  "description": "Talk to your ChatGPT Dot from your wrist. Ask a question out loud and read the reply on your Pebble Time 2. - Starts listening as soon as you open it - Shows when your question is sent and when your Dot is typing - Reads replies aloud on the watch speaker - Scroll back through earlier messages - Runs on your watch and phone, with no extra server You need a Dot in ChatGPT. To connect, open Dots…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/7adec8a7b59b4951a7ff5687/emery/f10ca072-86ba-4612-8ca8-a77ab8409c3e.png",
+  "version": "0.3.0",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "4932e4bebbdd282e2e04328c"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://github.com/phamson02/pebble-dots",
+  "source_online": true
  },
  "6aa22e17c73fab0009866dfc": {
   "id": "6aa22e17c73fab0009866dfc",
@@ -14352,12 +14453,14 @@
   "source": "https://github.com/supchris86/earth",
   "source_from": "source",
   "description": "A sleep, recovery and strain dashboard powered by FitBit Air Overview: the first card, with Sleep, Readiness and Strain as rings, a one-line read on the day, and tiles for heart rate and steps. Steps: still the second card, as before. Sleep: sleep as a percentage of what you need tonight, and the night as a timeline of Wake, REM, Light and Deep with bed and wake times. It also shows…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/268ce9c17f954be1bdb8f6ea/aplite/f83e6f75-bf88-49f0-aedb-523a54ccb597.png",
-  "version": "0.4.0",
+  "screenshot_url": "https://assets.repebble.com/screenshots/268ce9c17f954be1bdb8f6ea/emery/e8bcd1c0-b5d9-4844-9aec-23544bda1e10.png",
+  "version": "0.5.0",
   "platforms": [
+   "gabbro",
    "emery",
    "flint",
    "diorite",
+   "chalk",
    "basalt",
    "aplite"
   ],
@@ -14365,7 +14468,7 @@
    "pebble": "242ba9815f97a7181f9b96b6"
   },
   "store_updated": {
-   "pebble": "2026-12-09"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-12-07"
@@ -15725,7 +15828,7 @@
   "source_from": "source",
   "description": "The 2027 Formula 1 season dates and times on your wrist. You'll never miss a session again! Every race weekend gets its own card: the circuit drawn as a clean line, the circuit name, the round (R3/24) and the weekend dates as the championship publishes them. The app opens on the current or next event, pre-season testing included, and moves on to the next season once the last race is over…",
   "screenshot_url": "https://assets.repebble.com/screenshots/84c40271e8d74ee2927a1559/emery/1ad6f561-8cdd-44c4-adf5-1f9f23c1dc61.gif",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "platforms": [
    "emery"
   ],
@@ -15733,7 +15836,7 @@
    "pebble": "03b46f7f65daa543f63f8801"
   },
   "store_updated": {
-   "pebble": "2026-12-07"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-12-07"
@@ -16448,8 +16551,8 @@
   "source": "https://github.com/coredevices/pebble-apps/tree/main/find-my-phone",
   "source_from": "source",
   "description": "Lost your phone? Pick Find My Phone in your watch's launcher and hit select to start ringing your phone",
-  "screenshot_url": "https://assets.repebble.com/screenshots/4770d12a965e489eb6116b7b/emery/caeaf42a-4b96-450e-931a-04ed25a922b4.png",
-  "version": "1.5.1",
+  "screenshot_url": "https://assets.repebble.com/screenshots/4770d12a965e489eb6116b7b/emery/22a465a3-e436-4cd3-9e29-9b8ac0bdbe12.png",
+  "version": "1.5.2",
   "platforms": [
    "gabbro",
    "emery",
@@ -16463,13 +16566,43 @@
    "pebble": "52d8a44faef8d590d3000029"
   },
   "store_updated": {
-   "pebble": "2026-11-08"
+   "pebble": "2026-12-21"
   },
   "store_released": {
    "pebble": "2026-10-26"
   },
   "source_online": true,
   "screenshot": "images/apps/4770d12a965e489eb6116b7b.png"
+ },
+ "30ce5e011aa7429286c56ea4": {
+  "id": "30ce5e011aa7429286c56ea4",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/30ce5e011aa7429286c56ea4.png",
+  "title": "Find My Watch",
+  "author": "Chad Ruble",
+  "source": "https://github.com/cruble/find-my-pebble",
+  "source_from": "source",
+  "description": "Lost your watch somewhere in the house? Vibration alone is hard to hear from another room. Find My Watch turns your watch into a lost baby penguin that cries out with a loud, repeating siren through the speaker, and vibrates, until you find it. Then it cheers. How it works: - Start it from your phone: in the Pebble app, open Find My Watch's settings. That opens the app on your watch and it…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/30ce5e011aa7429286c56ea4/emery/75cb0536-fc04-4129-a399-d6677953c6c6.png",
+  "version": "1.0.0",
+  "platforms": [
+   "emery",
+   "flint"
+  ],
+  "developer_ids": {
+   "pebble": "12e316654be5c0ed21ea931d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-16"
+  },
+  "store_released": {
+   "pebble": "2026-12-16"
+  },
+  "source_online": true
  },
  "52ed0fe86ccd08de6200004d": {
   "id": "52ed0fe86ccd08de6200004d",
@@ -18235,6 +18368,35 @@
    "rebble": "2016-09-03"
   }
  },
+ "24fec49e290f4faf86c27767": {
+  "id": "24fec49e290f4faf86c27767",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/24fec49e290f4faf86c27767.png",
+  "title": "Gate Ring",
+  "author": "Imdad Junejo",
+  "source": "https://github.com/imdaddymc/pebble-pilot-chrono",
+  "source_from": "source",
+  "description": "Your Toronto Pearson (YYZ) flights on your wrist, made for the round screen of the Pebble Round 2. - Each of your flights gets a card: gate, the time on the board, status (on time, delayed, cancelled, departed, landed) and the security wait for its terminal. - A big countdown to boarding, then to the gate closing, then to departure. The ring round the bezel fills with the same countdown…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/24fec49e290f4faf86c27767/gabbro/b9124a79-2380-49bf-97d2-56e44c9bec65.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "d82c99ad7e999751ace4b82d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
+ },
  "598846a5461a8d1889000af3": {
   "id": "598846a5461a8d1889000af3",
   "type": "watchapp",
@@ -18915,7 +19077,7 @@
   "source_from": "source",
   "description": "Control your Google Home devices from your Pebble watch or Index ring. Turn lights on and off, set brightness and colour temperature, lock and unlock locks, set the thermostat, change speaker volume and playback, and run your household routines. For example \"Turn off the living room lights\". You can name a device, a room or a type of device. The plugin works with the devices and routines you…",
   "screenshot_url": "https://assets.repebble.com/screenshots/d2a60c2764ca44d380042dcc/emery/53485c9b-b7c7-430b-85f6-9531925feaee.png",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "platforms": [
    "gabbro",
    "emery",
@@ -18925,7 +19087,7 @@
    "pebble": "52d8a44faef8d590d3000029"
   },
   "store_updated": {
-   "pebble": "2026-12-03"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-10-15"
@@ -21749,14 +21911,15 @@
   "source": "https://github.com/diced-k/hirake-goma",
   "source_from": "source",
   "description": "Lock, unlock, and check your SESAME (Candy House) smart lock straight from your Pebble. Pick a lock from the menu, then use the action bar buttons — Up to unlock, Down to lock, and the middle button to refresh status and battery. The list shows each lock's state and battery at a glance. Supports multiple locks. Your SESAME API key and device secret keys are stored encrypted on your phone…",
-  "screenshot_url": "https://assets.repebble.com/apps/6a2ebb3ee24af40009fa5330/screenshots/emery/screenshot-0.png",
+  "screenshot_url": "https://assets.repebble.com/screenshots/6a2ebb3ee24af40009fa5330/emery/110a8396-dd02-47f4-aaa0-1e2d5cdb1246.png",
   "store_updated": {
-   "pebble": "2026-12-13",
+   "pebble": "2026-12-20",
    "rebble": "2026-06-14"
   },
   "source_online": true,
-  "version": "1.0.1",
+  "version": "2.1.0",
   "platforms": [
+   "gabbro",
    "emery",
    "flint",
    "diorite",
@@ -22122,14 +22285,14 @@
   "author": "Skylar Sadlier",
   "source": "https://github.com/skylord123/pebble-home-assistant-ws",
   "source_from": "source",
-  "description": "Home Assistant control with real-time updates, voice commands, entity history, calendars, and support for a wide range of devices and helpers. Control your Home Assistant smart home directly from your watch. Browse and control entities, check live states, view history graphs, view and edit calendars, manage To-Do lists, control media, and use voice commands with Home Assistant Assist, ChatGPT…",
+  "description": "Home Assistant control with real-time updates, voice commands with spoken replies, entity history, calendars, and support for a wide range of devices and helpers, plus a plugin that shares it all with your other watchfaces and apps. Control your Home Assistant smart home directly from your watch. Browse and control entities, check live states, view history graphs, view and edit calendars…",
   "screenshot_url": "https://assets.repebble.com/apps/68dea5734be9cb0009429595/screenshots/emery/screenshot-0.png",
   "store_updated": {
-   "pebble": "2026-10-12",
-   "rebble": "2026-10-12"
+   "pebble": "2026-12-18",
+   "rebble": "2026-12-18"
   },
   "source_online": true,
-  "version": "4.0",
+  "version": "5.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -23457,6 +23620,40 @@
    "pebble": "2015-06-30",
    "rebble": "2015-06-30"
   }
+ },
+ "645d5f5b1edb4599bb679da3": {
+  "id": "645d5f5b1edb4599bb679da3",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/645d5f5b1edb4599bb679da3.png",
+  "title": "InterPebble",
+  "author": "boltgolt",
+  "source": "https://github.com/boltgolt/interpebble",
+  "source_from": "source",
+  "description": "Your Interrail trip on your wrist, imported straight from the Rail Planner app with added live train data. FEATURES - Every train with departure and arrival times, and often platforms and the stops along the way. - Live delays, platform changes and cancellations when known. - Vibration alerts for delays, platform changes, cancellations, and when you're about to arrive. - Works offline if…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/645d5f5b1edb4599bb679da3/emery/eb8dad6a-62d9-4988-a06f-d5b136113770.png",
+  "version": "0.0.3",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt"
+  ],
+  "developer_ids": {
+   "pebble": "d636cf15acd16f1f10e308dd"
+  },
+  "store_updated": {
+   "pebble": "2026-12-16"
+  },
+  "store_released": {
+   "pebble": "2026-12-15"
+  },
+  "source_online": true
  },
  "559726f570f2c3e22500008f": {
   "id": "559726f570f2c3e22500008f",
@@ -25903,7 +26100,7 @@
   "source_from": "source",
   "description": "Turn pages in KOReader with the buttons of your Pebble watch. Works on any device that runs KOReader. For this app to work you need to install a plugin on your Ereader, you can find the plugin and how to install it here: https://github.com/Loekiboy/Pebble-koreader-pageturner Actions the app can do: - Button: up/down previous/next page - Button: back/select previous/next page - Hold button…",
   "screenshot_url": "https://assets.repebble.com/screenshots/bc6a5f53e15347d1bc74806e/emery/b19a9e6e-baad-45ca-8472-df05f1bae380.png",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "platforms": [
    "gabbro",
    "emery",
@@ -25916,7 +26113,7 @@
    "pebble": "6380b1433ced7ec1efeb8d87"
   },
   "store_updated": {
-   "pebble": "2026-12-09"
+   "pebble": "2026-12-15"
   },
   "store_released": {
    "pebble": "2026-12-09"
@@ -26247,6 +26444,35 @@
   },
   "forum": "https://forum.rebble.io/t/749"
  },
+ "11b9ed73c27f43b9b7a83ef7": {
+  "id": "11b9ed73c27f43b9b7a83ef7",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/11b9ed73c27f43b9b7a83ef7.png",
+  "title": "Last Light App",
+  "author": "987643987659853",
+  "source": "https://github.com/882352340891237/last-light",
+  "source_from": "source",
+  "description": "The app version of the Last Light watchface. Pebble watchfaces can't use touch yet, so this app runs the same face as a watch app, where taps and swipes work. Open it when you want more than the face shows. - The same live world map: day, night and graded twilight, snow by season, mountain relief, the sun, and the moon in its real phase - Taps and edge swipes, plus the wrist flick, open…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/11b9ed73c27f43b9b7a83ef7/emery/74cc0b1e-0d3f-406c-a602-438bbd5f45f2.png",
+  "version": "0.5.4",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "c9e85f62cce19be995eaf7ec"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-21"
+  },
+  "source_online": true
+ },
  "52cb3fbf45ffdd11e6000090": {
   "id": "52cb3fbf45ffdd11e6000090",
   "type": "watchapp",
@@ -26406,7 +26632,7 @@
    "flint"
   ],
   "developer_ids": {
-   "pebble": "d082f3c03994486e57b131d8"
+   "pebble": "56c21b13919c5ae50e00001a"
   },
   "store_updated": {
    "pebble": "2026-12-12"
@@ -27952,12 +28178,12 @@
   "source": "https://github.com/MrArron/Lovense-Pebble-Control",
   "source_from": "source",
   "description": "Control your Lovense toy discreetly from your wrist. Choose an open Basic remote-control face, or a Discrete face (Analog or Digital) that looks like an ordinary watch to everyone but you — vibration level and pattern are read entirely from hand position and color, never a number on screen. Fully customizable colors, with a Toy Settings screen for connection status and multi-toy groups. This…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/4a1b7995c8d142f099d98dbb/emery/de705930-620b-475f-8d64-36ab1ba7db37.gif",
+  "screenshot_url": "https://assets.repebble.com/screenshots/4a1b7995c8d142f099d98dbb/emery/7b3e854f-6dd3-4f8a-80a4-308a6189a157.gif",
   "store_updated": {
-   "pebble": "2026-11-12"
+   "pebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "1.3.0",
+  "version": "1.4.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -28587,6 +28813,39 @@
   },
   "website": "https://pascu.be",
   "forum": "https://forum.rebble.io/t/1339"
+ },
+ "aa5f8012c3a3454fa829496a": {
+  "id": "aa5f8012c3a3454fa829496a",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/aa5f8012c3a3454fa829496a.png",
+  "title": "Mapy.com navigation",
+  "author": "Jakub Groman",
+  "source": "https://github.com/gromanjakub/mapy-pebble",
+  "source_from": "source",
+  "description": "Mapy.com navigation puts turn-by-turn directions from the Mapy.com app on your Pebble. NEW TO MAPY.COM? Mapy.com is a free maps and navigation app, popular with hikers and cyclists for its detailed outdoor map: trails, contour lines and terrain around the whole world. It plans routes for walking, hiking, cycling and driving, guides you along them with voice navigation, and lets you download…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/aa5f8012c3a3454fa829496a/emery/8eb5bcef-a2de-40ad-9df4-a298c377ee86.png",
+  "version": "0.1.1",
+  "platforms": [
+   "emery",
+   "flint",
+   "diorite",
+   "basalt"
+  ],
+  "developer_ids": {
+   "pebble": "572fbfee670ded871910c752"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://github.com/gromanjakub/mapy-pebble/releases/latest",
+  "source_online": true
  },
  "550519808d3907c55200006b": {
   "id": "550519808d3907c55200006b",
@@ -30437,13 +30696,13 @@
   "author": "dAN-o",
   "source": "https://github.com/killdano/mirrormsg",
   "source_from": "source",
-  "description": "MirrorMsg is the most advanced messaging client for Pebble. Log in to your accounts and see all your live conversations in chat threads that scroll through the entire chat, with rich modern features: thumbnail previews, HQ images, animated GIFs, video playback, emoji reactions, threaded replies and more. Works with Google Messages, WhatsApp, Telegram, Discord and Facebook Messenger natively…",
+  "description": "Read the whole conversation behind a notification. Start a new chat, react to the exact message that made you laugh, watch a clip or call someone back from your Pebble. YOUR CHATS IN ONE PLACE Connect Google Messages (SMS and RCS), WhatsApp, Telegram, Signal, Discord, Facebook Messenger, Instagram and X. Beeper adds iMessage, Slack, Google Chat, LinkedIn and LINE for reading and text replies…",
   "screenshot_url": "https://assets.repebble.com/screenshots/a6afc81d58194fa6969f0c34/emery/627bb51c-b8db-4c8b-af7e-f78aed3027bb.gif",
   "store_updated": {
-   "pebble": "2026-12-05"
+   "pebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "0.96",
+  "version": "0.98",
   "platforms": [
    "gabbro",
    "emery",
@@ -33583,6 +33842,40 @@
    "pebble": "2026-10-05"
   }
  },
+ "5a5a858e2e3c43a1add323e8": {
+  "id": "5a5a858e2e3c43a1add323e8",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/5a5a858e2e3c43a1add323e8.png",
+  "title": "Notes++",
+  "author": "PET Projects",
+  "source": "https://github.com/anna-filou/pebble-notes",
+  "source_from": "source",
+  "description": "Say “Buy oat milk” to save a note, or “Call Mom at 6 pm” and Notes++ asks if you want to set a reminder on your Pebble timeline. Features: - Quick Launch: start dictating with a long press - Choose what Quick Launch does next: show the list, open the new note, or go back to the watchface - Say a time and Notes++ offers to set a timeline reminder - Add to a note (append) by dictating - Move a…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/5a5a858e2e3c43a1add323e8/emery/694c5107-40a4-4030-b0b7-8ea441aa5c7f.png",
+  "version": "2.0.18",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt"
+  ],
+  "developer_ids": {
+   "pebble": "b0c2a2e395e950e202dc1a8d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-15"
+  },
+  "store_released": {
+   "pebble": "2026-12-15"
+  },
+  "source_online": true
+ },
  "a9d4515681c34b5088993dc6": {
   "id": "a9d4515681c34b5088993dc6",
   "type": "watchapp",
@@ -35765,6 +36058,35 @@
   },
   "website": "https://github.com/gravity-rose/PandoraRemote"
  },
+ "004635ce6f5547328b8df31c": {
+  "id": "004635ce6f5547328b8df31c",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/004635ce6f5547328b8df31c.png",
+  "title": "Pantry for Pebble",
+  "author": "Nicolas da Luz Duque",
+  "source": "https://github.com/NicolasDaLuzDuque/pantry-for-pebble",
+  "source_from": "source",
+  "description": "Shop your Nextcloud Pantry list from your Pebble Time 2. Start a solo shopping trip on your phone, then use the watch to see what’s left and add items to your cart. The list stays visible while changes sync. Review your cart, return an item to the list, or undo your last eligible addition. Checkout stays on the phone. Requires the official Pebble app on Android and Nextcloud Pantry 0.39.0 or…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/004635ce6f5547328b8df31c/emery/4284c966-d57c-49f1-ac66-3500f5d31c7d.png",
+  "version": "0.8.7",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "2595040e08bb0d36e5d3d57b"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
+ },
  "439d3664960b40d0a1911cb0": {
   "id": "439d3664960b40d0a1911cb0",
   "type": "watchapp",
@@ -36298,13 +36620,13 @@
   "author": "Scott Harrison",
   "source": "https://github.com/scottrules44/PebBeep-Pebble",
   "source_from": "source",
-  "description": "PebBeep — Messages on Your Pebble Read and reply to your iMessage, Slack, WhatsApp, Signal, Telegram, Discord, Messenger, Instagram, Google Chat, Google Messages, Matrix, X (Twitter), and LinkedIn messages right from your wrist. PebBeep mirrors your real conversations from your Mac to your Pebble in real time, end-to-end encrypted with NaCl. Tap a chat to read recent messages, long-press to…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/8b5a3a62e2ba4522840fb658/basalt/fe1ad811-29f3-4db3-9fc1-019833010707.png",
+  "description": "PebBeep — Messages on Your Pebble Read and reply to your iMessage, Slack, WhatsApp, Signal, Telegram, Discord, Messenger, Instagram, Google Chat, Google Messages, Matrix, X (Twitter), and LinkedIn messages right from your wrist. PebBeep bridges your conversations from Beeper Desktop on your Mac, Windows or Linux computer to your Pebble in real time, end-to-end encrypted with NaCl. Press Select…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/8b5a3a62e2ba4522840fb658/emery/8311648a-5aea-48f8-968a-0b3eb5214e45.png",
   "store_updated": {
-   "pebble": "2026-04-08"
+   "pebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "1.1",
+  "version": "1.2.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -36993,7 +37315,7 @@
   "source_from": "source",
   "description": "Pebble Maps Google Maps on your wrist. Search for places, browse what's nearby and get turn-by-turn directions by car, on foot, by bike or by transit, all from your Pebble. You don't need an extra app on your phone. Free, using your own Google Maps key Pebble Maps is free. It runs on your own Google Maps API key, which you create in a few minutes. Google gives each key a free monthly allowance…",
   "screenshot_url": "https://assets.repebble.com/screenshots/30bec15e3f1949deae98f21d/emery/22f8e74b-6fc1-4eca-acaf-ec099ea7f040.png",
-  "version": "1.25.5",
+  "version": "1.27.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -37006,7 +37328,7 @@
    "pebble": "0e985d2ac18230a88bcbe6b8"
   },
   "store_updated": {
-   "pebble": "2026-11-20"
+   "pebble": "2026-12-15"
   },
   "store_released": {
    "pebble": "2026-10-07"
@@ -37094,11 +37416,11 @@
   "description": "Google Maps turn-by-turn directions, on your wrist. REQUIRES a free companion app for Android: https://ryan-mooney.com/pebble-nav-hud Android only. There is no iOS version, because iOS does not let an app read another app's notifications. Start navigating in Google Maps and the next maneuver appears on your Pebble: the arrow, the distance, the street name, and how much of the trip is left. The…",
   "screenshot_url": "https://assets.repebble.com/apps/6a74fe5c49abe2000a25c7f0/screenshots/emery/screenshot-0.png",
   "store_updated": {
-   "pebble": "2026-10-25",
-   "rebble": "2026-10-25"
+   "pebble": "2026-12-15",
+   "rebble": "2026-12-15"
   },
   "source_online": true,
-  "version": "1.13.0",
+  "version": "1.14.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -37436,9 +37758,9 @@
   "author": "dmyn1993",
   "source": "https://github.com/dmyn1993/pebble-screen-mirror",
   "source_from": "source",
-  "description": "Mirror your Android phone's screen to Pebble Time 2 and control it from your wrist. Screen Mirror shows live phone content on the watch and turns touches and buttons into phone input: - Colour mirroring on Pebble Time 2 (emery) when using Shizuku video capture; automatic 1-bit black-and-white fallback - Touch the watch to tap, swipe, draw paths or long-press; use Up/Down to pan (hold to jump…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/006c860afefb4c1395028a61/emery/deda7e08-0155-4236-86d4-ee5a14997a1a.png",
-  "version": "1.4.0",
+  "description": "Mirror your Android phone's screen to Pebble Time 2 and control it from your wrist. Screen Mirror shows live phone content on the watch and turns touches and buttons into phone input: - Colour mirroring on Pebble Time 2 (emery) when using Shizuku video capture: 16-colour 4-bit palette with light ordered dithering, automatic 1-bit black-and-white fallback - Sharp UI: whole-frame 16-colour…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/006c860afefb4c1395028a61/emery/5c8651a0-0ac2-4ff5-b0f2-cf7232e929c3.png",
+  "version": "1.5.0",
   "platforms": [
    "emery"
   ],
@@ -37446,7 +37768,7 @@
    "pebble": "10b167faf617204688630c32"
   },
   "store_updated": {
-   "pebble": "2026-12-14"
+   "pebble": "2026-12-17"
   },
   "store_released": {
    "pebble": "2026-12-14"
@@ -39582,6 +39904,35 @@
    "pebble": "2026-05-22"
   }
  },
+ "2741e985674d4c54a4f19550": {
+  "id": "2741e985674d4c54a4f19550",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/2741e985674d4c54a4f19550.gif",
+  "title": "Pebbletosh",
+  "author": "Chris Diana",
+  "source": "https://github.com/chrisdiana/pebbletosh",
+  "source_from": "source",
+  "description": "A classic desktop on your wrist. Pebbletosh brings the feel of an early Macintosh to Pebble Time 2. Switch between crisp black-and-white System 3 and colorful Mac OS 9 styles, move a pointer with a relative touch trackpad, and work with overlapping windows. This is a native watch app: everything runs locally, without a phone or internet connection for everyday use. PAINT. WRITE. CODE. EXPLORE…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/2741e985674d4c54a4f19550/emery/2ca99f20-1ef8-485d-aa31-9fbd9fcf9926.gif",
+  "version": "2.3.1",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "4bdb6b90ceaa845ebe52aa89"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-17"
+  },
+  "source_online": true
+ },
  "695fca487697aa0009be2375": {
   "id": "695fca487697aa0009be2375",
   "type": "watchapp",
@@ -41042,6 +41393,41 @@
   "store_released": {
    "pebble": "2026-07-21"
   }
+ },
+ "a3d6142dd5054e8f826b5358": {
+  "id": "a3d6142dd5054e8f826b5358",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/a3d6142dd5054e8f826b5358.png",
+  "title": "PillPulse",
+  "author": "Ric Fischer",
+  "source": "https://github.com/DesertDwarf/PillPulse",
+  "source_from": "source",
+  "description": "PillPulse keeps your pills and doses on schedule, right on your wrist. Never miss a dose again. PillPulse buzzes your Pebble when it's time for a medication, vitamin, or supplement, and keeps working even when your phone is out of reach. OFFLINE REMINDERS - Reminders are scheduled on the watch itself, so they fire without a phone connection. - Store up to 16 medications. ALARM-STYLE ALERTS …",
+  "screenshot_url": "https://assets.repebble.com/screenshots/a3d6142dd5054e8f826b5358/emery/25ae6781-3a6c-4fef-9d04-d19805783b42.png",
+  "version": "1.4.1",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "9d86da01ff74b9c0523b4600"
+  },
+  "store_updated": {
+   "pebble": "2026-12-18"
+  },
+  "store_released": {
+   "pebble": "2026-12-18"
+  },
+  "source_online": true
  },
  "5535ed458a7157a2cb000055": {
   "id": "5535ed458a7157a2cb000055",
@@ -42742,6 +43128,37 @@
   },
   "website": "http://github.com/realitygaps/pontveer"
  },
+ "d92eb7823b4643b2b15e2ec0": {
+  "id": "d92eb7823b4643b2b15e2ec0",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-14",
+  "screenshot": "images/apps/d92eb7823b4643b2b15e2ec0.png",
+  "title": "Pool Break Speed",
+  "author": "Sandor Laboratories",
+  "source": "https://github.com/ewsandor/Pebble-Break-Speed",
+  "source_from": "source",
+  "description": "Measure your pool break speed with your Pebble watch! Break Speed is a pool and billiards training app that uses your watch’s microphone to estimate cue ball speed. It times the sounds of the cue strike and the cue ball hitting the rack, then uses your selected table size and cue ball position to calculate your estimated break speed in MPH or km/h. Practice your break shot, compare results and…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/d92eb7823b4643b2b15e2ec0/emery/ce349f50-9c82-4dc6-8d2a-c62645d75320.png",
+  "version": "0.2.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint"
+  ],
+  "developer_ids": {
+   "pebble": "7d370006cbdb31721550d79d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-08"
+  },
+  "source_online": true
+ },
  "687e65a16248550009699f0c": {
   "id": "687e65a16248550009699f0c",
   "type": "watchapp",
@@ -42846,6 +43263,42 @@
    "rebble": "2015-05-04"
   },
   "website": "https://github.com/ireallydontcare"
+ },
+ "d85428148b6444ac8a305de8": {
+  "id": "d85428148b6444ac8a305de8",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/d85428148b6444ac8a305de8.png",
+  "title": "Post",
+  "author": "Chris Williams",
+  "source": "https://github.com/supchris86/mailflare/tree/main/pebble/post",
+  "source_from": "source",
+  "description": "Hand-drawn JMAP Email client. Post Email 1.0.1 - Modular Google Workspace alternative, Open-source.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/d85428148b6444ac8a305de8/emery/eec8899d-e974-4dd3-8a61-0d80ad2e1d37.png",
+  "version": "1.0.1",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "242ba9815f97a7181f9b96b6"
+  },
+  "store_updated": {
+   "pebble": "2026-12-17"
+  },
+  "store_released": {
+   "pebble": "2026-12-16"
+  },
+  "website": "https://post.williamsfyi.com",
+  "source_online": true
  },
  "55acda3cd4cc3810e3000062": {
   "id": "55acda3cd4cc3810e3000062",
@@ -43034,7 +43487,7 @@
    "rebble": "2026-10-07"
   },
   "source_online": true,
-  "website": "https://javierorp.vercel.app/",
+  "website": "https://javierorp.dev",
   "forum": "https://forum.rebble.io/t/1412"
  },
  "54a762910cd9361163000177": {
@@ -43677,9 +44130,9 @@
   "author": "Sandor Laboratories",
   "source": "https://github.com/ewsandor/Pebble-PushTo-Tool",
   "source_from": "source",
-  "description": "A handy wrist-worn PushTo tool for amateur astronomy. Pebble PushTo Tool provides live, high-contrast altitude and azimuth readings to help you locate celestial objects with a Dobsonian or other manual alt-az telescope mount. Explore the Moon, planets, bright stars, constellations, Messier objects, and RASC Finest NGC objects with the built-in catalogs. Use the brightest-stars catalog to help…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/914097cb3c8d4a5c8a9d198f/emery/01cbae80-9fa6-4db8-a3a4-0a463587f1f5.png",
-  "version": "0.6.1",
+  "description": "A handy wrist-worn PushTo tool for amateur astronomy. Pebble PushTo Tool provides live, high-contrast altitude and azimuth readings to help you locate celestial objects with a Dobsonian or other manual alt-az telescope mount. Explore the Moon, planets, bright stars, constellations, Messier, RASC Finest NGC, and Caldwell objects with the built-in catalogs. The Pebble Time 2 and Pebble Round 2…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/914097cb3c8d4a5c8a9d198f/emery/dc34563d-185a-481b-b7bf-7ad861d286ed.png",
+  "version": "0.7.2",
   "platforms": [
    "gabbro",
    "emery",
@@ -43692,7 +44145,7 @@
    "pebble": "7d370006cbdb31721550d79d"
   },
   "store_updated": {
-   "pebble": "2026-12-10"
+   "pebble": "2026-12-21"
   },
   "store_released": {
    "pebble": "2026-11-18"
@@ -44279,9 +44732,9 @@
   "author": "tylxr",
   "source": "https://github.com/tylxr59/QuickAssist",
   "source_from": "source",
-  "description": "Open QuickAssist, speak your request, and read your assistant's reply on your wrist. Control devices and ask questions through your chosen Home Assistant voice assistant, then press the middle button to continue the conversation. Features: - Starts dictation on launch while connecting to the phone. - Uses your selected Home Assistant voice assistant. - Shows scrollable text replies with…",
+  "description": "Open QuickAssist, speak your request, and read your assistant's reply on your wrist. Control devices and ask questions through your chosen Home Assistant voice assistant, then press the middle button to continue the conversation. Features: - Starts listening on launch while connecting to the phone. - Uses your selected Home Assistant voice assistant. - Optional Home Assistant transcription…",
   "screenshot_url": "https://assets.repebble.com/screenshots/9c105d58803741d5b9ec03af/emery/0bf9e938-9888-4b96-912c-92545775a8e4.png",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "platforms": [
    "emery"
   ],
@@ -44289,7 +44742,7 @@
    "pebble": "733c943276de33fbfd3f2f37"
   },
   "store_updated": {
-   "pebble": "2026-12-13"
+   "pebble": "2026-12-20"
   },
   "store_released": {
    "pebble": "2026-10-17"
@@ -44880,6 +45333,35 @@
   },
   "source_online": true
  },
+ "e3f1c265e70045559ae6d2d5": {
+  "id": "e3f1c265e70045559ae6d2d5",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/e3f1c265e70045559ae6d2d5.gif",
+  "title": "Rainwatch",
+  "author": "Portavion",
+  "source": "https://github.com/Portavion/pebble-rainwatch",
+  "source_from": "source",
+  "description": "Rainwatch is a fast, glanceable ±1-hour rain radar and nowcast app built for Pebble Time 2 (Emery). See the last hour of rainfall and the next hour of forecast across 9 color-coded 15-minute slots, overlaid on a crisp high-contrast street map centered on your phone's GPS or any city you search in Settings. Features: • ±1h timeline (-60m to +60m) combining past radar with future nowcast •…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/e3f1c265e70045559ae6d2d5/emery/3b737326-d294-4348-975b-61935c7bf481.gif",
+  "version": "1.0.1",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "07e958e05af54cb6f4db0b7f"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-21"
+  },
+  "source_online": true
+ },
  "9b20c579b0344422ab8ea24e": {
   "id": "9b20c579b0344422ab8ea24e",
   "type": "watchapp",
@@ -45059,6 +45541,36 @@
    "pebble": "2016-03-28",
    "rebble": "2016-03-28"
   }
+ },
+ "fb5cb9616fa147e38239bf9f": {
+  "id": "fb5cb9616fa147e38239bf9f",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/fb5cb9616fa147e38239bf9f.png",
+  "title": "Ravebble",
+  "author": "Lukas Klingsbo",
+  "source": "https://github.com/spydon/ravebble",
+  "source_from": "source",
+  "description": "Shows pretty visualizations, maybe turn this on while dancing at a rave?",
+  "screenshot_url": "https://assets.repebble.com/screenshots/fb5cb9616fa147e38239bf9f/emery/f6ca1271-0e4b-43fe-9819-be69dc437278.png",
+  "version": "1.2.0",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "3b4bc8b46156a89d8bd4704a"
+  },
+  "store_updated": {
+   "pebble": "2026-12-18"
+  },
+  "store_released": {
+   "pebble": "2026-12-18"
+  },
+  "source_online": true
  },
  "562eca98a3c514c92a00001b": {
   "id": "562eca98a3c514c92a00001b",
@@ -46996,6 +47508,35 @@
   },
   "source_online": true
  },
+ "6b1d3c66460715000af3ad7e": {
+  "id": "6b1d3c66460715000af3ad7e",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/6b1d3c66460715000af3ad7e.png",
+  "title": "Round Timer",
+  "author": "rmt/src",
+  "source": "https://github.com/rmtsrc/pebble-round-timer",
+  "source_from": "source",
+  "description": "A multi-timer app for the Pebble Round 2 built around its touch screen. Timers are started from a circular digit dial instead of the Up and Down buttons, and the main screen keeps a list of every timer that is running or paused.",
+  "screenshot_url": "https://assets.repebble.com/apps/6b1d3c66460715000af3ad7e/screenshots/gabbro/screenshot-0.png",
+  "version": "0.2.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "5be0ae6b4b393a000143f817"
+  },
+  "store_updated": {
+   "pebble": "2026-12-17"
+  },
+  "store_released": {
+   "pebble": "2026-12-12"
+  },
+  "source_online": true
+ },
  "68a759a7652aec0009f26c41": {
   "id": "68a759a7652aec0009f26c41",
   "type": "watchapp",
@@ -47477,7 +48018,7 @@
   "source_from": "source",
   "description": "Record runs, walks, bike rides and hikes on Pebble Time 2 using your phone's GPS. See distance, pace or cycling speed, ascent and heart rate on your wrist. Review routes and splits in the Pebble phone app, export GPX, TCX or FIT files, or upload a workout to your own Endurain or WebDAV server when you choose.",
   "screenshot_url": "https://assets.repebble.com/screenshots/df51d55d06774252bd995f65/emery/5828f622-cd9e-498f-a071-fc0f298a9bfa.png",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "platforms": [
    "emery"
   ],
@@ -47485,7 +48026,7 @@
    "pebble": "d57c492e47aa8fb3ebfdc89a"
   },
   "store_updated": {
-   "pebble": "2026-12-02"
+   "pebble": "2026-12-17"
   },
   "store_released": {
    "pebble": "2026-11-30"
@@ -48154,6 +48695,41 @@
    "pebble": "2014-12-08",
    "rebble": "2014-12-08"
   }
+ },
+ "2deda7bc503a4cea914c7092": {
+  "id": "2deda7bc503a4cea914c7092",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/2deda7bc503a4cea914c7092.png",
+  "title": "Scorecard for UDisc",
+  "author": "Ted Cook",
+  "source": "https://github.com/tedcook94/pebble-patches",
+  "source_from": "source",
+  "description": "Keep score for your UDisc disc golf rounds from your wrist. Start a round in UDisc and this app opens on your Pebble with the current hole, par and distance, and everyone on your card. Scores sync both ways, so you can switch between watch and phone at any time. • Up sets par and Down one under par, then +1/−1 • Select: next player; after the last player, the next hole • Hold Up/Down…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/2deda7bc503a4cea914c7092/emery/8c6c6c47-9ea1-46be-a004-b332b2311fee.png",
+  "version": "1.0.4",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "9f6ba5a9397127cce30f0115"
+  },
+  "store_updated": {
+   "pebble": "2026-12-18"
+  },
+  "store_released": {
+   "pebble": "2026-12-17"
+  },
+  "source_online": true
  },
  "56c8e1571261184eef000048": {
   "id": "56c8e1571261184eef000048",
@@ -49211,6 +49787,35 @@
    "pebble": "2014-04-22",
    "rebble": "2014-04-22"
   }
+ },
+ "18998a43c5a845b4afab9f9b": {
+  "id": "18998a43c5a845b4afab9f9b",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/18998a43c5a845b4afab9f9b.png",
+  "title": "Sigenwatch",
+  "author": "Diarmaid Lindsay",
+  "source": "https://github.com/diarmaidlindsay/sigenwatch",
+  "source_from": "source",
+  "description": "Unofficial Sigen Cloud dashboard and energy statistics for Pebble Time 2: live solar, home, grid, battery, EV charger and daily/monthly history.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/18998a43c5a845b4afab9f9b/emery/7a998433-c720-4b57-a678-725e32ce64f0.png",
+  "version": "0.8.0",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "a696bb0743280168a0a6e871"
+  },
+  "store_updated": {
+   "pebble": "2026-12-16"
+  },
+  "store_released": {
+   "pebble": "2026-12-14"
+  },
+  "source_online": true
  },
  "37360ca4d9764881bd1d6f4d": {
   "id": "37360ca4d9764881bd1d6f4d",
@@ -50651,17 +51256,16 @@
   "id": "69840d77623fe200090616d3",
   "type": "watchapp",
   "stores": [
-   "pebble",
    "rebble"
   ],
   "first_seen": "2026-10-06",
-  "screenshot": "images/apps/69840d77623fe200090616d3.gif",
+  "screenshot": "images/apps/69840d77623fe200090616d3.png",
   "title": "Smooth Counter",
   "author": "Flynn Duniho",
   "source": "https://github.com/FlynnD273/smooth-counter",
   "source_from": "source",
   "description": "A simple counter app with nice animations that lets you highlight every N numbers.",
-  "screenshot_url": "https://assets.repebble.com/apps/69840d77623fe200090616d3/screenshots/emery/screenshot-0.gif",
+  "screenshot_url": "https://assets2.rebble.io/200x228/69868d612975b30009abf5dc",
   "store_updated": {
    "pebble": "2026-03-03",
    "rebble": "2026-03-03"
@@ -51416,6 +52020,35 @@
   },
   "store_released": {
    "pebble": "2026-11-26"
+  },
+  "source_online": true
+ },
+ "f15fe9308a454a4488462279": {
+  "id": "f15fe9308a454a4488462279",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/f15fe9308a454a4488462279.png",
+  "title": "Space Trader powered by Carpel",
+  "author": "Ian Dumych",
+  "source": "https://github.com/idumych/carpal",
+  "source_from": "source",
+  "description": "Space Trader on your wrist. Carpal runs Palm OS (68k) apps on the Pebble Round 2, and this first build carries Pieter Spronck's original, unmodified Space Trader 1.2.2. Drag your finger across the screen to bring up the magnifier to click on small buttons, or press the select button on your watch to bring up a draggable double size view!",
+  "screenshot_url": "https://assets.repebble.com/screenshots/f15fe9308a454a4488462279/gabbro/8d9546ba-0db3-4d51-8083-aa0eb439ed47.png",
+  "version": "0.1.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "87ac3620ffd5d939794dfa75"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-21"
   },
   "source_online": true
  },
@@ -52804,7 +53437,7 @@
    "emery"
   ],
   "developer_ids": {
-   "pebble": "d082f3c03994486e57b131d8"
+   "pebble": "56c21b13919c5ae50e00001a"
   },
   "store_updated": {
    "pebble": "2026-12-12"
@@ -55516,7 +56149,7 @@
   "source_from": "source",
   "description": "Lock and unlock, open the frunk and trunk, set the climate and seat heat, and check charging, all from your wrist. - Battery, range, inside temperature, and distance and direction to your car - Climate on/off and temperature, with optional split driver/passenger - Seat heat and cooling for every seat, heated steering wheel, defrost - Charging: start/stop, charge limit, amps, charge port…",
   "screenshot_url": "https://assets.repebble.com/screenshots/6cf8f7bacdc041dbae6deda9/emery/ad1d7670-388c-4524-8281-1f1ed6cf23bd.png",
-  "version": "1.0.1",
+  "version": "1.1.2",
   "platforms": [
    "gabbro",
    "emery",
@@ -55529,7 +56162,7 @@
    "pebble": "0e985d2ac18230a88bcbe6b8"
   },
   "store_updated": {
-   "pebble": "2026-11-12"
+   "pebble": "2026-12-15"
   },
   "store_released": {
    "pebble": "2026-11-11"
@@ -56985,7 +57618,7 @@
   "source_from": "source",
   "description": "Reusable countdowns, right on your Pebble. Save up to eight timers and control them with the watch buttons. Choose hours, minutes and seconds, start a countdown, then keep its duration ready for next time. Saved timers survive closing and reopening the app. - Set a duration from five seconds to 24 hours. - Pause, resume, reset or delete a timer on the watch. - See the remaining time on a large…",
   "screenshot_url": "https://assets.repebble.com/screenshots/2f8f8cfd4e7e442fb724dac7/emery/e081bedc-5058-477f-9b67-39c01f070623.png",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "platforms": [
    "gabbro",
    "emery"
@@ -56994,7 +57627,7 @@
    "pebble": "d401482e372dff79d360c099"
   },
   "store_updated": {
-   "pebble": "2026-12-10"
+   "pebble": "2026-12-18"
   },
   "store_released": {
    "pebble": "2026-11-13"
@@ -57054,10 +57687,10 @@
   "description": "Pebble's first official timer! Set up to eight different timers and watch them run down. Timers longer than fifteen minutes also push a pin to your timeline.",
   "screenshot_url": "https://assets.repebble.com/apps/55b6cd955e0716cd6b0000a1/screenshots/basalt/screenshot-0.gif",
   "store_updated": {
-   "pebble": "2026-10-02"
+   "pebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "1.2.7",
+  "version": "1.2.9",
   "platforms": [
    "gabbro",
    "emery",
@@ -57822,7 +58455,7 @@
   "source_from": "source",
   "description": "Features - Conversation is the whole UI: no home screen, no menus. - Right-hand accent bar with a microphone. Select starts dictation, up/down scrolls, back exits. - Messaging: send texts/chats via Beeper (Index) - Find my phone - Smart home: control Hue, Google Home, Home Assistant via plugins - Notes: capture, clean up, edit, undo, and optionally sync to the Index feed. This will forward if…",
   "screenshot_url": "https://assets.repebble.com/screenshots/567d260de84f4a4298c6a368/emery/ee99b4f0-860d-4d71-9332-983ef582167a.png",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "platforms": [
    "gabbro",
    "emery"
@@ -57831,7 +58464,7 @@
    "pebble": "bc86b00b933f3ca278718653"
   },
   "store_updated": {
-   "pebble": "2026-12-11"
+   "pebble": "2026-12-19"
   },
   "store_released": {
    "pebble": "2026-11-28"
@@ -58535,6 +59168,35 @@
    "rebble": "2015-12-19"
   }
  },
+ "193e37188d9341e7b19720a3": {
+  "id": "193e37188d9341e7b19720a3",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/193e37188d9341e7b19720a3.gif",
+  "title": "Toolbox Carousel (FlipUtils)",
+  "author": "flips",
+  "source": "https://github.com/flipsticks/pebble-toolbox-carousel",
+  "source_from": "source",
+  "description": "I missed the \"Tiles\" feature after moving from a Pixel watch, so this widget carousel keeps all your important tools quickly accessible. Just start scrolling from the main watchface and either click on a widget to open it, or linger there for a bit and it'll open automatically. I especially like the quick timers - just click to start one of 3 presets, or scroll down to \"Custom\" and it'll…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/193e37188d9341e7b19720a3/emery/54814ce7-4b2a-4b11-bf4e-e44929d8ed51.gif",
+  "version": "2.2.0",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "a866f46eacc1af38ff4f8eb0"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-11-29"
+  },
+  "source_online": true
+ },
  "54f53b23a8d073ffd7000004": {
   "id": "54f53b23a8d073ffd7000004",
   "type": "watchapp",
@@ -58716,47 +59378,6 @@
    "pebble": "2026-06-07"
   }
  },
- "692194cf23bdbb000998b007": {
-  "id": "692194cf23bdbb000998b007",
-  "type": "watchapp",
-  "stores": [
-   "pebble",
-   "rebble"
-  ],
-  "first_seen": "2026-10-06",
-  "screenshot": "images/apps/692194cf23bdbb000998b007.png",
-  "title": "TOPTer",
-  "author": "Alexey Cluster",
-  "source": "https://github.com/ClusterM/pebble-totper",
-  "source_from": "source",
-  "description": "A powerful, standalone Time-based One-Time Password (TOTP) authenticator for Pebble smartwatches that doesn't require a companion app on your phone. Features: - No Companion App Required: TOTPer uses a local HTML page for settings - Fast Loading: Optimized for quick startup and instant code generation - QR Code Parsing: Paste QR code URLs in the phone configuration page (Pebble app has no…",
-  "screenshot_url": "https://assets.repebble.com/apps/692194cf23bdbb000998b007/screenshots/emery/screenshot-0.png",
-  "store_updated": {
-   "pebble": "2026-03-23",
-   "rebble": "2026-03-23"
-  },
-  "source_online": true,
-  "version": "1.3",
-  "platforms": [
-   "gabbro",
-   "emery",
-   "flint",
-   "diorite",
-   "chalk",
-   "basalt",
-   "aplite"
-  ],
-  "developer_ids": {
-   "pebble": "541d0dc59a11beda980000c8",
-   "rebble": "541d0dc59a11beda980000c8"
-  },
-  "store_released": {
-   "pebble": "2025-11-22",
-   "rebble": "2025-11-22"
-  },
-  "website": "https://cluster.wtf",
-  "forum": "https://forum.rebble.io/t/789"
- },
  "52cf043c988ec1b9bb00007f": {
   "id": "52cf043c988ec1b9bb00007f",
   "type": "watchapp",
@@ -58903,6 +59524,47 @@
    "pebble": "2014-06-22",
    "rebble": "2014-06-22"
   }
+ },
+ "692194cf23bdbb000998b007": {
+  "id": "692194cf23bdbb000998b007",
+  "type": "watchapp",
+  "stores": [
+   "pebble",
+   "rebble"
+  ],
+  "first_seen": "2026-10-06",
+  "screenshot": "images/apps/692194cf23bdbb000998b007.png",
+  "title": "TOTPer",
+  "author": "Alexey Cluster",
+  "source": "https://github.com/ClusterM/pebble-totper",
+  "source_from": "source",
+  "description": "A powerful, standalone Time-based One-Time Password (TOTP) authenticator for Pebble smartwatches that doesn't require a companion app on your phone. Features: - No Companion App Required: TOTPer uses a local HTML page for settings - Fast Loading: Optimized for quick startup and instant code generation - QR Code Parsing: Paste QR code URLs in the phone configuration page (Pebble app has no…",
+  "screenshot_url": "https://assets.repebble.com/apps/692194cf23bdbb000998b007/screenshots/emery/screenshot-0.png",
+  "store_updated": {
+   "pebble": "2026-03-23",
+   "rebble": "2026-03-23"
+  },
+  "source_online": true,
+  "version": "1.3",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "541d0dc59a11beda980000c8",
+   "rebble": "541d0dc59a11beda980000c8"
+  },
+  "store_released": {
+   "pebble": "2025-11-22",
+   "rebble": "2025-11-22"
+  },
+  "website": "https://cluster.wtf",
+  "forum": "https://forum.rebble.io/t/789"
  },
  "a7de79b5e84b46f7a656a019": {
   "id": "a7de79b5e84b46f7a656a019",
@@ -59331,10 +59993,10 @@
   "description": "Inspired by \"TrainTime\" by otoone_dev: https://apps.rebble.io/en_US/application/5904a0c90dfc329df8000706 I created this app to improve its usability for my own needs. It is a simple app that counts down the minutes until your train departs. Timetable data is fetched from user-created Markdown (.md) or Text (.txt) files hosted online (intended for use with GitHub Gist \"Raw\" URLs). Sample data…",
   "screenshot_url": "https://assets.repebble.com/screenshots/bd1149292c64436c938840dc/emery/38cb3ffb-70bf-4ba7-a530-83e2d992c522.png",
   "store_updated": {
-   "pebble": "2026-08-19"
+   "pebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "2.20.0",
+  "version": "2.21.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -59623,6 +60285,35 @@
   "store_released": {
    "pebble": "2026-05-30"
   }
+ },
+ "ca85830e13af4bb48574405a": {
+  "id": "ca85830e13af4bb48574405a",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/ca85830e13af4bb48574405a.png",
+  "title": "Transit Ring",
+  "author": "Imdad Junejo",
+  "source": "https://github.com/imdaddymc/pebble-pilot-chrono",
+  "source_from": "source",
+  "description": "Live Toronto transit on your wrist, made for the round screen of the Pebble Round 2. - Opens on the stop nearest you, with the next departure counting down in big numbers. Every departure in the next hour is a dot around the bezel: top is now, a full turn is 60 minutes. - Live TTC times for buses, streetcars and the subway. Live times have a signal mark; timetable times are grey and say…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/ca85830e13af4bb48574405a/gabbro/5e47ce93-8b69-4164-928b-c616804c0b2a.png",
+  "version": "1.2.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "d82c99ad7e999751ace4b82d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-17"
+  },
+  "source_online": true
  },
  "8d5a983845754bd0b3c8ac68": {
   "id": "8d5a983845754bd0b3c8ac68",
@@ -60209,6 +60900,41 @@
   },
   "website": "https://blog.chrislewis.me.uk/",
   "forum": "https://forum.rebble.io/t/277"
+ },
+ "1c4678500aac4c4292acf997": {
+  "id": "1c4678500aac4c4292acf997",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/1c4678500aac4c4292acf997.png",
+  "title": "Turn Timer",
+  "author": "Sitwon",
+  "source": "https://github.com/Sitwon/pebble-turn-timer",
+  "source_from": "source",
+  "description": "Minimalist chess-clock for Pebble that counts up. Two players alternate turns and each accumulates their own total time — no time limit, no clutter. The active clock is highlighted; one button press passes the turn. Pause, resume, and sessions survive leaving the app or a reboot. Works on every Pebble: Classic, Time, Time Round, 2, 2 Duo, Time 2, and Round 2.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/1c4678500aac4c4292acf997/emery/ab9fbdaf-990b-47d0-89e9-d0f2de32c37d.png",
+  "version": "1.0.2",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "39bed3062aa58b3ec9601265"
+  },
+  "store_updated": {
+   "pebble": "2026-12-17"
+  },
+  "store_released": {
+   "pebble": "2026-12-17"
+  },
+  "source_online": true
  },
  "dfc4441530f946c895d73257": {
   "id": "dfc4441530f946c895d73257",
@@ -62489,6 +63215,37 @@
   },
   "source_online": true
  },
+ "a0f3f735728f4478a48834ac": {
+  "id": "a0f3f735728f4478a48834ac",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/a0f3f735728f4478a48834ac.png",
+  "title": "voxnote",
+  "author": "syzygyhack",
+  "source": "https://github.com/syzygyhack/voxnote",
+  "source_from": "source",
+  "description": "Voice notes for Pebble devices. Requires a connected phone with Speech Recognition enabled in the Pebble phone app (any engine: System, Local or Cloud)",
+  "screenshot_url": "https://assets.repebble.com/screenshots/a0f3f735728f4478a48834ac/emery/a075a861-e122-4cf2-925a-ce822a60c5bf.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "a95af791cb0f4b3ac92ab6b6"
+  },
+  "store_updated": {
+   "pebble": "2026-12-15"
+  },
+  "store_released": {
+   "pebble": "2026-12-15"
+  },
+  "website": "https://github.com/syzygyhack/voxnote",
+  "source_online": true
+ },
  "579e0b101482cd0515000491": {
   "id": "579e0b101482cd0515000491",
   "type": "watchapp",
@@ -63178,6 +63935,41 @@
    "pebble": "2026-09-28"
   },
   "website": "https://watch-lifts.wildflowerhealth.io/",
+  "source_online": true
+ },
+ "33b06b01c68f4f4e9dbd3926": {
+  "id": "33b06b01c68f4f4e9dbd3926",
+  "type": "watchapp",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/33b06b01c68f4f4e9dbd3926.png",
+  "title": "WatchRAID",
+  "author": "Revise0592",
+  "source": "https://github.com/Revise0592/watchraid",
+  "source_from": "source",
+  "description": "UnRAID Companion for Pebble",
+  "screenshot_url": "https://assets.repebble.com/screenshots/33b06b01c68f4f4e9dbd3926/emery/37bac6df-4748-4ab1-8814-c0675563c346.png",
+  "version": "1.0.2",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "89364e4a918259ad52053829"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
   "source_online": true
  },
  "118306d513e84941bec5a622": {
@@ -65126,6 +65918,43 @@
   },
   "website": "https://www.linkedin.com/in/austin-hull-b442bb10b"
  },
+ "6b225df5f5ec1600087e97dc": {
+  "id": "6b225df5f5ec1600087e97dc",
+  "type": "watchapp",
+  "stores": [
+   "pebble",
+   "rebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/6b225df5f5ec1600087e97dc.png",
+  "title": "wrist01",
+  "author": "Robert Bartl",
+  "source": "https://github.com/edv-bartl/wrist01",
+  "source_from": "source",
+  "description": "Records short voice notes on the watch and keeps them there until the text has been delivered. Press a button, speak, done. Nothing is lost if the Bluetooth link to your phone is unreliable: the audio stays on the watch, and the phone passes it on as soon as it is connected again. What happens after recording (all steps optional, you choose in the app settings on your phone): • The audio is…",
+  "screenshot_url": "https://assets.repebble.com/apps/6b225df5f5ec1600087e97dc/screenshots/emery/screenshot-0.png",
+  "version": "0.0.5",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint"
+  ],
+  "developer_ids": {
+   "pebble": "5b4af771b4c7c60001fc860e",
+   "rebble": "5b4af771b4c7c60001fc860e"
+  },
+  "store_updated": {
+   "pebble": "2026-12-16",
+   "rebble": "2026-12-16"
+  },
+  "store_released": {
+   "pebble": "2026-12-16",
+   "rebble": "2026-12-16"
+  },
+  "website": "https://wrist01.edv-bartl.at",
+  "source_online": true,
+  "forum": "https://forum.rebble.io/t/1625"
+ },
  "6aae5837cf733a0009498c16": {
   "id": "6aae5837cf733a0009498c16",
   "type": "watchapp",
@@ -65333,9 +66162,9 @@
   "author": "Gunnar",
   "source": "https://github.com/gymnae/wristrix/",
   "source_from": "source",
-  "description": "Matrix chats on your wrist, ready to answer. Hold one button and speak: your reply is sent. Or pick a quick reply, or react with an emoji. • Whole conversations, encrypted ones too • Photos, with zoom • Write to anyone by saying their name • What you read on the watch is read everywhere • In the accent colours of your watch, light or dark • English and German Works with any Matrix homeserver…",
+  "description": "Matrix chats on your wrist, ready to answer. More than notifications, a real client. Hold one button and speak: your reply is sent. Or pick a quick reply, or react with an emoji. • Whole conversations, encrypted ones too • Photos, with zoom • Write to anyone by saying their name • Keyboard, for those with laser vision • Configurable muting • What you read on the watch is read everywhere • In…",
   "screenshot_url": "https://assets.repebble.com/screenshots/4ae79cecf1f54e4fb0d83558/emery/40cad730-6912-4437-a311-8f5399e5e0a7.png",
-  "version": "0.5.1",
+  "version": "0.7.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -65345,7 +66174,7 @@
    "pebble": "4215160ee4b3148303812e72"
   },
   "store_updated": {
-   "pebble": "2026-12-14"
+   "pebble": "2026-12-17"
   },
   "store_released": {
    "pebble": "2026-12-14"
@@ -68145,10 +68974,10 @@
   "description": "The classic 91 Dub look for Pebble Time 2 – now with live Nightscout CGM (blood glucose). As a diabetic you want a cool watchface too. - Glucose value with trend arrow and delta in the panel, coloured by your low/high thresholds (mg/dL or mmol/L); old values are struck through - Battery-friendly sync right after each new sensor reading, watchdog if the phone's timer dies - Optional vibration…",
   "screenshot_url": "https://assets.repebble.com/screenshots/49c4f560ff4141548025f29f/emery/60c941a8-f414-44d8-b1de-2f56e6b2843b.png",
   "store_updated": {
-   "pebble": "2026-10-20"
+   "pebble": "2026-12-17"
   },
   "source_online": true,
-  "version": "1.2.1",
+  "version": "1.4.0",
   "platforms": [
    "emery"
   ],
@@ -70247,6 +71076,35 @@
    "pebble": "2026-08-28"
   }
  },
+ "9442833d465f4165aa428afc": {
+  "id": "9442833d465f4165aa428afc",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/9442833d465f4165aa428afc.png",
+  "title": "Almanac 2",
+  "author": "RevMikeG",
+  "source": "https://github.com/RevMikeG/Almanac",
+  "source_from": "source",
+  "description": "A clean, uncluttered watchface built around the two things you want to know at a glance: what's coming up and what the weather is doing. Enhanced with native calendar integration for Sailfish OS through Rockpool, whilst retaining traditional iCal calendar support. FEATURES - DATE – weekday and day number, top right. - TIME – large, clear and easy to read. - NEXT EVENT – your next calendar…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/9442833d465f4165aa428afc/emery/7cc6c116-fad7-4426-9558-ead3cfce9786.png",
+  "version": "1.6.0",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "dd8d7e15954cf7f684a9c69d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-21"
+  },
+  "source_online": true
+ },
  "3812c87f414c4b61b4e51ed0": {
   "id": "3812c87f414c4b61b4e51ed0",
   "type": "watchface",
@@ -72333,6 +73191,36 @@
    "rebble": "2015-01-30"
   }
  },
+ "eb15c8e059634e178feab3d6": {
+  "id": "eb15c8e059634e178feab3d6",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/eb15c8e059634e178feab3d6.png",
+  "title": "Arc",
+  "author": "famichu",
+  "source": "https://github.com/famichu/PebbleArc",
+  "source_from": "source",
+  "description": "Arc is a round watchface for the Pebble Round 2 (gabbro), laid out at the native 260x260 size: a large thin clock, a date line you can write Japanese-style with kanji weekdays or US-style, and up to three status badges of your choosing. A short grey bar rides the bezel as a second hand. Choose how often it moves: every second, 5, 10, 15 or 30 seconds, off, or only while the backlight is lit…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/eb15c8e059634e178feab3d6/gabbro/dbc5d2dc-cd69-4a66-a716-e45ef621d2da.png",
+  "version": "1.0.1",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "85a11ef15592a1f369538625"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://famichu.github.io/",
+  "source_online": true
+ },
  "5d9ac4c4c393f5765a696540": {
   "id": "5d9ac4c4c393f5765a696540",
   "type": "watchface",
@@ -72589,6 +73477,35 @@
   },
   "website": "https://git.broken.graphics/alina/Pebble-Time-Watchface-Arcangle"
  },
+ "1e756e7534434c33b4334243": {
+  "id": "1e756e7534434c33b4334243",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/1e756e7534434c33b4334243.png",
+  "title": "ArcDot",
+  "author": "robotfishe",
+  "source": "https://github.com/robotfishe/pebble-arcdot",
+  "source_from": "source",
+  "description": "ArcDot is a dot-matrix-style watchface built for the Pebble Round 2 with a focus on useful, glanceable information. An arc along the top of the face tracks your agenda for the next 12 hours, with each dot representing 15 minutes. Appointments from the calendars enabled in your Pebble phone app appear at the right side of the arc and gradually make their way around to the left as they get…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/1e756e7534434c33b4334243/gabbro/bbeb5818-644c-41e3-aa87-a84e9b86e3ce.png",
+  "version": "0.1.2",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "d820c4207597c7db749cd236"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
+ },
  "fe84cab39618424480b5b4f6": {
   "id": "fe84cab39618424480b5b4f6",
   "type": "watchface",
@@ -72712,10 +73629,10 @@
   "description": "Simple pebble watchface with indicator arcs in 4 corners of the display - Support for 12/24h times - Support for all watch types and sizes - Configurable colors for each indicators - Configurable indicators for dates, battery, heart rate, steps, distance, calories, temperature weather - Configurable statuses for quiet time + bluetooth disconnection state - Support for weather metrics",
   "screenshot_url": "https://assets.repebble.com/screenshots/40d48d07d398413fbe331dc3/emery/b6250d7a-1a3c-4f23-b04e-0a73760bd8f7.png",
   "store_updated": {
-   "pebble": "2026-11-23"
+   "pebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "3.2.0",
+  "version": "3.4.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -74160,6 +75077,42 @@
    "pebble": "2026-07-26"
   }
  },
+ "19ed9db7f8094131b96284eb": {
+  "id": "19ed9db7f8094131b96284eb",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/19ed9db7f8094131b96284eb.png",
+  "title": "Balise by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "The radar follows the minute hand. Read the battery level in the small gauge below the time. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/19ed9db7f8094131b96284eb/basalt/e59dd871-6a36-44a0-b56a-5905bdfcd687.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
+ },
  "573674d776951a3d05000005": {
   "id": "573674d776951a3d05000005",
   "type": "watchface",
@@ -74198,6 +75151,42 @@
    "pebble": "2016-05-14",
    "rebble": "2016-05-14"
   }
+ },
+ "158cde98dc86426d829914d7": {
+  "id": "158cde98dc86426d829914d7",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/158cde98dc86426d829914d7.png",
+  "title": "Banquise by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "Read the hours in the sky and minutes under the ice. The little orca dives deeper through the hour. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/158cde98dc86426d829914d7/basalt/5cfcf366-61cb-4392-b3a7-9e2ea0eb34ac.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "5305a587b704cb4e7d0000e5": {
   "id": "5305a587b704cb4e7d0000e5",
@@ -75118,6 +76107,42 @@
   "store_released": {
    "pebble": "2026-08-28"
   },
+  "source_online": true
+ },
+ "46eebf5317a64f83ad148181": {
+  "id": "46eebf5317a64f83ad148181",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/46eebf5317a64f83ad148181.png",
+  "title": "Bauhaus by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "Read hours in the middle and minutes in a moving round window. The minute stays readable in motion. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/46eebf5317a64f83ad148181/basalt/cea8abf3-acde-4c44-a98f-bfe6f85e011b.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
   "source_online": true
  },
  "55a2cb2c2965f266c4000062": {
@@ -77118,7 +78143,7 @@
   "source_from": "source",
   "description": "A tropical bay drawn in pixel art that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. (Stormy is done, but waiting for Pebble to add \"Stormy\" as a watchface weather built-in) The scene shows your watch's status: - Palm trees stand on the point while your phone is connected. - The light on the mountain is green when the battery is fine, red…",
   "screenshot_url": "https://assets.repebble.com/screenshots/8648c48d3ba747b1a3441048/emery/0795b267-9ddb-4967-8fe3-00b90ae57307.gif",
-  "version": "0.07.00",
+  "version": "0.10.00",
   "platforms": [
    "emery"
   ],
@@ -77126,7 +78151,7 @@
    "pebble": "4aece47c3cbfb14d594e6f1b"
   },
   "store_updated": {
-   "pebble": "2026-12-14"
+   "pebble": "2026-12-20"
   },
   "store_released": {
    "pebble": "2026-12-14"
@@ -77214,7 +78239,7 @@
   "source_from": "source",
   "description": "A fire-lookout tower in the mountains, drawn in pixel art, that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. The tower shows your watch status: - Smoke rises while your phone is connected. - The light is green when the battery is fine, red when it's low, and blinks blue while charging. Weather comes from the Pebble app's built-in weather. No…",
   "screenshot_url": "https://assets.repebble.com/screenshots/bebba97cf158462aa7db80f5/emery/ba7fbc79-05ea-4127-9799-87ffabeba454.png",
-  "version": "0.07.00",
+  "version": "0.10.00",
   "platforms": [
    "emery"
   ],
@@ -77222,7 +78247,7 @@
    "pebble": "4aece47c3cbfb14d594e6f1b"
   },
   "store_updated": {
-   "pebble": "2026-12-14"
+   "pebble": "2026-12-20"
   },
   "store_released": {
    "pebble": "2026-11-24"
@@ -78378,11 +79403,11 @@
   "description": "A binary clock is a clock that displays the time in a binary format. The first row is for hours, the second for minutes. Configurable options: - Colors palette - Different shapes for dots - Display the time in background - 12/24 support - Bluetooth connection notification - Battery status Please, remember to add your heart if you like it! Thanks",
   "screenshot_url": "https://assets.repebble.com/screenshots/5502d67eaab67c67a50000c6/emery/d401166c-b2f7-482c-a2f7-26b9218afdc9.gif",
   "store_updated": {
-   "pebble": "2026-12-09",
+   "pebble": "2026-12-15",
    "rebble": "2015-12-31"
   },
   "source_online": true,
-  "version": "4.8.0",
+  "version": "4.9.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -79004,6 +80029,43 @@
    "pebble": "2015-06-23",
    "rebble": "2015-06-23"
   }
+ },
+ "6b253ab65f140500091aa069": {
+  "id": "6b253ab65f140500091aa069",
+  "type": "watchface",
+  "stores": [
+   "rebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/6b253ab65f140500091aa069.png",
+  "title": "Black Hole Observer",
+  "author": "tskisd",
+  "source": "https://github.com/tskisd",
+  "source_from": "source",
+  "description": "Watch what happens at 12:59. The light circling the black hole slows almost to a stop. At 13:00, the new time appears right on cue as the old digits stretch into thin strands and fall into the glowing disk. Black Hole Observer turns your Pebble into a view of time under gravity. Every six seconds, a wireframe grid and the digits above it bend toward the center, then ease back. A spark falls…",
+  "screenshot_url": "https://assets2.rebble.io/200x228/6b253ab75f140500091aa06e",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "rebble": "690c596c3426e30008257833"
+  },
+  "store_updated": {
+   "rebble": "2026-12-18"
+  },
+  "store_released": {
+   "rebble": "2026-12-18"
+  },
+  "website": "https://github.com/tskisd",
+  "forum": "https://forum.rebble.io/t/1629",
+  "source_online": true
  },
  "52b5a51020fef4a5c9000019": {
   "id": "52b5a51020fef4a5c9000019",
@@ -81847,6 +82909,36 @@
    "pebble": "2026-09-09"
   }
  },
+ "b344feeafe1b4f578b918229": {
+  "id": "b344feeafe1b4f578b918229",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/b344feeafe1b4f578b918229.png",
+  "title": "Carbon Weather",
+  "author": "PET Projects",
+  "source": "https://github.com/anna-filou/pebble-carbon-weather",
+  "source_from": "source",
+  "description": "Carbon Weather puts a plain-language forecast above a large clock and a meteogram of the next 12 to 48 hours below it. The weather line says what matters most right now, in order: rain now (\"Rain for 2h\"), rain coming (\"Rain in 3h\", \"Rain tomorrow\"), strong wind (\"7 Bft in 3h\"), a big temperature change (\"30°C tomorrow\"), or \"Dry for 7d\". Next to it, the time to your next calendar event. The…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/b344feeafe1b4f578b918229/emery/f9c8482a-83a5-4d35-8719-594d7b84a42e.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "b0c2a2e395e950e202dc1a8d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-15"
+  },
+  "store_released": {
+   "pebble": "2026-12-15"
+  },
+  "source_online": true
+ },
  "5563583a32fe79e321000090": {
   "id": "5563583a32fe79e321000090",
   "type": "watchface",
@@ -82322,10 +83414,10 @@
   "description": "Casio-style LCD watchface for Pebble Time 2 with live Nightscout CGM (blood glucose). As a diabetic you want a cool watchface too – that's why CasioCGM exists. - Glucose value with trend arrow in the classic 5-digit box, coloured by your low/high thresholds (mg/dL or mmol/L) - Smart sync: fetches right after each new sensor reading (reading time + interval + 30 s, Nightscout server time) – no…",
   "screenshot_url": "https://assets.repebble.com/screenshots/58fcfcc22c37487f815520db/emery/cc60ecb7-3a49-4d3e-bb46-f9124bfef19e.png",
   "store_updated": {
-   "pebble": "2026-10-20"
+   "pebble": "2026-12-17"
   },
   "source_online": true,
-  "version": "2.5.1",
+  "version": "2.7.0",
   "platforms": [
    "emery"
   ],
@@ -83194,14 +84286,14 @@
    "pebble"
   ],
   "first_seen": "2026-12-14",
-  "screenshot": "images/apps/29549dd8ba2c481ebc1cb760.png",
+  "screenshot": "images/apps/29549dd8ba2c481ebc1cb760.gif",
   "title": "Cifra",
   "author": "Rucolastico",
   "source": "https://github.com/Rucolastico/pebble-cifra",
   "source_from": "source",
   "description": "Inspired by Bold Hour, a watchface for the original Pebbles that I loved, but that sadly never got updated for the new models. So we made this tribute. Inspirada en Bold Hour, una carátula para los Pebble originales que me gustó muchísimo, pero que por desgracia nunca se actualizó a los modelos nuevos. Así que le hicimos este tributo. Source / Código: https://github.com/Rucolastico/pebble-cifra",
-  "screenshot_url": "https://assets.repebble.com/screenshots/29549dd8ba2c481ebc1cb760/emery/73a90637-6093-41b0-ac6e-43cc447ed9f3.png",
-  "version": "1.2.0",
+  "screenshot_url": "https://assets.repebble.com/screenshots/29549dd8ba2c481ebc1cb760/emery/0ec309c2-7e8d-4a40-bba5-ad2509ea7acc.gif",
+  "version": "1.3.0",
   "platforms": [
    "emery"
   ],
@@ -83209,7 +84301,7 @@
    "pebble": "203cdfe92e1524a81fdc63bb"
   },
   "store_updated": {
-   "pebble": "2026-12-08"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-12-08"
@@ -88327,10 +89419,10 @@
   "description": "Built starting from the excellent Crisp watchface - Hour ticks are temperature or weather type, if there's a change (e.g. sunny -> cloudy displays a cloud) - The end of the hour hand displays the current weather type - Toggle on/off bluetooth (dis)connect vibrate - All the features you know and love from Crisp (https://apps.repebble.com/crisp_bc521e1f080841449463f74e)",
   "screenshot_url": "https://assets.repebble.com/screenshots/ffdc822b40d24c16b4247eb4/emery/dd9d539f-459f-4c84-8af8-b167d49350b5.png",
   "store_updated": {
-   "pebble": "2026-12-11"
+   "pebble": "2026-12-18"
   },
   "source_online": true,
-  "version": "0.2.2",
+  "version": "0.2.3",
   "platforms": [
    "gabbro",
    "emery",
@@ -89178,6 +90270,35 @@
    "rebble": "2015-06-22"
   }
  },
+ "079ad5bf5d484200a53f8e4e": {
+  "id": "079ad5bf5d484200a53f8e4e",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/079ad5bf5d484200a53f8e4e.png",
+  "title": "Cyberpunk Zodiac",
+  "author": "pikaring",
+  "source": "https://github.com/pikaring/cyberpunk-zodiac-watch",
+  "source_from": "source",
+  "description": "Cyberpunk Zodiac v1.0.0 A cyberpunk-style zodiac watchface for Pebble Round 2 (gabbro). The 12 zodiac signs (子 to 亥) are drawn in brush script around the dial. The current two-hour sign is shown in white with a magenta arc. The outer ring shows the time or a timer. Choose the mode on the settings page. Time: the minutes of the current hour Pomodoro: work and break times, with a vibration when…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/079ad5bf5d484200a53f8e4e/gabbro/5a6bd876-4669-416a-bdf1-9684bcc3b252.png",
+  "version": "1.1.1",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "54f06d8a380aa6dffe00005b"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-21"
+  },
+  "source_online": true
+ },
  "529b89f7d17b50ed2b000047": {
   "id": "529b89f7d17b50ed2b000047",
   "type": "watchface",
@@ -89970,6 +91091,37 @@
    "rebble": "2014-02-09"
   },
   "website": "http://spitsyn.net"
+ },
+ "0a3735957d4247dcb9094c51": {
+  "id": "0a3735957d4247dcb9094c51",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/0a3735957d4247dcb9094c51.png",
+  "title": "Daybreak",
+  "author": "timwienk",
+  "source": "https://github.com/timwienk/pebble-daybreak",
+  "source_from": "source",
+  "description": "Daybreak shows the whole day at a glance. A 24-hour ring runs round the edge of the screen, noon at the top and midnight at the bottom: sky blue from sunrise to sunset, dark blue at night, with the sun moving along it. Inside are a big clock, the date and six small windows for the readings you want. - Sunrise and sunset are worked out on the watch from your phone's location, so the ring…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/0a3735957d4247dcb9094c51/emery/f725ce81-ca50-470e-959c-2c8d1efea2b1.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint"
+  ],
+  "developer_ids": {
+   "pebble": "0093b188e33c851251aa1f87"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
  },
  "59c177830dfc32dd14001de1": {
   "id": "59c177830dfc32dd14001de1",
@@ -94377,13 +95529,14 @@
   "source": "https://github.com/kaitimmer/dwd-carbon",
   "source_from": "source",
   "description": "A fork of Carbon, a weather-focused, highly readable-at-a-glance Pebble watchface for the day ahead. This fork defaults to the DWD (Deutscher Wetterdienst) weather source via Bright Sky, best for locations in/around Germany, with the free Open-Meteo API (worldwide coverage) still available as an option.",
-  "screenshot_url": "https://assets.repebble.com/screenshots/d2a90024ac7e4010a1b5b949/emery/00e12cf4-1b69-49bb-9191-35d3533fd457.png",
+  "screenshot_url": "https://assets.repebble.com/screenshots/d2a90024ac7e4010a1b5b949/emery/5d10de0a-8924-4ce9-8f62-07cd899d3e6b.png",
   "store_updated": {
-   "pebble": "2026-11-09"
+   "pebble": "2026-12-18"
   },
   "source_online": true,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "platforms": [
+   "gabbro",
    "emery",
    "flint",
    "diorite",
@@ -94470,7 +95623,7 @@
   "source_from": "source",
   "description": "A Pebble watchface that makes room for your day. Keep a clear clock above your chosen readings. When music or a countdown is active, Dynamic rearranges the space to show it alongside the time. - Choose Columns, Stacked rows or Four when idle. The four-reading grid keeps your selected pair when an activity or Timeline Peek needs room. - Set separate colours for the clock and details. Start from…",
   "screenshot_url": "https://assets.repebble.com/screenshots/5db601a9303a4eb7baa90331/emery/a6ced4f8-db2d-4084-b9b9-ef8f00dad0ab.png",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "platforms": [
    "gabbro",
    "emery"
@@ -94479,7 +95632,7 @@
    "pebble": "d401482e372dff79d360c099"
   },
   "store_updated": {
-   "pebble": "2026-12-11"
+   "pebble": "2026-12-18"
   },
   "store_released": {
    "pebble": "2026-11-13"
@@ -94902,6 +96055,42 @@
    "rebble": "2021-06-07"
   }
  },
+ "4b29f9269d7d400fb1eb5984": {
+  "id": "4b29f9269d7d400fb1eb5984",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/4b29f9269d7d400fb1eb5984.png",
+  "title": "Echappee by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "Two racing numbers carry the hours and minutes along a diagonal. Stripes race in opposite directions. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/4b29f9269d7d400fb1eb5984/basalt/f256bf7e-e7d9-4f1e-9260-5d44f274f6f2.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
+ },
  "4a385da6df4a40ff9cbb69e4": {
   "id": "4a385da6df4a40ff9cbb69e4",
   "type": "watchface",
@@ -95098,6 +96287,42 @@
   "store_released": {
    "pebble": "2026-09-25"
   }
+ },
+ "be9e6396b2cd476ab9b7090b": {
+  "id": "be9e6396b2cd476ab9b7090b",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/be9e6396b2cd476ab9b7090b.png",
+  "title": "Eclisse by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "A small balance wheel oscillates under the crossed bridge of an analog dial. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/be9e6396b2cd476ab9b7090b/basalt/07442016-2853-4d13-89ce-8cd6cccccb88.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "5554094864e9b7248300009d": {
   "id": "5554094864e9b7248300009d",
@@ -95750,6 +96975,42 @@
    "pebble": "2016-08-14"
   },
   "website": "http://www.markspebblefaces.com"
+ },
+ "bf22d8cd805b44cb9ec34695": {
+  "id": "bf22d8cd805b44cb9ec34695",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/bf22d8cd805b44cb9ec34695.png",
+  "title": "En marge by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "Read hours above minutes. The small number in the margin is the day of the month. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/bf22d8cd805b44cb9ec34695/basalt/c375e159-0e54-4d68-a2c0-bc33edcf6c79.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "68e27b2c8044c400097c777b": {
   "id": "68e27b2c8044c400097c777b",
@@ -103247,6 +104508,36 @@
   "website": "https://bsky.app/profile/lochiedoesstuff.bsky.social",
   "forum": "https://forum.rebble.io/t/968"
  },
+ "0d3518d0579d43ab98d40c25": {
+  "id": "0d3518d0579d43ab98d40c25",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/0d3518d0579d43ab98d40c25.png",
+  "title": "Goosétch",
+  "author": "Joy Quest",
+  "source": "https://github.com/not-inept/pebble-labs",
+  "source_from": "source",
+  "description": "Your wrist looked like it could use some goose. So we put out some good grass and a few dandelions, and a pair of geese showed up. We're not asking questions. They graze when they're hungry and nap when they're not. Goose yoga is after breakfast. On the hour, they honk at each other. • Time, date and today's steps • Seven themes • 8 hats, from a crown to a toupee • Holiday hats, and dandelions…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/0d3518d0579d43ab98d40c25/emery/f4d214db-639b-49e8-93cd-fc1c91a2b826.png",
+  "version": "1.0.1",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "6252b462d7f404ff7b2eed6b"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-18"
+  },
+  "source_online": true
+ },
  "5531a1c65b5f5463d000007e": {
   "id": "5531a1c65b5f5463d000007e",
   "type": "watchface",
@@ -103318,6 +104609,47 @@
   "store_released": {
    "rebble": "2017-08-30"
   }
+ },
+ "6b2151292f0438000906d649": {
+  "id": "6b2151292f0438000906d649",
+  "type": "watchface",
+  "stores": [
+   "pebble",
+   "rebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/6b2151292f0438000906d649.png",
+  "title": "Gradient",
+  "author": "b123400",
+  "source": "https://github.com/b123400/pebble-gradient",
+  "source_from": "source",
+  "description": "What colour is it now? This watch face has no numbers and no hands. The whole screen is one colour, somewhere between a start colour at 00:00 and an end colour at 23:59. It moves a tiny bit every minute, so you have to guess the time from the colour.",
+  "screenshot_url": "https://assets.repebble.com/apps/6b2151292f0438000906d649/screenshots/emery/screenshot-0.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "52f044741ac79491190010f0",
+   "rebble": "52f044741ac79491190010f0"
+  },
+  "store_updated": {
+   "pebble": "2026-12-15",
+   "rebble": "2026-12-15"
+  },
+  "store_released": {
+   "pebble": "2026-12-15",
+   "rebble": "2026-12-15"
+  },
+  "website": "https://b123400.net/watchfaces/gradient",
+  "source_online": true,
+  "forum": "https://forum.rebble.io/t/1622"
  },
  "554e9ea30136b07f42000087": {
   "id": "554e9ea30136b07f42000087",
@@ -103992,10 +105324,10 @@
   "description": "Gridlock is a customizable modular dashboard watchface for the Pebble Time 2, with calendar, weather, stocks, now playing, phone battery, heart rate, heart rate variability (HRV), steps, sleep, Quiet Time, Bluetooth, battery, moon phase, sunrise/sunset, and forecast complications on a drag and drop grid around a digital or analog clock. 🧩 Layout - A grid engine with drag-and-drop editing, up…",
   "screenshot_url": "https://assets.repebble.com/screenshots/cf60ff6cf2fa45868e4e8a6f/emery/c8ce440b-f934-421b-b9ab-955dc2906dfe.gif",
   "store_updated": {
-   "pebble": "2026-11-25"
+   "pebble": "2026-12-18"
   },
   "source_online": true,
-  "version": "1.10.0",
+  "version": "1.11.0",
   "platforms": [
    "emery"
   ],
@@ -105301,12 +106633,12 @@
   "source": "https://github.com/romanimm/happy1",
   "source_from": "source",
   "description": "A little sunshine. A little attitude. Happy Weather gives your Pebble Time 2 a face to match the forecast. Choose Happy for cheerful weather characters or Angry for scowling suns and grumpy clouds. Or choose Random and let each fresh weather update pick a face from both catalogs. The face stays steady between updates. Switch your choice in settings whenever the mood strikes. Both styles…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/6ab08b4fc3174945bc89d239/emery/c24bf272-3273-4e57-aab6-6a56602c1ace.gif",
+  "screenshot_url": "https://assets.repebble.com/screenshots/6ab08b4fc3174945bc89d239/emery/cc59bf8e-1eda-477c-b873-76b99eca19a8.gif",
   "store_updated": {
-   "pebble": "2026-11-22"
+   "pebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "2.0.57",
+  "version": "3.5.19",
   "platforms": [
    "gabbro",
    "emery"
@@ -106282,10 +107614,10 @@
   "description": "A view of earth from space inspired by the blue marble and hello world images from Artemis and Apollo missions. Presents a fixed view of earth with a transition from day to night (approximate in half hour increments), focussed over Oceania and Southeast Asia - so great if you live in Australia, at a similar longitude, or you just want to experience the vibe of living that part of the world…",
   "screenshot_url": "https://assets.repebble.com/screenshots/20150c025d28421197fabfd0/emery/259a1c73-45b4-49e1-93a8-2a918ad4dbdc.png",
   "store_updated": {
-   "pebble": "2026-12-12"
+   "pebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "1.3.0",
+  "version": "1.4.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -106802,9 +108134,9 @@
   "author": "Bored Circuits",
   "source": "https://github.com/boredcircuits/hey_listen",
   "source_from": "source",
-  "description": "Now you, too, can have your very own fairy! The medallions mark your step progress through the day. Try to match your daily average to get all of them. Made and released in honor of the remake of The Legend of Zelda: Ocarina of Time.",
-  "screenshot_url": "https://assets.repebble.com/screenshots/a845ae429a724c919a87e249/emery/93562430-5e4d-402f-b009-caee582b635a.png",
-  "version": "1.0.0",
+  "description": "Now you, too, can have your very own fairy! - The medallions mark your step progress through the day. Try to match your daily average to get all of them. - The hearts work as a battery meter (1/4 heart = 5% battery) - The magic meter tracks daylight. It refills at sunrise and empties throughout the day - The rupee count is the date - A compass appears while the backlight is on (to reduce power…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/a845ae429a724c919a87e249/emery/a8d1ab3c-c1f3-49d3-b5a7-4fdf6c411b1b.png",
+  "version": "2.0.0",
   "platforms": [
    "gabbro",
    "emery"
@@ -106813,7 +108145,7 @@
    "pebble": "8308cdcf0a562e5b408085dc"
   },
   "store_updated": {
-   "pebble": "2026-11-08"
+   "pebble": "2026-12-19"
   },
   "store_released": {
    "pebble": "2026-11-08"
@@ -107403,6 +108735,37 @@
   "store_released": {
    "rebble": "2025-08-22"
   }
+ },
+ "ea948f335bb1467aa652bdcd": {
+  "id": "ea948f335bb1467aa652bdcd",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/ea948f335bb1467aa652bdcd.png",
+  "title": "Honda Speedometer",
+  "author": "Caliperman",
+  "source": "https://github.com/ctrl-githero/honda-speedometer",
+  "source_from": "source",
+  "description": "Honda fans, this one is for you. I built a Honda Speedometer watchface for your wrist — now for Pebble Time 2 and Round 2. New in v0.14.8: A real dashboard on your wrist. Every warning light means something. Weather as car tell-tales, HR zones/steps, self-test sweep. Needle = heart rate or steps, fuel = battery, LCD time, Bluetooth icon, themes, custom logo, EN/中文/日本語. Both side tiles are…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/ea948f335bb1467aa652bdcd/emery/44d7910b-e1e0-416c-a45b-f93f882e0e08.png",
+  "version": "0.15.4",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "edc38ef3250206795b2801a6"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-18"
+  },
+  "website": "https://ko-fi.com/caliperman",
+  "source_online": true
  },
  "680b986073e45d0008e1074b": {
   "id": "680b986073e45d0008e1074b",
@@ -109208,10 +110571,10 @@
   "description": "We are the Borg. Lower your shields and surrender your Pebble. Your technological and biological distinctiveness will be added to our own. Resistance is futile. After assimilation, your implant will enable monitoring of the following functions: - Analog hour and minute - Battery charge - Current temperature and forecast - Step count - Bluetooth connection The implant can provide additional…",
   "screenshot_url": "https://assets.repebble.com/screenshots/79af33b3bee04389846691c7/emery/8ab8c5c5-55a7-4c23-a41e-3b184241428e.png",
   "store_updated": {
-   "pebble": "2026-10-04"
+   "pebble": "2026-12-19"
   },
   "source_online": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "platforms": [
    "gabbro",
    "emery"
@@ -109299,6 +110662,42 @@
    "pebble": "2014-01-15",
    "rebble": "2014-01-15"
   }
+ },
+ "21c9a38f2fd94a1899f44384": {
+  "id": "21c9a38f2fd94a1899f44384",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/21c9a38f2fd94a1899f44384.png",
+  "title": "Impulsion by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "An animated pulse follows the waveform. Read the hours above the crest and minutes below. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/21c9a38f2fd94a1899f44384/basalt/e018552e-4f79-4850-9aa7-955f281a8a25.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "53ce4305b40eda738a00018d": {
   "id": "53ce4305b40eda738a00018d",
@@ -113045,7 +114444,7 @@
   "source_from": "source",
   "description": "Koi Pond Zenith is a calm top-down pond where two koi swim the rim like clock hands. White koi marks the hour. Orange koi marks the minute. An optional lily on the ring tracks the seconds.",
   "screenshot_url": "https://assets.repebble.com/screenshots/41397a74a81f4c2dbe96634c/emery/0d528a6d-04f1-4473-9425-df99fa22e769.png",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "platforms": [
    "emery",
    "flint",
@@ -113056,7 +114455,7 @@
    "pebble": "e91bf961199602727bb7cf3a"
   },
   "store_updated": {
-   "pebble": "2026-11-03"
+   "pebble": "2026-12-19"
   },
   "store_released": {
    "pebble": "2026-11-03"
@@ -113706,6 +115105,35 @@
    "pebble": "2026-04-07"
   }
  },
+ "dfbc05f2b2034286945d1d53": {
+  "id": "dfbc05f2b2034286945d1d53",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/dfbc05f2b2034286945d1d53.png",
+  "title": "Last Light",
+  "author": "987643987659853",
+  "source": "https://github.com/882352340891237/last-light",
+  "source_from": "source",
+  "description": "A live world map with tides for your wrist. Last Light shows day, night and graded twilight sweeping across the globe, with snow by season, mountain relief, the sun, and the moon in its real phase. Under the map: a big clock and date, weather, tides for the nearest coast, sunrise and sunset, steps, heart rate and sleep. - Four map looks: atlas, colour, height colours or no colour, flat or…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/dfbc05f2b2034286945d1d53/emery/9052820d-a1fd-4f6e-b73b-bf2037449f76.png",
+  "version": "0.5.4",
+  "platforms": [
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "c9e85f62cce19be995eaf7ec"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-21"
+  },
+  "source_online": true
+ },
  "1f224e24fc2a4938a84d7f70": {
   "id": "1f224e24fc2a4938a84d7f70",
   "type": "watchface",
@@ -113890,14 +115318,15 @@
   "author": "Null Syntax",
   "source": "https://github.com/AKlitbo/pebble-watchface-lcars",
   "source_from": "source",
-  "description": "LCARS Stardate is a Star Trek inspired LCARS digital watchface for the Pebble Time 2, with a live stardate under the clock. Pick from twelve layouts, nine with a mirrored version, and fill up to twelve ops panels from over 90 readouts in four sizes, from a single reading to a full board: weather and forecasts, heart rate and step charts, daily goals, your calendar, stock and crypto quotes, the…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/69139dc57a004424b6109c20/emery/85bb9cb8-8a2b-4330-9bf3-0d90f3bcafc2.gif",
+  "description": "LCARS Stardate is a Star Trek-inspired LCARS watchface for the Pebble Time 2 and Pebble Round 2, with a live stardate right beside the clock. Choose from twelve layouts (nine with mirrored versions), plus Orbit, which is only on the Round 2. Fill up to twelve ops panels from over 90 readouts in four sizes. Keep it minimal or go full tactical with weather, forecasts, heart rate, step charts…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/69139dc57a004424b6109c20/emery/e518b159-583a-4476-bd76-7167c2632a07.gif",
   "store_updated": {
-   "pebble": "2026-12-11"
+   "pebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "2.0.0",
+  "version": "2.1.1",
   "platforms": [
+   "gabbro",
    "emery"
   ],
   "developer_ids": {
@@ -114975,6 +116404,42 @@
    "pebble": "2016-01-21"
   },
   "website": "https://www.schau.dk"
+ },
+ "5af3df6c45d944b78b409965": {
+  "id": "5af3df6c45d944b78b409965",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/5af3df6c45d944b78b409965.png",
+  "title": "Ligne de fuite by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "A pixel coupe drives toward the setting sun. Its rear lights pulse below the digital time. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/5af3df6c45d944b78b409965/basalt/bf0b24af-e8c2-4276-b4e8-90bbd742be68.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "6b9efe0bec8746bfba20ad7e": {
   "id": "6b9efe0bec8746bfba20ad7e",
@@ -116097,7 +117562,7 @@
   "source_from": "source",
   "description": "Loupe shows a zoomed in close-up of a single-handed dial. Inspired by Hop Picker's zoom watch. The hand moves across a magnified section of the dial. Complications show alongside the hand, turning with it. Choose whether the hand shows hours or minutes. Features: - Fully configurable colours, with presets & custom colours (load any preset into the custom colours as a starting point, then…",
   "screenshot_url": "https://assets.repebble.com/apps/6b09cb08d0da3200097e7cae/screenshots/emery/screenshot-0.gif",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -116112,8 +117577,8 @@
    "rebble": "58a635d30dfc320dc60003b4"
   },
   "store_updated": {
-   "pebble": "2026-11-30",
-   "rebble": "2026-11-30"
+   "pebble": "2026-12-20",
+   "rebble": "2026-12-20"
   },
   "store_released": {
    "pebble": "2026-11-27",
@@ -116542,6 +118007,35 @@
    "pebble": "2014-08-26",
    "rebble": "2014-08-26"
   }
+ },
+ "1ac9a847a0344a8084c1e819": {
+  "id": "1ac9a847a0344a8084c1e819",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/1ac9a847a0344a8084c1e819.png",
+  "title": "Lunar Chrono",
+  "author": "Imdad Junejo",
+  "source": "https://github.com/imdaddymc/pebble-pilot-chrono",
+  "source_from": "source",
+  "description": "A classic 1960s-style chronograph for the Pebble Round 2. Matte black dial, black bezel with a white tachymeter scale, white baton markers and hands, and three subdials at 3, 6 and 9. Subdials you can set in the settings page: - Notification indicator: counts the messages, emails and calls that popped up since you last looked (flick your wrist to clear). Choose which apps notify in the Pebble…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/1ac9a847a0344a8084c1e819/gabbro/941bde92-0161-4cc1-b003-db94048c29ae.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "d82c99ad7e999751ace4b82d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-17"
+  },
+  "store_released": {
+   "pebble": "2026-12-17"
+  },
+  "source_online": true
  },
  "54f13420150dd1956d000009": {
   "id": "54f13420150dd1956d000009",
@@ -117043,6 +118537,42 @@
    "pebble": "2014-11-22",
    "rebble": "2014-11-22"
   }
+ },
+ "cb4bd18ea88046edab35c026": {
+  "id": "cb4bd18ea88046edab35c026",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/cb4bd18ea88046edab35c026.png",
+  "title": "Magnetique by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "Mechanical dots flip in a diagonal wave across the hour and minute rows. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/cb4bd18ea88046edab35c026/basalt/cfaabf0a-5f9a-4e52-a46a-6a81dc365e36.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "6999fb27f7e14b1986ebd366": {
   "id": "6999fb27f7e14b1986ebd366",
@@ -120758,11 +122288,11 @@
   "description": "Minimalin is a fully customizable watchface that blends analog and digital for a modern and elegant look.Minimalin uses Nupe, a custom font with numbers and icons, optimized with bitmap mapping to perfectly fit the pixel grid of the Pebble watch. Some key features of Minimalin: - Fully configurable colors - Weather conditions and temperature - Date display - Steps from Pebble Health - Low…",
   "screenshot_url": "https://assets.repebble.com/screenshots/63792649c6c24a000a815e70/emery/7c174e37-e0ac-4666-a039-e52ce2a056f2.gif",
   "store_updated": {
-   "pebble": "2026-12-09",
-   "rebble": "2026-12-09"
+   "pebble": "2026-12-20",
+   "rebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "2.13.0",
+  "version": "2.14.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -120982,10 +122512,10 @@
   "description": "The ultimate Ben 10 watch face for Pebble! A successor to my first Pebble watch face, with even cooler looks. Features: - Light changes color for Recharge Mode (low battery) and DNA Scan Mode (bluetooth disconnected) - Cosplay mode: Only show the time when the watch is shaken - Set your own Omnitrix color --- Hello Albedo, Gwen 10, Ben 23 fans! - Vibrate on disconnect - Timeline Quick View…",
   "screenshot_url": "https://assets2.rebble.io/200x228/6a0e4d162893ec0009627d1a",
   "store_updated": {
-   "rebble": "2026-07-25"
+   "rebble": "2026-12-17"
   },
   "source_online": true,
-  "version": "0.4.0",
+  "version": "0.4.1",
   "platforms": [
    "gabbro",
    "emery",
@@ -121308,7 +122838,7 @@
   "source_from": "source",
   "description": "NEW: Round support! Modern is back, built for another decade of pebbles. Now with latest bells and whistles: - weather info - astronomy info (moon phase, planets, meteor showers, ISS, Aurora KP index) - health data - world clock - styling - colors - custom backgrounds - weather backgrounds - plugin backgrounds - custom hands - custom indices - custom fonts - complications - custom coplications…",
   "screenshot_url": "https://assets.repebble.com/screenshots/52bb213af9846878c200015b/emery/89651230-79ed-413b-8d27-31208afa342e.gif",
-  "version": "4.0.10",
+  "version": "4.0.11",
   "platforms": [
    "gabbro",
    "emery",
@@ -121319,7 +122849,7 @@
    "pebble": "5299dfb9129af7a225000093"
   },
   "store_updated": {
-   "pebble": "2026-12-08"
+   "pebble": "2026-12-20"
   },
   "store_released": {
    "pebble": "2013-12-25"
@@ -121506,15 +123036,16 @@
   "author": "EladDvash",
   "source": "https://github.com/EladDv/ModernAnalog",
   "source_from": "source",
-  "description": "Modern Analog is a configurable hybrid digital watchface for Pebble Time 2. It keeps the visual rhythm of a classic clock face without using hands: the current hour is highlighted in white, while a red minute rim advances around the edge of the display. Modern Analog was inspired by Hybrid Minimal, a Pebble watchface by Rafael Pereira",
+  "description": "Modern Analog is a configurable hybrid digital watchface for Pebble Time 2 and Pebble Round 2. It keeps the visual rhythm of a classic clock face without using hands: the current hour is highlighted in white, while a red minute rim advances around the edge of the display. Modern Analog was inspired by Hybrid Minimal, a Pebble watchface by Rafael Pereira",
   "screenshot_url": "https://assets.repebble.com/apps/6a57546ab6d159000924963b/screenshots/emery/screenshot-0.png",
   "store_updated": {
-   "pebble": "2026-07-17",
-   "rebble": "2026-07-17"
+   "pebble": "2026-12-21",
+   "rebble": "2026-12-21"
   },
   "source_online": true,
-  "version": "1.0.3",
+  "version": "1.1.0",
   "platforms": [
+   "gabbro",
    "emery"
   ],
   "developer_ids": {
@@ -122274,14 +123805,14 @@
   "author": "astosia",
   "source": "https://github.com/astosia/monolith",
   "source_from": "source",
-  "description": "Simple watchface with really large easy to read digits, and configurable layout and colours. Live preview in Settings page Features: - Show or hide battery meter (line at the bottom of the screen) - add leading zero to 12h time - remove leading zero from 24h time - option to never show Bluetooth disconnected icon or Quiet time is on icon Choice of 2 fonts, 3 sizes, 9 different screen locations…",
+  "description": "Simple watchface with really big easy to read time, and configurable layout and colours. Now with live preview in Settings page Features: - Show or hide battery meter (line at the bottom of the screen) - add leading zero to 12h time - remove leading zero from 24h time - option to never show Bluetooth disconnected icon or Quiet time is on icon Choice of 2 fonts, 3 sizes, 9 different screen…",
   "screenshot_url": "https://assets.repebble.com/apps/6aad8bd5d8f3d60008ca0b99/screenshots/emery/screenshot-0.gif",
   "store_updated": {
-   "pebble": "2026-09-21",
-   "rebble": "2026-09-21"
+   "pebble": "2026-12-20",
+   "rebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "1.8.0",
+  "version": "1.9.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -123083,6 +124614,42 @@
    "pebble": "2026-07-30"
   },
   "website": "https://github.com/meded90/pebble-time-2-pixel-faces"
+ },
+ "87d94cb79a404f768ee6d434": {
+  "id": "87d94cb79a404f768ee6d434",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/87d94cb79a404f768ee6d434.png",
+  "title": "Motel 59 by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "An angled neon sign shows the time between two stars. A spark slides along the top rail. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/87d94cb79a404f768ee6d434/basalt/454fdcb1-48ef-4b47-a709-82fda7e2e593.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "57029498fe92545c22000034": {
   "id": "57029498fe92545c22000034",
@@ -125821,11 +127388,11 @@
   "description": "The ultimate Nightscout watchface for every Pebble. Five fully configurable rows — each independently set to any data source you need, in your color. ROWS (pick any per slot) • Nightscout BG — live glucose with trend arrow • BG Delta — signed change (+6 / -4 / +-0) • BG Timestamp — time of last reading • Time • Date • Weekday • Weather — temperature in °C or °F • Rain next 3h — precipitation…",
   "screenshot_url": "https://assets.repebble.com/screenshots/68c5e8d5474b97000932ae2c/flint/5d454ef2-a40f-47a7-9d0d-85c706a30b74.png",
   "store_updated": {
-   "pebble": "2026-10-20",
+   "pebble": "2026-12-17",
    "rebble": "2026-06-07"
   },
   "source_online": true,
-  "version": "2.8",
+  "version": "2.10",
   "platforms": [
    "gabbro",
    "emery",
@@ -126395,6 +127962,37 @@
    "pebble": "2015-06-30",
    "rebble": "2015-06-30"
   }
+ },
+ "95d853854b714d9a80f5d493": {
+  "id": "95d853854b714d9a80f5d493",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/95d853854b714d9a80f5d493.png",
+  "title": "no name",
+  "author": "CATEIN",
+  "source": "https://github.com/CATEIN/noname-watchface",
+  "source_from": "source",
+  "description": "no name® Watchface / Cadran de montre Your watch, in plain yellow packaging. Black Helvetica-style type on yellow, the logo on a black tab, the product name in English and French, and the time printed in the bottom-left corner where the net weight goes. Settings / Réglages · Product name: Smartwatch / Montre intelligente, Pebble / Galet, or your own (with an optional French one) · Song playing…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/95d853854b714d9a80f5d493/emery/a457d95d-34e3-4640-a642-1024ce82cb32.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint"
+  ],
+  "developer_ids": {
+   "pebble": "5451ddc920d58674e460e802"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
  },
  "565e4d60df5955cf1d00008a": {
   "id": "565e4d60df5955cf1d00008a",
@@ -128807,6 +130405,42 @@
    "rebble": "2013-11-30"
   }
  },
+ "5166272454f14a3f91c0e529": {
+  "id": "5166272454f14a3f91c0e529",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/5166272454f14a3f91c0e529.gif",
+  "title": "Orange Kid Redux",
+  "author": "Workbench Classics",
+  "source": "https://github.com/Workbench-Classics/orange-kid-redux",
+  "source_from": "source",
+  "description": "Tells the time the way a person would: \"A little after Seven Thirty.\" Big blocky words slide in as the time changes. Make it fuzzier (\"Seven-ish\"), go military (\"Nineteen Hundred\"), or switch to a game-style text box that types itself out. Need the exact time now and then? Turn on the wrist flick in the settings. Date, battery, colors and Bluetooth alerts are all optional. Works on every…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/5166272454f14a3f91c0e529/emery/fa85cd7c-8bf6-4d60-9239-ab969d21ce15.gif",
+  "version": "1.2.1",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a973b6754f8c4afd39a8193c"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "website": "https://workbenchclassics.com",
+  "source_online": true
+ },
  "0d4bb62ad37f4dca8d75e60f": {
   "id": "0d4bb62ad37f4dca8d75e60f",
   "type": "watchface",
@@ -129656,6 +131290,42 @@
    "rebble": "2015-07-10"
   }
  },
+ "dbf5e105956e4e81914fbf75": {
+  "id": "dbf5e105956e4e81914fbf75",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/dbf5e105956e4e81914fbf75.png",
+  "title": "Palmette by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "Two hands sweep a fan-shaped dial. The shorter hand shows hours and the accent hand shows minutes. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/dbf5e105956e4e81914fbf75/basalt/c402fd6d-4234-4ef7-ae64-fdab996db81f.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
+ },
  "490fd055aa9b485c8deced5e": {
   "id": "490fd055aa9b485c8deced5e",
   "type": "watchface",
@@ -129755,7 +131425,7 @@
   "store_released": {
    "pebble": "2026-12-03"
   },
-  "website": "https://norulab.com/",
+  "website": "https://norulab.com/en/watch-faces/#papier-pebble",
   "source_online": true
  },
  "70abca87163d49debbf6cbc5": {
@@ -131099,12 +132769,12 @@
   "source": "https://github.com/peerdavid/pebble-mesh",
   "source_from": "source",
   "description": "Pebble Mesh is an open-source, minimal watch face designed for maximum clarity and essential stats. This face features a signature dot-matrix grid background that gives it a crisp, monochrome, and classic aesthetic including a retro typewriter animation. ## FEATURES - Bold Time Display: Large, easy-to-read - Plugins: Not only some predefined complications, but also Pebbles plugin system …",
-  "screenshot_url": "https://assets.repebble.com/screenshots/20546b1dc76e4eb0aa4cbc1f/emery/694d868e-455c-4e30-b07d-195a37c41908.gif",
+  "screenshot_url": "https://assets.repebble.com/screenshots/20546b1dc76e4eb0aa4cbc1f/emery/6d55aba3-6a86-4477-a2a5-63d0cab369dd.gif",
   "store_updated": {
-   "pebble": "2026-12-14"
+   "pebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "1.75",
+  "version": "1.77",
   "platforms": [
    "gabbro",
    "emery",
@@ -131133,12 +132803,12 @@
   "source": "https://github.com/peerdavid/pebble-mesh",
   "source_from": "source",
   "description": "Pebble Mesh is an open-source, retro-digital watch face designed for maximum clarity and essential stats. This face features a signature dot-matrix grid background that gives it a crisp, monochrome, and classic aesthetic including a retro typewriter animation. ## FEATURES - Bold Time Display: Large, easy-to-read - Plugins: Not only some predefined complications, but also Pebbles plugin system…",
-  "screenshot_url": "https://assets2.rebble.io/200x228/6a8334836b77960009e39f22",
+  "screenshot_url": "https://assets2.rebble.io/200x228/6b230194c4ca9e00094b13d3",
   "store_updated": {
-   "rebble": "2026-12-14"
+   "rebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "1.75",
+  "version": "1.77",
   "platforms": [
    "gabbro",
    "emery",
@@ -131545,13 +133215,13 @@
   "author": "Soopaloop",
   "source": "https://github.com/ssuppe/PebbleAAPS",
   "source_from": "source",
-  "description": "PebbleAAPS is a lightweight, high-contrast Pebble watchface that displays real-time status data broadcast from AndroidAPS (AAPS), including glucose readings, trend arrows, active insulin/carbs, and a 3-hour history graph. Currently, it requires using an AndroidAPS fork that can be found at: https://github.com/ssuppe/AndroidAPS-Pebble That repo maintains parity with the latest master of…",
+  "description": "PebbleAAPS is a lightweight, high-contrast Pebble watchface that displays real-time status data broadcast from AndroidAPS (AAPS), including glucose readings, trend arrows, active insulin/carbs, and a 3-hour history graph. COMPATIBILITY: Compatible ONLY with the ssuppe/AndroidAPS-Pebble 4.0.1 fork (https://github.com/ssuppe/AndroidAPS-Pebble) using PebbleKit Android 2. Not compatible with older…",
   "screenshot_url": "https://assets.repebble.com/screenshots/a5f73770a25f46d5a4b9a090/emery/7cdbe5ee-5013-48dd-b287-e11a92fff210.png",
   "store_updated": {
-   "pebble": "2026-08-16"
+   "pebble": "2026-12-14"
   },
   "source_online": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -132469,18 +134139,18 @@
    "pebble"
   ],
   "first_seen": "2026-10-06",
-  "screenshot": "images/apps/86a7ca488b8848c4b9053ddf.png",
+  "screenshot": "images/apps/86a7ca488b8848c4b9053ddf.gif",
   "title": "Persona 5",
   "author": "A.C.3",
   "source": "https://github.com/AC3Productions/persona5-watchface/",
   "source_from": "source",
-  "description": "A Watchface inspired by the UI of Persona 5. Features: - Calendar display from the game using local weather conditions - Calling Card-style font for time - Dynamic Background (switches between day and night version at sunrise and sunset) - Includes options for to control animation behavior, customize the background behavior, and remove the \"Time of Day\" text Currently, only PT2 is supported…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/86a7ca488b8848c4b9053ddf/emery/957992b1-2041-4515-98a1-5d40e8e6bbc0.png",
+  "description": "A Watchface inspired by the UI of Persona 5. Features: - Calendar display from the game using local weather conditions - Calling Card-style font for time - Dynamic Background (switches between day and night version at sunrise and sunset) - Includes options to control animation behavior, customize the background behavior, and remove the \"Time of Day\" text Currently, only PT2 is supported. Also…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/86a7ca488b8848c4b9053ddf/emery/3efce23f-2016-4af0-8697-190d69cb22ed.gif",
   "store_updated": {
-   "pebble": "2026-11-26"
+   "pebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "2.0.2",
+  "version": "2.0.4",
   "platforms": [
    "emery"
   ],
@@ -132815,14 +134485,14 @@
   "author": "astosia",
   "source": "https://github.com/astosia/phoenix_big",
   "source_from": "source",
-  "description": "Phoenix Big is a customisable, easy to read, large font watchface using the Steelfish font. Shows optional weather, sunset/sunrise and steps Features: - Auto-detection of 12h/24h based on your watch settings - Auto-translation of weekday supported for: English, Spanish, German, French, Portuguese, Italian. - Day & Date and Battery complications - Optional display of Sunrise/Sunset time based…",
+  "description": "Phoenix Big is a customisable, easy to read, large font watchface using the Steelfish font. Shows optional weather, sunset/sunrise and steps Features: - Auto-detection of 12h/24h based on your watch settings - Auto-translation of weekday supported for multiple languages - Day & Date and Battery complications - Optional display of Sunrise/Sunset time based on your current location (uses…",
   "screenshot_url": "https://assets.repebble.com/apps/5dcdcb71c393f521d8965ad5/screenshots/emery/screenshot-0.gif",
   "store_updated": {
-   "rebble": "2025-12-31",
-   "pebble": "2025-12-31"
+   "rebble": "2026-12-20",
+   "pebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "4.2",
+  "version": "5.2.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -132856,14 +134526,14 @@
   "author": "astosia",
   "source": "https://github.com/astosia/phoenix-90-or-270",
   "source_from": "source",
-  "description": "Phoenix is a rotated watchface showing current weather information (temperature, conditions and wind speed) through the centre of the watchface. V4 adds Emery Pebble Time 2 support, and the ability to switch between 90° and 270° rotation in the config settings Also shows steps (except on OG & Steel). Anti-aliased time font. Inspired by Taller, chrono twist axis, 7egment and DIN Time! Features…",
+  "description": "Phoenix is a rotated watchface showing current weather information (temperature, conditions and wind speed) through the centre of the watchface. V4 adds Emery Pebble Time 2 support, and the ability to switch between 90° and 270° rotation in the config settings V4.1 fixes Gabbro Pebble Round 2 rotation V4.2 and adds in 4 rotation settings (0°, 90°, 180° and 270°) Also shows steps (except on OG…",
   "screenshot_url": "https://assets.repebble.com/apps/5af6e195461a8d22e3000cc4/screenshots/emery/screenshot-0.gif",
   "store_updated": {
-   "pebble": "2026-08-31",
-   "rebble": "2026-08-31"
+   "pebble": "2026-12-20",
+   "rebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "4.0.0",
+  "version": "4.2.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -132947,6 +134617,36 @@
   "store_released": {
    "pebble": "2026-08-06"
   }
+ },
+ "e0db29c20e414505b0037cf9": {
+  "id": "e0db29c20e414505b0037cf9",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/e0db29c20e414505b0037cf9.png",
+  "title": "Photo Face Plus",
+  "author": "Small Batch",
+  "source": "https://github.com/vhladiienko/pebble-image-faces",
+  "source_from": "source",
+  "description": "Photo Face Plus turns your Pebble Time 2 or Pebble Round 2 into a photo frame with a clock, filled with your own photos. Your photos: - Add as many as you like from the settings page and arrange them into galleries you create - Crop and zoom each one with a live preview of how it will look on the watch, and re-crop any photo later - Adjust each photo's gamma, brightness, contrast, saturation…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/e0db29c20e414505b0037cf9/emery/d815bc69-e376-4252-a358-3bccc19588e2.png",
+  "version": "1.6.2",
+  "platforms": [
+   "gabbro",
+   "emery"
+  ],
+  "developer_ids": {
+   "pebble": "0e372a4c66ade96bb1ef2b06"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
  },
  "b1ebccd7b52d49e0aff30b44": {
   "id": "b1ebccd7b52d49e0aff30b44",
@@ -133323,6 +135023,35 @@
    "pebble": "2016-08-28",
    "rebble": "2016-08-28"
   }
+ },
+ "cc3dcb30095a4874b38fa4ed": {
+  "id": "cc3dcb30095a4874b38fa4ed",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/cc3dcb30095a4874b38fa4ed.png",
+  "title": "Pilot Briefing GMT",
+  "author": "Josh Spicer",
+  "source": "https://github.com/joshspicer/pebble-round-pilot-gmt",
+  "source_from": "source",
+  "description": "A GMT watch with a pilot's briefing, built for Pebble Round 2. The hands come first: bold amber hour and minute hands, a blue GMT hand on a 24-hour numeral ring (UTC, or a second zone), and an optional second hand. Around them, quiet grey complications: - Your airport's METAR at a glance: flight category in its colour (VFR, MVFR, IFR, LIFR), ceiling, wind, and the TAF's next category change…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/cc3dcb30095a4874b38fa4ed/gabbro/938036f4-c7ac-405d-891a-8dc8153a9d36.png",
+  "version": "1.18.2",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "93458d6155fd824a3f469cb0"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-18"
+  },
+  "source_online": true
  },
  "540758e6451ee9acdf000187": {
   "id": "540758e6451ee9acdf000187",
@@ -134893,6 +136622,42 @@
   "store_released": {
    "pebble": "2026-09-25"
   }
+ },
+ "260af6f5a4bc4d8d895d23c8": {
+  "id": "260af6f5a4bc4d8d895d23c8",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/260af6f5a4bc4d8d895d23c8.png",
+  "title": "Plein jour by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "The outer ring turns once per day. Stacked digits show hours above minutes. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/260af6f5a4bc4d8d895d23c8/basalt/e4c4c988-b546-4950-a11e-9efdcb4b8eb7.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "9b477c7754894b6ca9d1854a": {
   "id": "9b477c7754894b6ca9d1854a",
@@ -138451,6 +140216,71 @@
    "rebble": "2013-12-28"
   }
  },
+ "4fb64ef625204eae8a79d3ef": {
+  "id": "4fb64ef625204eae8a79d3ef",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/4fb64ef625204eae8a79d3ef.png",
+  "title": "Quadrant",
+  "author": "Imdad Junejo",
+  "source": "https://github.com/imdaddymc/pebble-pilot-chrono",
+  "source_from": "source",
+  "description": "A clean white hybrid face for the Pebble Round 2. A fine X splits the dial into four quadrants under black stick hands and an orange seconds hand. - Top: current temperature and a weather icon from your phone's location, refreshed every 30 minutes (Celsius or Fahrenheit). Shows the month if you turn weather off. - Left: day of the month and weekday. - Right: digital hour, with the minutes in…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/4fb64ef625204eae8a79d3ef/gabbro/88ea26d0-ebdb-4102-b3f4-6e3d9bdb94ae.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "d82c99ad7e999751ace4b82d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
+ },
+ "79764cfdac024d43883c4d7a": {
+  "id": "79764cfdac024d43883c4d7a",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/79764cfdac024d43883c4d7a.png",
+  "title": "Quai 08 by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "The two panels show hours and minutes, with the day of the month above the split board. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/79764cfdac024d43883c4d7a/basalt/6322b995-7452-442a-83b9-af904ca045fd.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
+ },
  "5513c6bb6f2fce780900008b": {
   "id": "5513c6bb6f2fce780900008b",
   "type": "watchface",
@@ -141186,23 +143016,18 @@
   "author": "Caliperman",
   "source": "https://github.com/ctrl-githero/Pebble-watchface-rolex-relax",
   "source_from": "source",
-  "description": "Rolex: Relax — a Rolex-style parody watchface for Pebble. The crown on this dial broke off and floated away, and honestly, it looks better that way. Analog Datejust-style dial, white dial, baton hands with blue inlay, date window at 3, weekday at 9, heart rate on square screens, 4 color schemes (Blue, Gold, Red, Green), custom slogan (default 'Life is a f**king movie', English or Chinese)…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/a7797bb326db4106bbff51fb/emery/eae04c2f-3e05-4aeb-a9c7-5259c190a521.png",
-  "version": "1.0.0",
+  "description": "Rolex: Relax — a Rolex-style parody watchface for Pebble Time 2 and Pebble Round 2 only. The crown on this dial broke off and floated away, and honestly, it looks better that way. Analog Datejust-style dial, white dial, baton hands with blue inlay, date window at 3, weekday at 9, heart rate on Pebble Time 2, 4 color schemes (Blue, Gold, Red, Green), custom slogan (default 'Life is a f**king…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/a7797bb326db4106bbff51fb/emery/6dc07a9a-781f-461b-adc5-5ab2e814baaa.png",
+  "version": "1.2.1",
   "platforms": [
    "gabbro",
-   "emery",
-   "flint",
-   "diorite",
-   "chalk",
-   "basalt",
-   "aplite"
+   "emery"
   ],
   "developer_ids": {
    "pebble": "edc38ef3250206795b2801a6"
   },
   "store_updated": {
-   "pebble": "2026-11-30"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-11-30"
@@ -141863,6 +143688,65 @@
   },
   "website": "https://saekiraku.github.io"
  },
+ "9ba02e44625c45b98ac75cb3": {
+  "id": "9ba02e44625c45b98ac75cb3",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/9ba02e44625c45b98ac75cb3.gif",
+  "title": "Round Seven – Retro Digital",
+  "author": "nmunen",
+  "source": "https://github.com/nmunen/round-seven",
+  "source_from": "source",
+  "description": "Round Seven is a retro digital watchface for Pebble Round 2. Pair large seven-segment digits with your own logo, a short label or a clean dial. Try it before you install See your local time, compare all seven accent colors and preview your own logo in your browser. Your image stays on your device. https://nmunen.github.io/round-seven/ 日本語で試す・設定方法を見る https://nmunen.github.io/round-seven/ja/…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/9ba02e44625c45b98ac75cb3/gabbro/be9366a7-5f8d-4260-bf14-a16adc637010.gif",
+  "version": "1.12.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "bf2ed43f615e2fe7788c556a"
+  },
+  "store_updated": {
+   "pebble": "2026-12-18"
+  },
+  "store_released": {
+   "pebble": "2026-12-18"
+  },
+  "website": "https://nmunen.github.io/round-seven/",
+  "source_online": true
+ },
+ "ed0ca32f646b4618af65b468": {
+  "id": "ed0ca32f646b4618af65b468",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/ed0ca32f646b4618af65b468.png",
+  "title": "Round Timeline",
+  "author": "Josh Spicer",
+  "source": "https://github.com/joshspicer/pebble-round-timeline",
+  "source_from": "source",
+  "description": "Your next 12 hours, around the edge of the dial. Built for Pebble Round 2. The hour hand points at now, and the ring runs from there round to the same place 12 hours on: - The sky, outside: daylight from sunrise to sunset over a grey night, with rain and snow cut into it when they're on the way. - Your calendar, inside it: each event as a block for its length. What's under way and what's next…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/ed0ca32f646b4618af65b468/gabbro/898ac874-ebe8-4ab6-a9ef-ee8c9d7bb228.png",
+  "version": "1.4.1",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "93458d6155fd824a3f469cb0"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
+ },
  "273afcf8d8fe48629f136b43": {
   "id": "273afcf8d8fe48629f136b43",
   "type": "watchface",
@@ -142445,10 +144329,10 @@
   "description": "Based on the UI and design style of the 2026 Bungie game, Marathon. Follows system 12h/24h option, and indicates bluetooth disconnection, quiet mode, and charging status. Color is as close to Marathon's chartreuse as the Pebble displays can get, and looks even closer with the backlight.",
   "screenshot_url": "https://assets.repebble.com/screenshots/bba7d202634a4bb2bab52b85/emery/e8773c0f-ee9a-4147-9a2d-8ef4b70a6c24.png",
   "store_updated": {
-   "pebble": "2026-08-23"
+   "pebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "1.0.5",
+  "version": "2.0",
   "platforms": [
    "gabbro",
    "emery"
@@ -142511,13 +144395,13 @@
   "author": "Null Syntax",
   "source": "https://github.com/AKlitbo/pebble-watchfaces/tree/main/watchfaces/runtime",
   "source_from": "source",
-  "description": "Runtime is a retro computing watchface for the Pebble Time 2 that puts the time on six old and new desktops, from a VS Code editor to a DOS prompt. Pick one in settings and the whole face redraws around it, with weather, heart rate, steps, battery, and Bluetooth and Quiet Time status built right into each screen. Formerly IDE VSCode, it updates in place and keeps your settings. 🖥️ Desktops …",
-  "screenshot_url": "https://assets.repebble.com/screenshots/620f8b6abe64458caa59fdef/emery/0c61e734-eaa5-48fc-b801-d9b2da451b01.gif",
+  "description": "Runtime puts the time on an old or new computer screen on your Pebble Time 2, from a VS Code editor to a DOS prompt. Choose from six desktops, each in several looks, and fill four slots with over 20 readouts covering weather, health, sunrise and sunset, your next alarm, and more. Even the status signs fit the desktop: lose your phone's connection, and NetBeans fails its build. 🖥️ Six Desktops…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/620f8b6abe64458caa59fdef/emery/30621e77-99d9-458f-8844-8715ae36325d.gif",
   "store_updated": {
-   "pebble": "2026-11-20"
+   "pebble": "2026-12-16"
   },
   "source_online": true,
-  "version": "2.0.1",
+  "version": "3.0.0",
   "platforms": [
    "emery"
   ],
@@ -144299,6 +146183,42 @@
    "rebble": "2016-10-04"
   }
  },
+ "289b10a828d34eef818f0ef4": {
+  "id": "289b10a828d34eef818f0ef4",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/289b10a828d34eef818f0ef4.png",
+  "title": "Semaine by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "Seven bars mark Monday through Sunday. The current day grows as the hours pass. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/289b10a828d34eef818f0ef4/basalt/dda56a19-c47b-4437-a490-6d2fbcf1ea20.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
+ },
  "9b7ac780780d485ba043c9d0": {
   "id": "9b7ac780780d485ba043c9d0",
   "type": "watchface",
@@ -145506,10 +147426,10 @@
   "description": "Sidereel is a customizable modular watchface for the Pebble Time 2, with a scrolling minute reel and hour pointer beside a dashboard of heart rate, steps, sleep, weather, phone battery, Quiet Time, Bluetooth, battery, moon phase, sunrise/sunset, and time zone complications. 🧩 Layout - A two-column panel field to the left of the reel, split into a top band and a bottom band by the hour pointer…",
   "screenshot_url": "https://assets.repebble.com/screenshots/f7ab7761bf5e47b98c717f68/emery/89759b5c-10e8-4122-a641-3e694d274e7f.gif",
   "store_updated": {
-   "pebble": "2026-11-25"
+   "pebble": "2026-12-18"
   },
   "source_online": true,
-  "version": "1.7.0",
+  "version": "1.8.0",
   "platforms": [
    "emery"
   ],
@@ -148670,12 +150590,12 @@
   "source": "https://github.com/MrReSc/simply-digital",
   "source_from": "source",
   "description": "Retro seven-segment watchface for Pebble Time 2. Choose a light or dark theme, switch automatically with Quiet Time or sun times, and set a custom backlight color in the Pebble app. Shows battery, steps, heart rate, sunrise, sunset and an optional Android notification count.",
-  "screenshot_url": "https://assets.repebble.com/screenshots/20fb37887e0f4c429abf4fa0/emery/9d12e68d-d949-4afe-848d-c070e4eb9d3d.gif",
+  "screenshot_url": "https://assets.repebble.com/screenshots/20fb37887e0f4c429abf4fa0/emery/60a8690d-c4e4-486e-a586-fb9a0d245956.gif",
   "store_updated": {
-   "pebble": "2026-12-14"
+   "pebble": "2026-12-18"
   },
   "source_online": true,
-  "version": "1.4.2",
+  "version": "1.6.1",
   "platforms": [
    "emery"
   ],
@@ -148899,7 +150819,7 @@
   "screenshot_url": "https://assets.repebble.com/apps/69d3225fb11d3300099f6ac7/screenshots/gabbro/screenshot-0.png",
   "store_updated": {
    "pebble": "2026-04-06",
-   "rebble": "2026-04-06"
+   "rebble": "2026-12-21"
   },
   "source_online": true,
   "version": "1.2",
@@ -148935,7 +150855,7 @@
   "screenshot_url": "https://assets.repebble.com/apps/69d340bc86d8ae0009fc9527/screenshots/gabbro/screenshot-0.png",
   "store_updated": {
    "pebble": "2026-04-06",
-   "rebble": "2026-04-06"
+   "rebble": "2026-12-21"
   },
   "source_online": true,
   "version": "2.0",
@@ -148983,6 +150903,42 @@
   "store_released": {
    "pebble": "2026-04-07"
   }
+ },
+ "f2ab33a4588646e1821dad67": {
+  "id": "f2ab33a4588646e1821dad67",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/f2ab33a4588646e1821dad67.png",
+  "title": "Siq by Norulab",
+  "author": "Norulab",
+  "source": "https://github.com/Norulab/pebble-collection",
+  "source_from": "source",
+  "description": "A tiny caravan crosses the canyon below a sun that sinks through the hour. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by Norulab. Free and open source under the MIT license. Tested in the Pebble Time emulator.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/f2ab33a4588646e1821dad67/basalt/87a19476-46ad-4829-a24f-03b28d18b827.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "a96f38dabd7ed5b78bf28318"
+  },
+  "store_updated": {
+   "pebble": "2026-12-20"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "website": "https://norulab.com/en/watch-faces/#atelier-15",
+  "source_online": true
  },
  "67c9a27dd2acb301d72977c7": {
   "id": "67c9a27dd2acb301d72977c7",
@@ -149106,9 +151062,9 @@
   "author": "Null Syntax",
   "source": "https://github.com/AKlitbo/pebble-watchfaces/tree/main/watchfaces/sketchbook-horizon",
   "source_from": "source",
-  "description": "Sketchbook Horizon is a hand-drawn style watchface for the Pebble Time 2 and Pebble Round 2. It carries eleven scenes in one face: four landscapes and seven of the world's landmarks, from Mount Fuji to Monument Valley. Pick one in settings and the whole face redraws around it. Live weather, a sun that tracks your real sunrise/sunset times, the moon phase, heart rate, steps, and Bluetooth and…",
+  "description": "Sketchbook Horizon is a hand-drawn landscape watchface for the Pebble Time 2 and Pebble Round 2, with a sky that follows your real weather, sunrise, and sunset. Choose from eleven scenes and eight palettes, then watch the view change through the day as rain falls, snow settles on the peaks, and the moon rises at tonight's phase. 🏔️ Eleven Hand-Drawn Scenes Four landscapes: Ridgeline…",
   "screenshot_url": "https://assets.repebble.com/screenshots/36830cf6f39645b9a91d5e12/emery/04901af2-73ad-4b05-9453-a368eca1cf35.gif",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "platforms": [
    "gabbro",
    "emery"
@@ -149117,7 +151073,7 @@
    "pebble": "089fa8f469578884846bff5a"
   },
   "store_updated": {
-   "pebble": "2026-11-23"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-10-17"
@@ -149193,6 +151149,35 @@
    "rebble": "2015-01-07"
   },
   "website": "https://insleep.tech/"
+ },
+ "0117f9e769fa4fdb9d49700e": {
+  "id": "0117f9e769fa4fdb9d49700e",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/0117f9e769fa4fdb9d49700e.png",
+  "title": "Sky Arcs",
+  "author": "novatorem",
+  "source": "https://github.com/novatorem/SkyRing",
+  "source_from": "source",
+  "description": "Shows the time and date inside a diagonal color gradient, with subtle dark line patterns behind it that change with the weather. The four outer arcs track: - temperature - wind - sun/moon position - battery Plus small indicators for charging and Bluetooth disconnect. Weather pulls hourly from Open-Meteo, so there's no API key or setup needed.",
+  "screenshot_url": "https://assets.repebble.com/screenshots/0117f9e769fa4fdb9d49700e/gabbro/94e36fb7-af20-4a38-9db1-469c50d0a264.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "37d26c7ac6df36199a041919"
+  },
+  "store_updated": {
+   "pebble": "2026-12-19"
+  },
+  "store_released": {
+   "pebble": "2026-12-19"
+  },
+  "source_online": true
  },
  "7a17454be86b4751975c4c9c": {
   "id": "7a17454be86b4751975c4c9c",
@@ -152234,6 +154219,35 @@
    "rebble": "2014-06-14"
   }
  },
+ "6b1de2bfa7ef7a000aa81173": {
+  "id": "6b1de2bfa7ef7a000aa81173",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/6b1de2bfa7ef7a000aa81173.png",
+  "title": "Sports Watch GT",
+  "author": "rmt/src",
+  "source": "https://github.com/rmtsrc/pebble-sports-watch-gt",
+  "source_from": "source",
+  "description": "A Pebble Round 2 watchface based on the Connect IQ watchface Infocal Customizable colors and complications including Battery, Steps, High/low + rain chance, Wind, Next sun event, Date, Day name, Temperature, Conditions, Distance, Calories, Active minutes, Week number, and Weather (conditions + icon) Quiet Time aware drops to a minimal low power mode",
+  "screenshot_url": "https://assets.repebble.com/apps/6b1de2bfa7ef7a000aa81173/screenshots/gabbro/screenshot-0.png",
+  "version": "0.2.0",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "5be0ae6b4b393a000143f817"
+  },
+  "store_updated": {
+   "pebble": "2026-12-17"
+  },
+  "store_released": {
+   "pebble": "2026-12-13"
+  },
+  "source_online": true
+ },
  "53d4fd02dcc95d4def0001e9": {
   "id": "53d4fd02dcc95d4def0001e9",
   "type": "watchface",
@@ -152611,6 +154625,41 @@
   },
   "website": "https://git.broken.graphics/alina/Pebble-Time-Watchface-Squared-4.0"
  },
+ "742c2ed43a054cc081f0c168": {
+  "id": "742c2ed43a054cc081f0c168",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/742c2ed43a054cc081f0c168.gif",
+  "title": "Squared 4.1",
+  "author": "eigenbau",
+  "source": "https://gitlab.com/eigenbau-dev/pebble-squared",
+  "source_from": "source",
+  "description": "The classic Squared watchface, updated for today's Pebbles. The time is built from coloured square tiles that wipe smoothly into place, framed by gems on round watches. What's new in 4.1: - Faster, smoother animation. The time settles in about half a second, while the gems around it drift in more slowly. Two sliders set both speeds. - Native layouts for Pebble Time 2, Pebble 2 Duo and Pebble…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/742c2ed43a054cc081f0c168/emery/36184d7f-cc78-4e26-9ac6-0c898ca21448.gif",
+  "version": "4.1.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "8050055f67878b69fa693f1d"
+  },
+  "store_updated": {
+   "pebble": "2026-12-16"
+  },
+  "store_released": {
+   "pebble": "2026-12-16"
+  },
+  "source_online": true
+ },
  "559d7bdbfbb136b202000053": {
   "id": "559d7bdbfbb136b202000053",
   "type": "watchface",
@@ -152725,8 +154774,8 @@
   "source": "https://codefloe.com/alxrdn/pebble-watchfaces",
   "source_from": "source",
   "description": "Squircle is an analog watchface for the Pebble Time 2. Its dial is a square with rounded corners, and you choose how it looks. - The 12 numbers, or only 12, 3, 6 and 9. - Eight fonts, each normal or bold: Audiowide, Zen Dots, Orbitron, Oxanium, Share Tech Mono, Archivo Expanded, and the system fonts Gothic and Bitham. - A size from 70 to 130 percent for the numbers 12, 3, 6 and 9, for the…",
-  "screenshot_url": "https://assets.repebble.com/screenshots/06d21eecf093461e87004542/emery/72a7dfb0-6c46-4eba-b02d-81b9549412ec.gif",
-  "version": "1.2.0",
+  "screenshot_url": "https://assets.repebble.com/screenshots/06d21eecf093461e87004542/emery/cecc4555-29f2-4b6c-80f4-a8db5277201f.gif",
+  "version": "1.3.0",
   "platforms": [
    "emery"
   ],
@@ -152734,7 +154783,7 @@
    "pebble": "d54f6d2f33d474088cb23369"
   },
   "store_updated": {
-   "pebble": "2026-12-14"
+   "pebble": "2026-12-16"
   },
   "store_released": {
    "pebble": "2026-12-14"
@@ -155714,11 +157763,11 @@
   "description": "Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths & lengths - Vibe & icon on BT disconnect (select never vibes, always vibes, or respects quiet time) - “Quiet time is on” icon - Shrinks down when timeline quickview is on (on compatible watches) - V2 adds more options…",
   "screenshot_url": "https://assets.repebble.com/apps/6a7a1b2ebb2e890009f6b103/screenshots/emery/screenshot-0.gif",
   "store_updated": {
-   "pebble": "2026-12-10",
-   "rebble": "2026-12-10"
+   "pebble": "2026-12-20",
+   "rebble": "2026-12-20"
   },
   "source_online": true,
-  "version": "5.3.0",
+  "version": "5.5.0",
   "platforms": [
    "gabbro",
    "emery",
@@ -159831,6 +161880,47 @@
   },
   "source_online": true
  },
+ "6b21500d2f0438000906d63f": {
+  "id": "6b21500d2f0438000906d63f",
+  "type": "watchface",
+  "stores": [
+   "pebble",
+   "rebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/6b21500d2f0438000906d63f.png",
+  "title": "Tide",
+  "author": "b123400",
+  "source": "https://github.com/b123400/pebble-tide",
+  "source_from": "source",
+  "description": "A Pebble watch face that's roughly the right time. It looks like a normal digital watch, but the time rises and falls like the tide: sometimes a few minutes ahead, sometimes a few minutes behind. Each tide lasts 10 to 60 minutes and drifts up to 10 minutes from the real time, and every new tide has a different length and height, so you can't learn the pattern.",
+  "screenshot_url": "https://assets.repebble.com/apps/6b21500d2f0438000906d63f/screenshots/emery/screenshot-0.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "52f044741ac79491190010f0",
+   "rebble": "52f044741ac79491190010f0"
+  },
+  "store_updated": {
+   "pebble": "2026-12-15",
+   "rebble": "2026-12-15"
+  },
+  "store_released": {
+   "pebble": "2026-12-15",
+   "rebble": "2026-12-15"
+  },
+  "website": "https://b123400.net/watchfaces/tide",
+  "source_online": true,
+  "forum": "https://forum.rebble.io/t/1621"
+ },
  "c4d59f5a796b4726bab19355": {
   "id": "c4d59f5a796b4726bab19355",
   "type": "watchface",
@@ -159937,6 +162027,35 @@
    "rebble": "2025-04-26"
   },
   "website": "http://bsky.app/profile/did:plc:by3jhwdqgbtrcc7q4tkkv3cf"
+ },
+ "f273edc3739b4ae1ae84f153": {
+  "id": "f273edc3739b4ae1ae84f153",
+  "type": "watchface",
+  "stores": [
+   "pebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/f273edc3739b4ae1ae84f153.png",
+  "title": "tiid",
+  "author": "Kuno Woudt",
+  "source": "https://github.com/warpr/tiid",
+  "source_from": "source",
+  "description": "A watchface for people who have friends, family or coworkers all around the world. Six time zones are always visible around the edge, so you can see what time it is around the world. UTC is a supported time zone, just in case you are the kind of person who looks at server logs all day. You can choose the time zones, and when the night starts and ends, on the settings page in the Pebble phone…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/f273edc3739b4ae1ae84f153/gabbro/32bc451b-8953-4f82-9d03-d8b1c1d8007e.png",
+  "version": "1.0.1",
+  "platforms": [
+   "gabbro"
+  ],
+  "developer_ids": {
+   "pebble": "31d53f457fae95c93c9aa74f"
+  },
+  "store_updated": {
+   "pebble": "2026-12-21"
+  },
+  "store_released": {
+   "pebble": "2026-12-20"
+  },
+  "source_online": true
  },
  "0eadc6f30da04ae293b0cfb1": {
   "id": "0eadc6f30da04ae293b0cfb1",
@@ -163046,13 +165165,13 @@
   "author": "AdamBearWA",
   "source": "https://github.com/AdamBearWA/PebbleTravelTime",
   "source_from": "source",
-  "description": "Shows local time and heart bpm as well as the time in up to 3 other cities",
-  "screenshot_url": "https://assets.repebble.com/screenshots/3762c7ebd25c4f2e8f7dca50/emery/e3a120d0-d8ea-46d2-b2bb-fa28b7479ca1.png",
+  "description": "Travel Time is a big clock showing your current local time, and a list of city times that you choose. On watches with a heart-rate sensor, your live heart rate sits just above the clock. Add cities by searching the full time-zone database from your phone (no fixed list): type \"Tokyo\", \"New York\", \"Paris\"… tap to add, rename if you like, remove with a tap. City times are DST-aware and stay…",
+  "screenshot_url": "https://assets.repebble.com/screenshots/3762c7ebd25c4f2e8f7dca50/emery/4cb3d10d-305b-4905-b8a7-8ca4aa52cc88.png",
   "store_updated": {
-   "pebble": "2026-12-05"
+   "pebble": "2026-12-15"
   },
   "source_online": true,
-  "version": "1.4.2",
+  "version": "1.4.3",
   "platforms": [
    "gabbro",
    "emery",
@@ -170820,6 +172939,47 @@
    "pebble": "2016-08-31",
    "rebble": "2016-08-31"
   }
+ },
+ "6b214c235f140500092d9dbf": {
+  "id": "6b214c235f140500092d9dbf",
+  "type": "watchface",
+  "stores": [
+   "pebble",
+   "rebble"
+  ],
+  "first_seen": "2026-12-21",
+  "screenshot": "images/apps/6b214c235f140500092d9dbf.png",
+  "title": "World Clock",
+  "author": "b123400",
+  "source": "https://github.com/b123400/pebble-world-clock",
+  "source_from": "source",
+  "description": "If you know the world, you know the time. (I don't know either) Every 10 minutes, this watch face picks a random city out of about a hundred around the world, and shows the local time over there.",
+  "screenshot_url": "https://assets.repebble.com/apps/6b214c235f140500092d9dbf/screenshots/emery/screenshot-0.png",
+  "version": "1.0.0",
+  "platforms": [
+   "gabbro",
+   "emery",
+   "flint",
+   "diorite",
+   "chalk",
+   "basalt",
+   "aplite"
+  ],
+  "developer_ids": {
+   "pebble": "52f044741ac79491190010f0",
+   "rebble": "52f044741ac79491190010f0"
+  },
+  "store_updated": {
+   "pebble": "2026-12-15",
+   "rebble": "2026-12-15"
+  },
+  "store_released": {
+   "pebble": "2026-12-15",
+   "rebble": "2026-12-15"
+  },
+  "website": "https://b123400.net/watchfaces/world-clock",
+  "source_online": true,
+  "forum": "https://forum.rebble.io/t/1620"
  },
  "541781d497ecd489f0000020": {
   "id": "541781d497ecd489f0000020",

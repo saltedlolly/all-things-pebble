@@ -13,7 +13,7 @@ hide:
 
 # dom
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/dom_70b131d09c0e85b3efb685f0) · [GitHub (majordom21)](https://github.com/majordom21)
 

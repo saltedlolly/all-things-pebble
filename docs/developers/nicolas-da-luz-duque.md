@@ -13,14 +13,30 @@ hide:
 
 # Nicolas da Luz Duque
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/nicolas-da-luz-duque_2595040e08bb0d36e5d3d57b) · [GitHub (NicolasDaLuzDuque)](https://github.com/NicolasDaLuzDuque)
 
 </div>
 </div>
 
+<div class="dev-controls" data-search-exclude hidden>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>2</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
+<label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
+</div>
+
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="pantry for pebble" data-released="2026-12-19" data-updated="2026-12-19">
+<a class="app-shot" href="https://apps.repebble.com/004635ce6f5547328b8df31c" data-search-exclude><img src="../images/apps/004635ce6f5547328b8df31c.png" alt="Pantry for Pebble" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-004635ce6f5547328b8df31c"><a href="https://apps.repebble.com/004635ce6f5547328b8df31c">Pantry for Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v0.8.7</span></h2>
+<a class="app-source" href="https://github.com/NicolasDaLuzDuque/pantry-for-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-19</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Shop your Nextcloud Pantry list from your Pebble Time 2. Start a solo shopping trip on your phone, then use the watch to see what’s left and add items to your cart. The list stays visible while…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="pebble tv remote" data-released="2026-12-03" data-updated="2026-12-06">
 <a class="app-shot" href="https://apps.repebble.com/c7c35134ac804b58bd5503e0" data-search-exclude><img src="../images/apps/c7c35134ac804b58bd5503e0.png" alt="Pebble TV Remote" loading="lazy"></a>
 <div class="app-info">

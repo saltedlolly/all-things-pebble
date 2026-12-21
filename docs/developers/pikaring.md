@@ -13,7 +13,7 @@ hide:
 
 # pikaring
 
-*3 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*4 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pikaring_54f06d8a380aa6dffe00005b) · [GitHub (pikaring)](https://github.com/pikaring)
 
@@ -21,11 +21,22 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pikaring_54f06d8a38
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>3</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>4</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>4</span></button><button type="button" data-filter="watchapp" aria-pressed="false" disabled>Apps <span>0</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="cyberpunk zodiac" data-released="2026-12-21" data-updated="2026-12-21">
+<a class="app-shot" href="https://apps.repebble.com/079ad5bf5d484200a53f8e4e" data-search-exclude><img src="../images/apps/079ad5bf5d484200a53f8e4e.png" alt="Cyberpunk Zodiac" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-079ad5bf5d484200a53f8e4e"><a href="https://apps.repebble.com/079ad5bf5d484200a53f8e4e">Cyberpunk Zodiac</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.1</span></h2>
+<a class="app-source" href="https://github.com/pikaring/cyberpunk-zodiac-watch" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-21</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Cyberpunk Zodiac v1.0.0 A cyberpunk-style zodiac watchface for Pebble Round 2 (gabbro). The 12 zodiac signs (子 to 亥) are drawn in brush script around the dial. The current two-hour sign is shown…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchface" data-title="cyclehr" data-released="2026-06-11" data-updated="2026-06-24">
 <a class="app-shot" href="https://apps.repebble.com/1b14e369c9f440cfa6582789" data-search-exclude><img src="../images/apps/1b14e369c9f440cfa6582789.gif" alt="CycleHR" loading="lazy"></a>
 <div class="app-info">

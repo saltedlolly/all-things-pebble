@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · **W** · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*82 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*84 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -196,6 +196,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-28</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Track a weightlifting program for yourself and a buddy from your wrist!</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/33b06b01c68f4f4e9dbd3926" data-search-exclude><img src="../images/apps/33b06b01c68f4f4e9dbd3926.png" alt="WatchRAID" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-33b06b01c68f4f4e9dbd3926"><a href="https://apps.repebble.com/33b06b01c68f4f4e9dbd3926">WatchRAID</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
+<a class="app-source" href="https://github.com/Revise0592/watchraid" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/revise0592.html" title="More from this developer">Revise0592</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">UnRAID Companion for Pebble</p>
 </div>
 </div>
 <div class="app-card">
@@ -782,6 +793,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b225df5f5ec1600087e97dc" data-search-exclude><img src="../images/apps/6b225df5f5ec1600087e97dc.png" alt="wrist01" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b225df5f5ec1600087e97dc"><a href="https://apps.repebble.com/6b225df5f5ec1600087e97dc">wrist01</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.5</span></h2>
+<a class="app-source" href="https://github.com/edv-bartl/wrist01" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/robert-bartl.html" title="More from this developer">Robert Bartl</a> · <a href="https://forum.rebble.io/t/1625" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-16</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Records short voice notes on the watch and keeps them there until the text has been delivered. Press a button, speak, done. Nothing is lost if the Bluetooth link to your phone is unreliable: the…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6aae5837cf733a0009498c16" data-search-exclude><img src="../images/apps/6aae5837cf733a0009498c16.png" alt="Wristcards" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-6aae5837cf733a0009498c16"><a href="https://apps.repebble.com/6aae5837cf733a0009498c16">Wristcards</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
@@ -839,12 +861,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558" data-search-exclude><img src="../images/apps/4ae79cecf1f54e4fb0d83558.png" alt="Wristrix" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-4ae79cecf1f54e4fb0d83558"><a href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558">Wristrix</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.1</span></h2>
+<h2 class="app-name" id="app-4ae79cecf1f54e4fb0d83558"><a href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558">Wristrix</a> <span class="app-version" title="Latest version" data-search-exclude>v0.7.0</span></h2>
 <a class="app-source" href="https://github.com/gymnae/wristrix/" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/gunnar.html" title="More from this developer">Gunnar</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
-<p class="app-desc">Matrix chats on your wrist, ready to answer. Hold one button and speak: your reply is sent. Or pick a quick reply, or react with an emoji. • Whole conversations, encrypted ones too • Photos, with…</p>
+<p class="app-desc">Matrix chats on your wrist, ready to answer. More than notifications, a real client. Hold one button and speak: your reply is sent. Or pick a quick reply, or react with an emoji. • Whole…</p>
 </div>
 </div>
 <div class="app-card">

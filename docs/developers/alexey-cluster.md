@@ -13,7 +13,7 @@ hide:
 
 # Alexey Cluster
 
-*2 watchfaces and 2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 2 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alexey-cluster_541d0dc59a11beda980000c8) · [Rebble App Store](https://apps.rebble.io/en_US/developer/541d0dc59a11beda980000c8/1) · [GitHub (ClusterM)](https://github.com/ClusterM) · [Website (cluster.wtf)](https://cluster.wtf)
 
@@ -26,10 +26,10 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/alexey-cluster_541d
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="topter" data-released="2025-11-22" data-updated="2026-03-23">
-<a class="app-shot" href="https://apps.repebble.com/692194cf23bdbb000998b007" data-search-exclude><img src="../images/apps/692194cf23bdbb000998b007.png" alt="TOPTer" loading="lazy"></a>
+<div class="app-card" data-type="watchapp" data-title="totper" data-released="2025-11-22" data-updated="2026-03-23">
+<a class="app-shot" href="https://apps.repebble.com/692194cf23bdbb000998b007" data-search-exclude><img src="../images/apps/692194cf23bdbb000998b007.png" alt="TOTPer" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-692194cf23bdbb000998b007"><a href="https://apps.repebble.com/692194cf23bdbb000998b007">TOPTer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3</span></h2>
+<h2 class="app-name" id="app-692194cf23bdbb000998b007"><a href="https://apps.repebble.com/692194cf23bdbb000998b007">TOTPer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3</span></h2>
 <a class="app-source" href="https://github.com/ClusterM/pebble-totper" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/789" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2025-11-22</span> <span title="Latest release in the app store">Updated 2026-03-23</span></div>

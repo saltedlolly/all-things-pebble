@@ -13,7 +13,7 @@ hide:
 
 # Sylonin
 
-*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sylonin_d1d1d6e5fe4e296f01c8add1) · [GitHub (Sylonin)](https://github.com/Sylonin)
 

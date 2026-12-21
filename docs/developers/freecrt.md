@@ -13,7 +13,7 @@ hide:
 
 # FreeCRT
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/freecrt_bac3b01d14cf0cd93cf5e7e2) · [GitLab (freecrtstream)](https://gitlab.com/freecrtstream)
 

@@ -13,7 +13,7 @@ hide:
 
 # Creative Manaks
 
-*15 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*15 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/creative-manaks_504fe850dc7e97a445b0a10d) · [GitHub (manaksu)](https://github.com/manaksu)
 

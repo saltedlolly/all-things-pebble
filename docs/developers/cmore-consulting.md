@@ -13,7 +13,7 @@ hide:
 
 # cmore consulting
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/cmore-consulting_69000edb69551c0008c10800) · [GitHub (cmore-zz)](https://github.com/cmore-zz)
 

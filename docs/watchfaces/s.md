@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*340 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*345 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -452,6 +452,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/289b10a828d34eef818f0ef4" data-search-exclude><img src="../images/apps/289b10a828d34eef818f0ef4.png" alt="Semaine by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-289b10a828d34eef818f0ef4"><a href="https://apps.repebble.com/289b10a828d34eef818f0ef4">Semaine by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Seven bars mark Monday through Sunday. The current day grows as the hours pass. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/9b7ac780780d485ba043c9d0" data-search-exclude><img src="../images/apps/9b7ac780780d485ba043c9d0.gif" alt="Sense Time" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-9b7ac780780d485ba043c9d0"><a href="https://apps.repebble.com/9b7ac780780d485ba043c9d0">Sense Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
@@ -817,10 +828,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/f7ab7761bf5e47b98c717f68" data-search-exclude><img src="../images/apps/f7ab7761bf5e47b98c717f68.gif" alt="Sidereel" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-f7ab7761bf5e47b98c717f68"><a href="https://apps.repebble.com/f7ab7761bf5e47b98c717f68">Sidereel</a> <span class="app-version" title="Latest version" data-search-exclude>v1.7.0</span></h2>
+<h2 class="app-name" id="app-f7ab7761bf5e47b98c717f68"><a href="https://apps.repebble.com/f7ab7761bf5e47b98c717f68">Sidereel</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
 <a class="app-source" href="https://github.com/AKlitbo/pebble-watchfaces/tree/main/watchfaces/mosaic/sidereel" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/null-syntax.html" title="More from this developer">Null Syntax</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Sidereel is a customizable modular watchface for the Pebble Time 2, with a scrolling minute reel and hour pointer beside a dashboard of heart rate, steps, sleep, weather, phone battery, Quiet…</p>
 </div>
@@ -1774,10 +1785,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0" data-search-exclude><img src="../images/apps/20fb37887e0f4c429abf4fa0.gif" alt="Simply Digital" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-20fb37887e0f4c429abf4fa0"><a href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0">Simply Digital</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.2</span></h2>
+<h2 class="app-name" id="app-20fb37887e0f4c429abf4fa0"><a href="https://apps.repebble.com/20fb37887e0f4c429abf4fa0">Simply Digital</a> <span class="app-version" title="Latest version" data-search-exclude>v1.6.1</span></h2>
 <a class="app-source" href="https://github.com/MrReSc/simply-digital" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/mrresc.html" title="More from this developer">MrReSc</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-08</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-09-08</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Retro seven-segment watchface for Pebble Time 2. Choose a light or dark theme, switch automatically with Quiet Time or sun times, and set a custom backlight color in the Pebble app. Shows battery…</p>
 </div>
@@ -1832,7 +1843,7 @@ hide:
 <h2 class="app-name" id="app-69d3225fb11d3300099f6ac7"><a href="https://apps.repebble.com/69d3225fb11d3300099f6ac7">SingleHanded #1 - Slow 24h Night/Day/Rain</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2</span></h2>
 <a class="app-source" href="https://github.com/fsargent/pebble-slow-24h" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/fsargent.html" title="More from this developer">fsargent</a> · <a href="https://forum.rebble.io/t/832" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-06</span> <span title="Latest release in the app store">Updated 2026-04-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-06</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time Round</div>
 <p class="app-desc">A SingleHanded 24-hour Pebble watchface for the Pebble Time Round 2 (gabbro), inspired by Slow Watches. Night and Day / Sunrise Sunset. 12h mode available. Shows when it&#x27;s going to rain for hours…</p>
 </div>
@@ -1843,7 +1854,7 @@ hide:
 <h2 class="app-name" id="app-69d340bc86d8ae0009fc9527"><a href="https://apps.repebble.com/69d340bc86d8ae0009fc9527">SingleHanded #2</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0</span></h2>
 <a class="app-source" href="https://github.com/fsargent/pebble-slow-24h" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/fsargent.html" title="More from this developer">fsargent</a> · <a href="https://forum.rebble.io/t/834" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-06</span> <span title="Latest release in the app store">Updated 2026-04-06</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-06</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time Round</div>
 <p class="app-desc">A 24-hour one-hand Pebble watchface for round Pebble watches. One hand, one rotation per day. Can show rain.</p>
 </div>
@@ -1857,6 +1868,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-07</span> <span title="Latest release in the app store">Updated 2026-04-07</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time Round</div>
 <p class="app-desc">A 24-hour one-hand Pebble watchface for round Pebble watches with a tide display. One hand, one rotation per day.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/f2ab33a4588646e1821dad67" data-search-exclude><img src="../images/apps/f2ab33a4588646e1821dad67.png" alt="Siq by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f2ab33a4588646e1821dad67"><a href="https://apps.repebble.com/f2ab33a4588646e1821dad67">Siq by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A tiny caravan crosses the canyon below a sun that sinks through the hour. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required. Designed by…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1895,12 +1917,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/36830cf6f39645b9a91d5e12" data-search-exclude><img src="../images/apps/36830cf6f39645b9a91d5e12.gif" alt="Sketchbook Horizon" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-36830cf6f39645b9a91d5e12"><a href="https://apps.repebble.com/36830cf6f39645b9a91d5e12">Sketchbook Horizon</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-36830cf6f39645b9a91d5e12"><a href="https://apps.repebble.com/36830cf6f39645b9a91d5e12">Sketchbook Horizon</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
 <a class="app-source" href="https://github.com/AKlitbo/pebble-watchfaces/tree/main/watchfaces/sketchbook-horizon" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/null-syntax.html" title="More from this developer">Null Syntax</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-11-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-10-17</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Sketchbook Horizon is a hand-drawn style watchface for the Pebble Time 2 and Pebble Round 2. It carries eleven scenes in one face: four landscapes and seven of the world&#x27;s landmarks, from Mount…</p>
+<p class="app-desc">Sketchbook Horizon is a hand-drawn landscape watchface for the Pebble Time 2 and Pebble Round 2, with a sky that follows your real weather, sunrise, and sunset. Choose from eleven scenes and eight…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1923,6 +1945,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-01-07</span> <span title="Latest release in the app store">Updated 2016-09-05</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A simple watchface that tells time, date, day of the week, battery percentage, and whether or not Bluetooth is connected. Available in 12 and 24 hour format.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/0117f9e769fa4fdb9d49700e" data-search-exclude><img src="../images/apps/0117f9e769fa4fdb9d49700e.png" alt="Sky Arcs" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-0117f9e769fa4fdb9d49700e"><a href="https://apps.repebble.com/0117f9e769fa4fdb9d49700e">Sky Arcs</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/novatorem/SkyRing" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/novatorem.html" title="More from this developer">novatorem</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-19</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Shows the time and date inside a diagonal color gradient, with subtle dark line patterns behind it that change with the weather. The four outer arcs track: - temperature - wind - sun/moon position…</p>
 </div>
 </div>
 <div class="app-card">
@@ -2850,6 +2883,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b1de2bfa7ef7a000aa81173" data-search-exclude><img src="../images/apps/6b1de2bfa7ef7a000aa81173.png" alt="Sports Watch GT" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b1de2bfa7ef7a000aa81173"><a href="https://apps.repebble.com/6b1de2bfa7ef7a000aa81173">Sports Watch GT</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.0</span></h2>
+<a class="app-source" href="https://github.com/rmtsrc/pebble-sports-watch-gt" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/rmt-src.html" title="More from this developer">rmt/src</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-13</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">A Pebble Round 2 watchface based on the Connect IQ watchface Infocal Customizable colors and complications including Battery, Steps, High/low + rain chance, Wind, Next sun event, Date, Day name…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/53d4fd02dcc95d4def0001e9" data-search-exclude><img src="../images/apps/53d4fd02dcc95d4def0001e9.png" alt="Spray revolution german" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-53d4fd02dcc95d4def0001e9"><a href="https://apps.repebble.com/53d4fd02dcc95d4def0001e9">Spray revolution german</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0</span></h2>
@@ -2960,6 +3004,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/742c2ed43a054cc081f0c168" data-search-exclude><img src="../images/apps/742c2ed43a054cc081f0c168.gif" alt="Squared 4.1" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-742c2ed43a054cc081f0c168"><a href="https://apps.repebble.com/742c2ed43a054cc081f0c168">Squared 4.1</a> <span class="app-version" title="Latest version" data-search-exclude>v4.1.0</span></h2>
+<a class="app-source" href="https://gitlab.com/eigenbau-dev/pebble-squared" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/eigenbau.html" title="More from this developer">eigenbau</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-16</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The classic Squared watchface, updated for today&#x27;s Pebbles. The time is built from coloured square tiles that wipe smoothly into place, framed by gems on round watches. What&#x27;s new in 4.1: …</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/559d7bdbfbb136b202000053" data-search-exclude><img src="../images/apps/559d7bdbfbb136b202000053.png" alt="Squared Around" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-559d7bdbfbb136b202000053"><a href="https://apps.repebble.com/559d7bdbfbb136b202000053">Squared Around</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
@@ -2995,10 +3050,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/06d21eecf093461e87004542" data-search-exclude><img src="../images/apps/06d21eecf093461e87004542.gif" alt="Squircle" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-06d21eecf093461e87004542"><a href="https://apps.repebble.com/06d21eecf093461e87004542">Squircle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-06d21eecf093461e87004542"><a href="https://apps.repebble.com/06d21eecf093461e87004542">Squircle</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://codefloe.com/alxrdn/pebble-watchfaces" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/alxrdn.html" title="More from this developer">alxrdn</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Squircle is an analog watchface for the Pebble Time 2. Its dial is a square with rounded corners, and you choose how it looks. - The 12 numbers, or only 12, 3, 6 and 9. - Eight fonts, each normal…</p>
 </div>

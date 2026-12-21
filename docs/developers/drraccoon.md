@@ -13,7 +13,7 @@ hide:
 
 # DrRaccoon
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/drraccoon_70746500fde825b82109bac1) · [GitHub (drraccoony)](https://github.com/drraccoony)
 

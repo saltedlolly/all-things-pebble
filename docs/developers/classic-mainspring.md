@@ -13,7 +13,7 @@ hide:
 
 # Classic Mainspring
 
-*2 watchfaces and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/classic-mainspring_42a0a95531d371ac7cb57ad0) · [GitHub (ishikawakens)](https://github.com/ishikawakens)
 

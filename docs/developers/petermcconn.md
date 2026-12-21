@@ -13,7 +13,7 @@ hide:
 
 # petermcconn
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/petermcconn_5484be80a063216abf000088)
 

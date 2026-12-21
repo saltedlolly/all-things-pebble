@@ -13,7 +13,7 @@ hide:
 
 # Zeb
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/zeb_0595062d6b5dfd3cae0cf302) · [GitHub (wiggly-sheets)](https://github.com/wiggly-sheets) · [Website (wiggly-sheets.github.io)](https://wiggly-sheets.github.io/google-health-pebble/)
 

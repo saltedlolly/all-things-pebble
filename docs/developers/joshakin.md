@@ -13,7 +13,7 @@ hide:
 
 # Joshakin
 
-*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/joshakin_e8c421cbd3e2fc79066d6418) · [GitHub (Joshakin1)](https://github.com/Joshakin1)
 

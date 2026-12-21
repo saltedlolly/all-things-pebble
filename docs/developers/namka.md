@@ -13,7 +13,7 @@ hide:
 
 # Namka
 
-*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/namka_6a061bb94787e50008f7f373) · [Rebble App Store](https://apps.rebble.io/en_US/developer/6a061bb94787e50008f7f373/1) · [GitHub (s-titanium-74)](https://github.com/s-titanium-74)
 

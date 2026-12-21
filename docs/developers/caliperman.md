@@ -13,19 +13,41 @@ hide:
 
 # Caliperman
 
-*1 watchface and 2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 2 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/caliperman_edc38ef3250206795b2801a6) · [GitHub (ctrl-githero)](https://github.com/ctrl-githero)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/caliperman_edc38ef3250206795b2801a6) · [GitHub (ctrl-githero)](https://github.com/ctrl-githero) · [Website (ko-fi.com)](https://ko-fi.com/caliperman)
 
 </div>
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>3</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>1</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>4</span></button><button type="button" data-filter="watchface" aria-pressed="false">Watchfaces <span>2</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>2</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchface" data-title="honda speedometer" data-released="2026-12-18" data-updated="2026-12-21">
+<a class="app-shot" href="https://apps.repebble.com/ea948f335bb1467aa652bdcd" data-search-exclude><img src="../images/apps/ea948f335bb1467aa652bdcd.png" alt="Honda Speedometer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ea948f335bb1467aa652bdcd"><a href="https://apps.repebble.com/ea948f335bb1467aa652bdcd">Honda Speedometer</a> <span class="app-version" title="Latest version" data-search-exclude>v0.15.4</span></h2>
+<a class="app-source" href="https://github.com/ctrl-githero/honda-speedometer" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Honda fans, this one is for you. I built a Honda Speedometer watchface for your wrist — now for Pebble Time 2 and Round 2. New in v0.14.8: A real dashboard on your wrist. Every warning light means…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="rolex: relax" data-released="2026-11-30" data-updated="2026-12-16">
+<a class="app-shot" href="https://apps.repebble.com/a7797bb326db4106bbff51fb" data-search-exclude><img src="../images/apps/a7797bb326db4106bbff51fb.png" alt="Rolex: Relax" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-a7797bb326db4106bbff51fb"><a href="https://apps.repebble.com/a7797bb326db4106bbff51fb">Rolex: Relax</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
+<a class="app-source" href="https://github.com/ctrl-githero/Pebble-watchface-rolex-relax" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Rolex: Relax — a Rolex-style parody watchface for Pebble Time 2 and Pebble Round 2 only. The crown on this dial broke off and floated away, and honestly, it looks better that way. Analog…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="brainrot brake" data-released="2026-12-14" data-updated="2026-12-14">
 <a class="app-shot" href="https://apps.repebble.com/4f48b1511707494ba3115eb1" data-search-exclude><img src="../images/apps/4f48b1511707494ba3115eb1.png" alt="Brainrot Brake" loading="lazy"></a>
 <div class="app-info">
@@ -46,17 +68,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/caliperman_edc38ef3
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-13</span> <span title="Latest release in the app store">Updated 2026-12-13</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">⚠️ ANDROID COMPANION APP REQUIRED ⚠️ ScrollPad will NOT work without the free Android companion app. 👉 Download companion v0.6.3: https://github.com/ctrl-githero/pebble-scrollpad/releases Install…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="rolex: relax" data-released="2026-11-30" data-updated="2026-11-30">
-<a class="app-shot" href="https://apps.repebble.com/a7797bb326db4106bbff51fb" data-search-exclude><img src="../images/apps/a7797bb326db4106bbff51fb.png" alt="Rolex: Relax" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-a7797bb326db4106bbff51fb"><a href="https://apps.repebble.com/a7797bb326db4106bbff51fb">Rolex: Relax</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
-<a class="app-source" href="https://github.com/ctrl-githero/Pebble-watchface-rolex-relax" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Rolex: Relax — a Rolex-style parody watchface for Pebble. The crown on this dial broke off and floated away, and honestly, it looks better that way. Analog Datejust-style dial, white dial, baton…</p>
 </div>
 </div>
 </div>

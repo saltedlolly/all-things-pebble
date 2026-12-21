@@ -13,7 +13,7 @@ hide:
 
 # Resonant Way
 
-*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/resonant-way_b6af47b316c7e96f5b0202d7) · [GitHub (swansky42)](https://github.com/swansky42) · [Website (resonantway.org)](https://www.resonantway.org/)
 

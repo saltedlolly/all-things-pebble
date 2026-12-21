@@ -13,7 +13,7 @@ hide:
 
 # astosia
 
-*25 watchfaces and 4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*25 watchfaces and 4 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30dfc320dc60003b4) · [Rebble App Store](https://apps.rebble.io/en_US/developer/58a635d30dfc320dc60003b4/1) · [GitHub (astosia)](https://github.com/astosia) · [Website (favouritehumandesign.com)](https://favouritehumandesign.com)
 
@@ -26,15 +26,59 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="tangent" data-released="2026-08-10" data-updated="2026-12-10">
+<div class="app-card" data-type="watchface" data-title="tangent" data-released="2026-08-10" data-updated="2026-12-20">
 <a class="app-shot" href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103" data-search-exclude><img src="../images/apps/6a7a1b2ebb2e890009f6b103.gif" alt="Tangent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.3.0</span></h2>
+<h2 class="app-name" id="app-6a7a1b2ebb2e890009f6b103"><a href="https://apps.repebble.com/6a7a1b2ebb2e890009f6b103">Tangent</a> <span class="app-version" title="Latest version" data-search-exclude>v5.5.0</span></h2>
 <a class="app-source" href="https://github.com/astosia/tangent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1224" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-08-10</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Inspired by the Tangente watch by Nomos Features: - Fully configurable colours, with presets or custom colours - Numbers or Roman Numerals on the dial - Configurable hand widths &amp; lengths - Vibe &amp;…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="phoenix rotated" data-released="2018-05-12" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/5af6e195461a8d22e3000cc4" data-search-exclude><img src="../images/apps/5af6e195461a8d22e3000cc4.gif" alt="phoenix rotated" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5af6e195461a8d22e3000cc4"><a href="https://apps.repebble.com/5af6e195461a8d22e3000cc4">phoenix rotated</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2.0</span></h2>
+<a class="app-source" href="https://github.com/astosia/phoenix-90-or-270" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1307" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2018-05-12</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Phoenix is a rotated watchface showing current weather information (temperature, conditions and wind speed) through the centre of the watchface. V4 adds Emery Pebble Time 2 support, and the…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="phoenix big" data-released="2019-11-14" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/5dcdcb71c393f521d8965ad5" data-search-exclude><img src="../images/apps/5dcdcb71c393f521d8965ad5.gif" alt="Phoenix Big" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5dcdcb71c393f521d8965ad5"><a href="https://apps.repebble.com/5dcdcb71c393f521d8965ad5">Phoenix Big</a> <span class="app-version" title="Latest version" data-search-exclude>v5.2.0</span></h2>
+<a class="app-source" href="https://github.com/astosia/phoenix_big" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/402" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2019-11-14</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Phoenix Big is a customisable, easy to read, large font watchface using the Steelfish font. Shows optional weather, sunset/sunrise and steps Features: - Auto-detection of 12h/24h based on your…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="monolith" data-released="2026-09-18" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/6aad8bd5d8f3d60008ca0b99" data-search-exclude><img src="../images/apps/6aad8bd5d8f3d60008ca0b99.gif" alt="Monolith" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6aad8bd5d8f3d60008ca0b99"><a href="https://apps.repebble.com/6aad8bd5d8f3d60008ca0b99">Monolith</a> <span class="app-version" title="Latest version" data-search-exclude>v1.9.0</span></h2>
+<a class="app-source" href="https://github.com/astosia/monolith" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1369" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-18</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Simple watchface with really big easy to read time, and configurable layout and colours. Now with live preview in Settings page Features: - Show or hide battery meter (line at the bottom of the…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchface" data-title="loupe - a zoomed in watchface" data-released="2026-11-27" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/6b09cb08d0da3200097e7cae" data-search-exclude><img src="../images/apps/6b09cb08d0da3200097e7cae.gif" alt="Loupe - a zoomed in watchface" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b09cb08d0da3200097e7cae"><a href="https://apps.repebble.com/6b09cb08d0da3200097e7cae">Loupe - a zoomed in watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/astosia" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1558" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-27</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Loupe shows a zoomed in close-up of a single-handed dial. Inspired by Hop Picker&#x27;s zoom watch. The hand moves across a magnified section of the dial. Complications show alongside the hand, turning…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="combinator" data-released="2026-12-09" data-updated="2026-12-10">
@@ -59,17 +103,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 <p class="app-desc">Evolution of the excellent original by SeaPea software This version adds: - Native Layouts for PT2 and PR2 - Alarm Sounds for PT2 and P2Duo - multiple options including some of the system options…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="loupe - a zoomed in watchface" data-released="2026-11-27" data-updated="2026-11-30">
-<a class="app-shot" href="https://apps.repebble.com/6b09cb08d0da3200097e7cae" data-search-exclude><img src="../images/apps/6b09cb08d0da3200097e7cae.gif" alt="Loupe - a zoomed in watchface" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6b09cb08d0da3200097e7cae"><a href="https://apps.repebble.com/6b09cb08d0da3200097e7cae">Loupe - a zoomed in watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
-<a class="app-source" href="https://github.com/astosia" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1558" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-27</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Loupe shows a zoomed in close-up of a single-handed dial. Inspired by Hop Picker&#x27;s zoom watch. The hand moves across a magnified section of the dial. Complications show alongside the hand, turning…</p>
-</div>
-</div>
 <div class="app-card" data-type="watchapp" data-title="find my iphone or android" data-released="2026-10-18" data-updated="2026-10-19">
 <a class="app-shot" href="https://apps.repebble.com/6ad530777779df0009463ac4" data-search-exclude><img src="../images/apps/6ad530777779df0009463ac4.png" alt="Find my iPhone or Android" loading="lazy"></a>
 <div class="app-info">
@@ -90,28 +123,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-04-04</span> <span title="Latest release in the app store">Updated 2026-10-06</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Hybrid watchface showing both analogue &amp; digital time and Weather Features: - Tap (and tap again) to see weather, with loads of info from Open-Meteo (no API key required) or OpenWeatherMap (API…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="monolith" data-released="2026-09-18" data-updated="2026-09-21">
-<a class="app-shot" href="https://apps.repebble.com/6aad8bd5d8f3d60008ca0b99" data-search-exclude><img src="../images/apps/6aad8bd5d8f3d60008ca0b99.gif" alt="Monolith" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-6aad8bd5d8f3d60008ca0b99"><a href="https://apps.repebble.com/6aad8bd5d8f3d60008ca0b99">Monolith</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
-<a class="app-source" href="https://github.com/astosia/monolith" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1369" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-09-18</span> <span title="Latest release in the app store">Updated 2026-09-21</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Simple watchface with really large easy to read digits, and configurable layout and colours. Live preview in Settings page Features: - Show or hide battery meter (line at the bottom of the screen)…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="phoenix rotated" data-released="2018-05-12" data-updated="2026-08-31">
-<a class="app-shot" href="https://apps.repebble.com/5af6e195461a8d22e3000cc4" data-search-exclude><img src="../images/apps/5af6e195461a8d22e3000cc4.gif" alt="phoenix rotated" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-5af6e195461a8d22e3000cc4"><a href="https://apps.repebble.com/5af6e195461a8d22e3000cc4">phoenix rotated</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0.0</span></h2>
-<a class="app-source" href="https://github.com/astosia/phoenix-90-or-270" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1307" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2018-05-12</span> <span title="Latest release in the app store">Updated 2026-08-31</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Phoenix is a rotated watchface showing current weather information (temperature, conditions and wind speed) through the centre of the watchface. V4 adds Emery Pebble Time 2 support, and the…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="monologue" data-released="2026-04-26" data-updated="2026-08-24">
@@ -233,17 +244,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/astosia_58a635d30df
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2025-03-10</span> <span title="Latest release in the app store">Updated 2026-01-04</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Underground is a customizable, easy to read, large font watchface using the London Underground font. Now with optional weather! Shake or tap to show weather for 10 seconds. Weather uses…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchface" data-title="phoenix big" data-released="2019-11-14" data-updated="2025-12-31">
-<a class="app-shot" href="https://apps.repebble.com/5dcdcb71c393f521d8965ad5" data-search-exclude><img src="../images/apps/5dcdcb71c393f521d8965ad5.gif" alt="Phoenix Big" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-5dcdcb71c393f521d8965ad5"><a href="https://apps.repebble.com/5dcdcb71c393f521d8965ad5">Phoenix Big</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2</span></h2>
-<a class="app-source" href="https://github.com/astosia/phoenix_big" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/402" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2019-11-14</span> <span title="Latest release in the app store">Updated 2025-12-31</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Phoenix Big is a customisable, easy to read, large font watchface using the Steelfish font. Shows optional weather, sunset/sunrise and steps Features: - Auto-detection of 12h/24h based on your…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="quartzite" data-released="2021-05-19" data-updated="2025-05-11">

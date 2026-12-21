@@ -13,9 +13,9 @@ hide:
 
 # Sforzando!
 
-*1 watchface and 3 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 3 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sforzando_d082f3c03994486e57b131d8) · [GitHub (rbuckbailey)](https://github.com/rbuckbailey)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/sforzando_56c21b13919c5ae50e00001a) · [GitHub (rbuckbailey)](https://github.com/rbuckbailey)
 
 </div>
 </div>

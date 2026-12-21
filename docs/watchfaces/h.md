@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · **H** · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*124 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*125 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -322,10 +322,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6ab08b4fc3174945bc89d239" data-search-exclude><img src="../images/apps/6ab08b4fc3174945bc89d239.gif" alt="Happy Weather" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6ab08b4fc3174945bc89d239"><a href="https://apps.repebble.com/6ab08b4fc3174945bc89d239">Happy Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.57</span></h2>
+<h2 class="app-name" id="app-6ab08b4fc3174945bc89d239"><a href="https://apps.repebble.com/6ab08b4fc3174945bc89d239">Happy Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v3.5.19</span></h2>
 <a class="app-source" href="https://github.com/romanimm/happy1" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/cosmic-tinkerer.html" title="More from this developer">Cosmic Tinkerer 🚀</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-30</span> <span title="Latest release in the app store">Updated 2026-11-22</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-30</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">A little sunshine. A little attitude. Happy Weather gives your Pebble Time 2 a face to match the forecast. Choose Happy for cheerful weather characters or Angry for scowling suns and grumpy…</p>
 </div>
@@ -618,10 +618,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/20150c025d28421197fabfd0" data-search-exclude><img src="../images/apps/20150c025d28421197fabfd0.png" alt="Hello, Pebble" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-20150c025d28421197fabfd0"><a href="https://apps.repebble.com/20150c025d28421197fabfd0">Hello, Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
+<h2 class="app-name" id="app-20150c025d28421197fabfd0"><a href="https://apps.repebble.com/20150c025d28421197fabfd0">Hello, Pebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.0</span></h2>
 <a class="app-source" href="https://github.com/simmonsja/hello-pebble" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/joshua-simmons.html" title="More from this developer">Joshua Simmons</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-12-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-04-12</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
 <p class="app-desc">A view of earth from space inspired by the blue marble and hello world images from Artemis and Apollo missions. Presents a fixed view of earth with a transition from day to night (approximate in…</p>
 </div>
@@ -783,12 +783,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/a845ae429a724c919a87e249" data-search-exclude><img src="../images/apps/a845ae429a724c919a87e249.png" alt="Hey! Listen!" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-a845ae429a724c919a87e249"><a href="https://apps.repebble.com/a845ae429a724c919a87e249">Hey! Listen!</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-a845ae429a724c919a87e249"><a href="https://apps.repebble.com/a845ae429a724c919a87e249">Hey! Listen!</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
 <a class="app-source" href="https://github.com/boredcircuits/hey_listen" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/bored-circuits.html" title="More from this developer">Bored Circuits</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-08</span> <span title="Latest release in the app store">Updated 2026-11-08</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-08</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
-<p class="app-desc">Now you, too, can have your very own fairy! The medallions mark your step progress through the day. Try to match your daily average to get all of them. Made and released in honor of the remake of…</p>
+<p class="app-desc">Now you, too, can have your very own fairy! - The medallions mark your step progress through the day. Try to match your daily average to get all of them. - The hearts work as a battery meter (1/4…</p>
 </div>
 </div>
 <div class="app-card">
@@ -965,6 +965,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2025-08-22</span> <span title="Latest release in the app store">Updated 2025-08-22</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">A simple Honda watchface</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/ea948f335bb1467aa652bdcd" data-search-exclude><img src="../images/apps/ea948f335bb1467aa652bdcd.png" alt="Honda Speedometer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ea948f335bb1467aa652bdcd"><a href="https://apps.repebble.com/ea948f335bb1467aa652bdcd">Honda Speedometer</a> <span class="app-version" title="Latest version" data-search-exclude>v0.15.4</span></h2>
+<a class="app-source" href="https://github.com/ctrl-githero/honda-speedometer" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/caliperman.html" title="More from this developer">Caliperman</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Honda fans, this one is for you. I built a Honda Speedometer watchface for your wrist — now for Pebble Time 2 and Round 2. New in v0.14.8: A real dashboard on your wrist. Every warning light means…</p>
 </div>
 </div>
 <div class="app-card">

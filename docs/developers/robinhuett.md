@@ -13,7 +13,7 @@ hide:
 
 # Robinhuett
 
-*2 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/robinhuett_54f42ba389900eb9a2000036) · [GitHub (Robinhuett)](https://github.com/Robinhuett)
 

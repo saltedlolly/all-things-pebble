@@ -13,7 +13,7 @@ hide:
 
 # Srijith
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/srijith_0c2175153ca45fa259ec0b9f) · [GitHub (jsrijith)](https://github.com/jsrijith)
 

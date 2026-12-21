@@ -13,7 +13,7 @@ hide:
 
 # infanf
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/infanf_5667793a53e4746707000021) · [GitHub (infanf)](https://github.com/infanf)
 

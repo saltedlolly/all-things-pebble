@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · **Q** · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*7 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*9 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -42,6 +42,28 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-28</span> <span title="Latest release in the app store">Updated 2013-12-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Displays the current time and date in a QR code, centered on your watch. Now you&#x27;ll just need your phone...</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/4fb64ef625204eae8a79d3ef" data-search-exclude><img src="../images/apps/4fb64ef625204eae8a79d3ef.png" alt="Quadrant" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-4fb64ef625204eae8a79d3ef"><a href="https://apps.repebble.com/4fb64ef625204eae8a79d3ef">Quadrant</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/imdaddymc/pebble-pilot-chrono" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/imdad-junejo.html" title="More from this developer">Imdad Junejo</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-19</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">A clean white hybrid face for the Pebble Round 2. A fine X splits the dial into four quadrants under black stick hands and an orange seconds hand. - Top: current temperature and a weather icon…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/79764cfdac024d43883c4d7a" data-search-exclude><img src="../images/apps/79764cfdac024d43883c4d7a.png" alt="Quai 08 by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-79764cfdac024d43883c4d7a"><a href="https://apps.repebble.com/79764cfdac024d43883c4d7a">Quai 08 by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">The two panels show hours and minutes, with the day of the month above the split board. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
 </div>
 </div>
 <div class="app-card">

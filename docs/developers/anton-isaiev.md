@@ -13,7 +13,7 @@ hide:
 
 # Anton Isaiev
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/anton-isaiev_547ab7343fd3889309000171) · [GitHub (detores)](https://github.com/detores)
 

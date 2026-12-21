@@ -13,7 +13,7 @@ hide:
 
 # Skylar Sadlier
 
-*1 watchface and 2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 2 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/skylar-sadlier_5d01f46b419d5a0001a47cfb) · [GitHub (skylord123)](https://github.com/skylord123) · [Website (skylar.tech)](https://skylar.tech)
 
@@ -26,15 +26,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/skylar-sadlier_5d01
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="home assistant ws" data-released="2025-10-02" data-updated="2026-10-12">
+<div class="app-card" data-type="watchapp" data-title="home assistant ws" data-released="2025-10-02" data-updated="2026-12-18">
 <a class="app-shot" href="https://apps.repebble.com/68dea5734be9cb0009429595" data-search-exclude><img src="../images/apps/68dea5734be9cb0009429595.png" alt="Home Assistant WS" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-68dea5734be9cb0009429595"><a href="https://apps.repebble.com/68dea5734be9cb0009429595">Home Assistant WS</a> <span class="app-version" title="Latest version" data-search-exclude>v4.0</span></h2>
+<h2 class="app-name" id="app-68dea5734be9cb0009429595"><a href="https://apps.repebble.com/68dea5734be9cb0009429595">Home Assistant WS</a> <span class="app-version" title="Latest version" data-search-exclude>v5.0</span></h2>
 <a class="app-source" href="https://github.com/skylord123/pebble-home-assistant-ws" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/96" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2025-10-02</span> <span title="Latest release in the app store">Updated 2026-10-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2025-10-02</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Home Assistant control with real-time updates, voice commands, entity history, calendars, and support for a wide range of devices and helpers. Control your Home Assistant smart home directly from…</p>
+<p class="app-desc">Home Assistant control with real-time updates, voice commands with spoken replies, entity history, calendars, and support for a wide range of devices and helpers, plus a plugin that shares it all…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="forecal reloaded (weather forecast &amp; calendar)" data-released="2025-12-09" data-updated="2026-08-30">

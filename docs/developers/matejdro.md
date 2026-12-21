@@ -13,7 +13,7 @@ hide:
 
 # matejdro
 
-*4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*4 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/52b1ea273beaa0cecb00001f/1) · [Pebble App Store](https://apps.repebble.com/apps/dev/matejdro_52b1ea273beaa0cecb00001f) · [GitHub (matejdro)](https://github.com/matejdro)
 
@@ -26,13 +26,13 @@ Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/52b1ea273beaa0c
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="catapult" data-released="2025-12-27" data-updated="2026-12-04">
+<div class="app-card" data-type="watchapp" data-title="catapult" data-released="2025-12-27" data-updated="2026-12-18">
 <a class="app-shot" href="https://apps.rebble.io/en_US/application/69501540da1501000944b086" data-search-exclude><img src="../images/apps/69501540da1501000944b086.png" alt="Catapult" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69501540da1501000944b086"><a href="https://apps.rebble.io/en_US/application/69501540da1501000944b086">Catapult</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
+<h2 class="app-name" id="app-69501540da1501000944b086"><a href="https://apps.rebble.io/en_US/application/69501540da1501000944b086">Catapult</a> <span class="app-version" title="Latest version" data-search-exclude>v1.10</span></h2>
 <a class="app-source" href="https://github.com/matejdro/PebbleCatapult" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App · <a href="https://forum.rebble.io/t/310" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2025-12-27</span> <span title="Latest release in the app store">Updated 2026-12-04</span> <span>Rebble App Store</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2025-12-27</span> <span title="Latest release in the app store">Updated 2026-12-18</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
 <p class="app-desc">Launch Tasker tasks from your watch Android companion app is needed. It allows users to define a list of tasks that then show up on a watch and can be remotely activated. Tasks can also be put…</p>
 </div>

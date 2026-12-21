@@ -13,7 +13,7 @@ hide:
 
 # snrkl labs
 
-*2 watchfaces and 3 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 watchfaces and 3 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/snrkl-labs_4aece47c3cbfb14d594e6f1b) · [GitHub (snrkl-labs)](https://github.com/snrkl-labs)
 
@@ -26,24 +26,24 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/snrkl-labs_4aece47c
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="bigfirewatch dynamic" data-released="2026-11-24" data-updated="2026-12-14">
+<div class="app-card" data-type="watchface" data-title="bigfirewatch dynamic" data-released="2026-11-24" data-updated="2026-12-20">
 <a class="app-shot" href="https://apps.repebble.com/bebba97cf158462aa7db80f5" data-search-exclude><img src="../images/apps/bebba97cf158462aa7db80f5.png" alt="BigFireWatch Dynamic" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.07.00</span></h2>
+<h2 class="app-name" id="app-bebba97cf158462aa7db80f5"><a href="https://apps.repebble.com/bebba97cf158462aa7db80f5">BigFireWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.10.00</span></h2>
 <a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-24</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A fire-lookout tower in the mountains, drawn in pixel art, that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. The tower shows your watch status…</p>
 </div>
 </div>
-<div class="app-card" data-type="watchface" data-title="bigbeachwatch dynamic" data-released="2026-12-14" data-updated="2026-12-14">
+<div class="app-card" data-type="watchface" data-title="bigbeachwatch dynamic" data-released="2026-12-14" data-updated="2026-12-20">
 <a class="app-shot" href="https://apps.repebble.com/8648c48d3ba747b1a3441048" data-search-exclude><img src="../images/apps/8648c48d3ba747b1a3441048.gif" alt="BigBeachWatch Dynamic" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-8648c48d3ba747b1a3441048"><a href="https://apps.repebble.com/8648c48d3ba747b1a3441048">BigBeachWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.07.00</span></h2>
+<h2 class="app-name" id="app-8648c48d3ba747b1a3441048"><a href="https://apps.repebble.com/8648c48d3ba747b1a3441048">BigBeachWatch Dynamic</a> <span class="app-version" title="Latest version" data-search-exclude>v0.10.00</span></h2>
 <a class="app-source" href="https://github.com/snrkl-labs/FireWatchDynamic/" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">A tropical bay drawn in pixel art that follows your day: dawn, day, dusk and night, each in clear, partly cloudy, cloudy, rain and snow. (Stormy is done, but waiting for Pebble to add &quot;Stormy&quot; as…</p>
 </div>

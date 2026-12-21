@@ -13,7 +13,7 @@ hide:
 
 # Julien1138
 
-*1 watchface and 3 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 3 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/julien1138_9f1fd54dc8c8710b3d1187d7) · [GitHub (Julien1138)](https://github.com/Julien1138)
 
@@ -26,6 +26,17 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/julien1138_9f1fd54d
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="ai usage" data-released="2026-07-03" data-updated="2026-12-15">
+<a class="app-shot" href="https://apps.repebble.com/4b4d43bf086642d883b38d89" data-search-exclude><img src="../images/apps/4b4d43bf086642d883b38d89.png" alt="AI Usage" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-4b4d43bf086642d883b38d89"><a href="https://apps.repebble.com/4b4d43bf086642d883b38d89">AI Usage</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.1</span></h2>
+<a class="app-source" href="https://github.com/Julien1138/ai-usage" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-03</span> <span title="Latest release in the app store">Updated 2026-12-15</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Diplays Claude IA usage gauges</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="frigologie" data-released="2026-12-07" data-updated="2026-12-07">
 <a class="app-shot" href="https://apps.repebble.com/f0fc6457f7024114ad948555" data-search-exclude><img src="../images/apps/f0fc6457f7024114ad948555.png" alt="Frigologie" loading="lazy"></a>
 <div class="app-info">
@@ -46,17 +57,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/julien1138_9f1fd54d
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-29</span> <span title="Latest release in the app store">Updated 2026-10-29</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">See and control your Tado heating from your wrist. Tado shows the temperature and heating power of every room in your Tado home, and lets you control it from your watch. - Room list, room detail…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="ai usage" data-released="2026-07-03" data-updated="2026-08-15">
-<a class="app-shot" href="https://apps.repebble.com/4b4d43bf086642d883b38d89" data-search-exclude><img src="../images/apps/4b4d43bf086642d883b38d89.png" alt="AI Usage" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-4b4d43bf086642d883b38d89"><a href="https://apps.repebble.com/4b4d43bf086642d883b38d89">AI Usage</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
-<a class="app-source" href="https://github.com/Julien1138/ai-usage" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-07-03</span> <span title="Latest release in the app store">Updated 2026-08-15</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Diplays Claude IA usage gauges</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="dbz power level tracker" data-released="2026-04-14" data-updated="2026-05-08">

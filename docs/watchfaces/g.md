@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · **G** · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*73 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*75 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -496,6 +496,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/0d3518d0579d43ab98d40c25" data-search-exclude><img src="../images/apps/0d3518d0579d43ab98d40c25.png" alt="Goosétch" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-0d3518d0579d43ab98d40c25"><a href="https://apps.repebble.com/0d3518d0579d43ab98d40c25">Goosétch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/not-inept/pebble-labs" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/joy-quest.html" title="More from this developer">Joy Quest</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Your wrist looked like it could use some goose. So we put out some good grass and a few dandelions, and a pair of geese showed up. We&#x27;re not asking questions. They graze when they&#x27;re hungry and…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5531a1c65b5f5463d000007e" data-search-exclude><img src="../images/apps/5531a1c65b5f5463d000007e.png" alt="GPS Tester" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-5531a1c65b5f5463d000007e"><a href="https://apps.repebble.com/5531a1c65b5f5463d000007e">GPS Tester</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
@@ -515,6 +526,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2017-08-30</span> <span title="Latest release in the app store">Updated 2017-09-07</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Based on a design by /u/maqtanim on the Pebble subreddit. Grace is elegance simplified. Current temperature is also available via Yahoo!, OpenWeatherMap, Weather Underground, or Dark Sky. Master…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b2151292f0438000906d649" data-search-exclude><img src="../images/apps/6b2151292f0438000906d649.png" alt="Gradient" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b2151292f0438000906d649"><a href="https://apps.repebble.com/6b2151292f0438000906d649">Gradient</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/b123400/pebble-gradient" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/b123400.html" title="More from this developer">b123400</a> · <a href="https://forum.rebble.io/t/1622" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-15</span> <span title="Latest release in the app store">Updated 2026-12-15</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">What colour is it now? This watch face has no numbers and no hands. The whole screen is one colour, somewhere between a start colour at 00:00 and an end colour at 23:59. It moves a tiny bit every…</p>
 </div>
 </div>
 <div class="app-card">
@@ -718,10 +740,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/cf60ff6cf2fa45868e4e8a6f" data-search-exclude><img src="../images/apps/cf60ff6cf2fa45868e4e8a6f.gif" alt="Gridlock" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-cf60ff6cf2fa45868e4e8a6f"><a href="https://apps.repebble.com/cf60ff6cf2fa45868e4e8a6f">Gridlock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.10.0</span></h2>
+<h2 class="app-name" id="app-cf60ff6cf2fa45868e4e8a6f"><a href="https://apps.repebble.com/cf60ff6cf2fa45868e4e8a6f">Gridlock</a> <span class="app-version" title="Latest version" data-search-exclude>v1.11.0</span></h2>
 <a class="app-source" href="https://github.com/AKlitbo/pebble-watchfaces/tree/main/watchfaces/mosaic/gridlock" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/null-syntax.html" title="More from this developer">Null Syntax</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-28</span> <span title="Latest release in the app store">Updated 2026-11-25</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-28</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Gridlock is a customizable modular dashboard watchface for the Pebble Time 2, with calendar, weather, stocks, now playing, phone battery, heart rate, heart rate variability (HRV), steps, sleep…</p>
 </div>

@@ -13,19 +13,63 @@ hide:
 
 # Chris Williams
 
-*7 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*9 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
-Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-williams_242ba9815f97a7181f9b96b6) · [GitHub (supchris86)](https://github.com/supchris86) · [Website (clock.williamsfyi.com)](https://clock.williamsfyi.com)
+Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-williams_242ba9815f97a7181f9b96b6) · [GitHub (supchris86)](https://github.com/supchris86) · [Website (post.williamsfyi.com)](https://post.williamsfyi.com)
 
 </div>
 </div>
 
 <div class="dev-controls" data-search-exclude hidden>
-<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>7</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>7</span></button></div>
+<div class="dev-filter" role="group" aria-label="Show"><button type="button" data-filter="all" aria-pressed="true">All <span>9</span></button><button type="button" data-filter="watchface" aria-pressed="false" disabled>Watchfaces <span>0</span></button><button type="button" data-filter="watchapp" aria-pressed="false">Apps <span>9</span></button></div>
 <label class="dev-sort">Sort by <select><option value="updated">Recently updated</option><option value="released">Newest release</option><option value="title">A–Z</option></select></label>
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="breadcrumb" data-released="2026-12-18" data-updated="2026-12-18">
+<a class="app-shot" href="https://apps.repebble.com/1c434adf84dc4053a3e0c7d2" data-search-exclude><img src="../images/apps/1c434adf84dc4053a3e0c7d2.png" alt="Breadcrumb" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-1c434adf84dc4053a3e0c7d2"><a href="https://apps.repebble.com/1c434adf84dc4053a3e0c7d2">Breadcrumb</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/supchris86/breadcrumb" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Pocket-Sized Navigator: Adorable turn-by-turn directions and a tiny live map living right on your wrist. (Works best with CoMaps) • Zero Phone Baggage: Completely standalone—no companion app…</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="post" data-released="2026-12-16" data-updated="2026-12-17">
+<a class="app-shot" href="https://apps.repebble.com/d85428148b6444ac8a305de8" data-search-exclude><img src="../images/apps/d85428148b6444ac8a305de8.png" alt="Post" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-d85428148b6444ac8a305de8"><a href="https://apps.repebble.com/d85428148b6444ac8a305de8">Post</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/supchris86/mailflare/tree/main/pebble/post" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-16</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Hand-drawn JMAP Email client. Post Email 1.0.1 - Modular Google Workspace alternative, Open-source.</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="autumn" data-released="2026-12-09" data-updated="2026-12-17">
+<a class="app-shot" href="https://apps.repebble.com/8f960599a2d24b03b7d45060" data-search-exclude><img src="../images/apps/8f960599a2d24b03b7d45060.png" alt="Autumn" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-8f960599a2d24b03b7d45060"><a href="https://apps.repebble.com/8f960599a2d24b03b7d45060">Autumn</a> <span class="app-version" title="Latest version" data-search-exclude>v2.7.2</span></h2>
+<a class="app-source" href="https://github.com/supchris86/autumn" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Use your Pebble to lock/unlock your August door locks. The is the absolute fastest way to just get in the house!</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="earth" data-released="2026-12-07" data-updated="2026-12-16">
+<a class="app-shot" href="https://apps.repebble.com/268ce9c17f954be1bdb8f6ea" data-search-exclude><img src="../images/apps/268ce9c17f954be1bdb8f6ea.png" alt="Earth" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-268ce9c17f954be1bdb8f6ea"><a href="https://apps.repebble.com/268ce9c17f954be1bdb8f6ea">Earth</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.0</span></h2>
+<a class="app-source" href="https://github.com/supchris86/earth" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A sleep, recovery and strain dashboard powered by FitBit Air Overview: the first card, with Sleep, Readiness and Strain as rings, a one-line read on the day, and tiles for heart rate and steps…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="clock" data-released="2026-12-10" data-updated="2026-12-11">
 <a class="app-shot" href="https://apps.repebble.com/3d288c21f13a461d808b5553" data-search-exclude><img src="../images/apps/3d288c21f13a461d808b5553.png" alt="Clock" loading="lazy"></a>
 <div class="app-info">
@@ -79,28 +123,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/chris-williams_242b
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-10</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Pay turns your Pebble into a payment system. Keep up to 8 payment QR codes on your wrist with PebPay. Configure your Lightning, LNURL, Venmo, Cash App, or custom payment URLs once on your phone…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="earth" data-released="2026-12-07" data-updated="2026-12-09">
-<a class="app-shot" href="https://apps.repebble.com/268ce9c17f954be1bdb8f6ea" data-search-exclude><img src="../images/apps/268ce9c17f954be1bdb8f6ea.png" alt="Earth" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-268ce9c17f954be1bdb8f6ea"><a href="https://apps.repebble.com/268ce9c17f954be1bdb8f6ea">Earth</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.0</span></h2>
-<a class="app-source" href="https://github.com/supchris86/earth" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
-<p class="app-desc">A sleep, recovery and strain dashboard powered by FitBit Air Overview: the first card, with Sleep, Readiness and Strain as rings, a one-line read on the day, and tiles for heart rate and steps…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="autumn" data-released="2026-12-09" data-updated="2026-12-09">
-<a class="app-shot" href="https://apps.repebble.com/8f960599a2d24b03b7d45060" data-search-exclude><span class="app-noshot">No screenshot</span></a>
-<div class="app-info">
-<h2 class="app-name" id="app-8f960599a2d24b03b7d45060"><a href="https://apps.repebble.com/8f960599a2d24b03b7d45060">Autumn</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
-<a class="app-source" href="https://github.com/supchris86/autumn" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-09</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
-<p class="app-desc">Use your Pebble to lock/unlock your August door lock. (After downloading be sure to go to Settings for Autumn within the Pebble app and log into August.com).</p>
 </div>
 </div>
 </div>

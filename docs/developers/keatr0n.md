@@ -13,7 +13,7 @@ hide:
 
 # Keatr0n
 
-*1 watchface and 4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 4 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/keatr0n_2a36dcefb2ef947e811561d5) · [GitHub (Keatr0n)](https://github.com/Keatr0n)
 

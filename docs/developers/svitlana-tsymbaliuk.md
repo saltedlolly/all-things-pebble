@@ -13,7 +13,7 @@ hide:
 
 # Svitlana Tsymbaliuk
 
-*2 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*2 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/svitlana-tsymbaliuk_53d24c81071db34b34000097) · [GitHub (svitlanatsymbaliuk)](https://github.com/svitlanatsymbaliuk)
 

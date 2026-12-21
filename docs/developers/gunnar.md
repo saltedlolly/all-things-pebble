@@ -13,7 +13,7 @@ hide:
 
 # Gunnar
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/gunnar_4215160ee4b3148303812e72) · [GitHub (gymnae)](https://github.com/gymnae)
 
@@ -21,15 +21,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/gunnar_4215160ee4b3
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="wristrix" data-released="2026-12-14" data-updated="2026-12-14">
+<div class="app-card" data-type="watchapp" data-title="wristrix" data-released="2026-12-14" data-updated="2026-12-17">
 <a class="app-shot" href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558" data-search-exclude><img src="../images/apps/4ae79cecf1f54e4fb0d83558.png" alt="Wristrix" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-4ae79cecf1f54e4fb0d83558"><a href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558">Wristrix</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.1</span></h2>
+<h2 class="app-name" id="app-4ae79cecf1f54e4fb0d83558"><a href="https://apps.repebble.com/4ae79cecf1f54e4fb0d83558">Wristrix</a> <span class="app-version" title="Latest version" data-search-exclude>v0.7.0</span></h2>
 <a class="app-source" href="https://github.com/gymnae/wristrix/" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-14</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
-<p class="app-desc">Matrix chats on your wrist, ready to answer. Hold one button and speak: your reply is sent. Or pick a quick reply, or react with an emoji. • Whole conversations, encrypted ones too • Photos, with…</p>
+<p class="app-desc">Matrix chats on your wrist, ready to answer. More than notifications, a real client. Hold one button and speak: your reply is sent. Or pick a quick reply, or react with an emoji. • Whole…</p>
 </div>
 </div>
 </div>

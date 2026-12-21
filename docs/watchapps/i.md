@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · **I** · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*36 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*37 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -229,6 +229,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-06-30</span> <span title="Latest release in the app store">Updated 2015-06-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Insteon control Not functioning for everyone, and I haven&#x27;t been able to find the source of the issue. Only reason it&#x27;s up is because the users who it *was* functioning for requested I leave it…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/645d5f5b1edb4599bb679da3" data-search-exclude><img src="../images/apps/645d5f5b1edb4599bb679da3.png" alt="InterPebble" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-645d5f5b1edb4599bb679da3"><a href="https://apps.repebble.com/645d5f5b1edb4599bb679da3">InterPebble</a> <span class="app-version" title="Latest version" data-search-exclude>v0.0.3</span></h2>
+<a class="app-source" href="https://github.com/boltgolt/interpebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/boltgolt.html" title="More from this developer">boltgolt</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-15</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
+<p class="app-desc">Your Interrail trip on your wrist, imported straight from the Rail Planner app with added live train data. FEATURES - Every train with departure and arrival times, and often platforms and the…</p>
 </div>
 </div>
 <div class="app-card">

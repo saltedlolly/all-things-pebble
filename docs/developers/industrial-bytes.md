@@ -13,7 +13,7 @@ hide:
 
 # Industrial Bytes
 
-*3 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*3 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/industrial-bytes_bc86b00b933f3ca278718653) · [GitHub (jmsunseri)](https://github.com/jmsunseri)
 
@@ -26,13 +26,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/industrial-bytes_bc
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchapp" data-title="tiny agent" data-released="2026-11-28" data-updated="2026-12-11">
+<div class="app-card" data-type="watchapp" data-title="tiny agent" data-released="2026-11-28" data-updated="2026-12-19">
 <a class="app-shot" href="https://apps.repebble.com/567d260de84f4a4298c6a368" data-search-exclude><img src="../images/apps/567d260de84f4a4298c6a368.png" alt="Tiny Agent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-567d260de84f4a4298c6a368"><a href="https://apps.repebble.com/567d260de84f4a4298c6a368">Tiny Agent</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.1</span></h2>
+<h2 class="app-name" id="app-567d260de84f4a4298c6a368"><a href="https://apps.repebble.com/567d260de84f4a4298c6a368">Tiny Agent</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.2</span></h2>
 <a class="app-source" href="https://github.com/jmsunseri/tiny-agent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Features - Conversation is the whole UI: no home screen, no menus. - Right-hand accent bar with a microphone. Select starts dictation, up/down scrolls, back exits. - Messaging: send texts/chats…</p>
 </div>

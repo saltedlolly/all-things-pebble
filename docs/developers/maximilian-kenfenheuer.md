@@ -13,7 +13,7 @@ hide:
 
 # Maximilian Kenfenheuer
 
-*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/maximilian-kenfenheuer_52d364c2868f3f81555e2c22) · [GitHub (mKenfenheuer)](https://github.com/mKenfenheuer)
 

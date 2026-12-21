@@ -13,7 +13,7 @@ hide:
 
 # Raffael
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/raffael_dd98aadf2f468d3d60d4a0a0) · [GitHub (joyofdata)](https://github.com/joyofdata)
 

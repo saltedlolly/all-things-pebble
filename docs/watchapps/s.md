@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · **S** · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*170 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*173 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -163,6 +163,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2014-12-08</span> <span title="Latest release in the app store">Updated 2015-06-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">This app assists you to monitor up to three SCBA teams on a fire scene. Supports 9l, 6l, 6.8l, 2x6.8l, 2x4l and 2x6l SCBA bottles. You can choose the default breathing rate, specifiy the bottle…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/2deda7bc503a4cea914c7092" data-search-exclude><img src="../images/apps/2deda7bc503a4cea914c7092.png" alt="Scorecard for UDisc" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-2deda7bc503a4cea914c7092"><a href="https://apps.repebble.com/2deda7bc503a4cea914c7092">Scorecard for UDisc</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.4</span></h2>
+<a class="app-source" href="https://github.com/tedcook94/pebble-patches" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/ted-cook.html" title="More from this developer">Ted Cook</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-17</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Keep score for your UDisc disc golf rounds from your wrist. Start a round in UDisc and this app opens on your Pebble with the current hole, par and distance, and everyone on your card. Scores sync…</p>
 </div>
 </div>
 <div class="app-card">
@@ -482,6 +493,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-04-22</span> <span title="Latest release in the app store">Updated 2014-05-10</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Control SickBeard from your Pebble! Features: - Configurable to your liking - View Shows in SickBeard (With Status) - View Upcoming/Future Shows (With Time, Day, Date) - View History (Downloaded…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/18998a43c5a845b4afab9f9b" data-search-exclude><img src="../images/apps/18998a43c5a845b4afab9f9b.png" alt="Sigenwatch" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-18998a43c5a845b4afab9f9b"><a href="https://apps.repebble.com/18998a43c5a845b4afab9f9b">Sigenwatch</a> <span class="app-version" title="Latest version" data-search-exclude>v0.8.0</span></h2>
+<a class="app-source" href="https://github.com/diarmaidlindsay/sigenwatch" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/diarmaid-lindsay.html" title="More from this developer">Diarmaid Lindsay</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-12-14</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Unofficial Sigen Cloud dashboard and energy statistics for Pebble Time 2: live solar, home, grid, battery, EV charger and daily/monthly history.</p>
 </div>
 </div>
 <div class="app-card">
@@ -903,12 +925,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/69840d77623fe200090616d3" data-search-exclude><img src="../images/apps/69840d77623fe200090616d3.gif" alt="Smooth Counter" loading="lazy"></a>
+<a class="app-shot" href="https://apps.rebble.io/en_US/application/69840d77623fe200090616d3" data-search-exclude><img src="../images/apps/69840d77623fe200090616d3.png" alt="Smooth Counter" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69840d77623fe200090616d3"><a href="https://apps.repebble.com/69840d77623fe200090616d3">Smooth Counter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2</span></h2>
+<h2 class="app-name" id="app-69840d77623fe200090616d3"><a href="https://apps.rebble.io/en_US/application/69840d77623fe200090616d3">Smooth Counter</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2</span></h2>
 <a class="app-source" href="https://github.com/FlynnD273/smooth-counter" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/flynn-duniho.html" title="More from this developer">Flynn Duniho</a> · <a href="https://forum.rebble.io/t/614" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-02-05</span> <span title="Latest release in the app store">Updated 2026-03-03</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-02-05</span> <span title="Latest release in the app store">Updated 2026-03-03</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A simple counter app with nice animations that lets you highlight every N numbers.</p>
 </div>
@@ -1142,6 +1164,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-26</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">Space Trader is a menu-driven trading game. Buy low and sell high across 8 star systems and finish 100 days with the highest net worth you can. Trade 8 goods with drifting prices, upgrade through…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/f15fe9308a454a4488462279" data-search-exclude><img src="../images/apps/f15fe9308a454a4488462279.png" alt="Space Trader powered by Carpel" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-f15fe9308a454a4488462279"><a href="https://apps.repebble.com/f15fe9308a454a4488462279">Space Trader powered by Carpel</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.0</span></h2>
+<a class="app-source" href="https://github.com/idumych/carpal" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/ian-dumych.html" title="More from this developer">Ian Dumych</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2026-12-21</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Space Trader on your wrist. Carpal runs Palm OS (68k) apps on the Pebble Round 2, and this first build carries Pieter Spronck&#x27;s original, unmodified Space Trader 1.2.2. Drag your finger across the…</p>
 </div>
 </div>
 <div class="app-card">

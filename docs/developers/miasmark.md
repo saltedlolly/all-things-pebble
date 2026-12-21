@@ -13,7 +13,7 @@ hide:
 
 # Miasmark
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/miasmark_bf78a2b057d7705e2ba06d37) · [GitHub (Miasmark)](https://github.com/Miasmark)
 

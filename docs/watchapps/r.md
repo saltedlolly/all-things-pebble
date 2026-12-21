@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · **R** · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*85 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*88 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -89,6 +89,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/e3f1c265e70045559ae6d2d5" data-search-exclude><img src="../images/apps/e3f1c265e70045559ae6d2d5.gif" alt="Rainwatch" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-e3f1c265e70045559ae6d2d5"><a href="https://apps.repebble.com/e3f1c265e70045559ae6d2d5">Rainwatch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<a class="app-source" href="https://github.com/Portavion/pebble-rainwatch" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/portavion.html" title="More from this developer">Portavion</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-21</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">Rainwatch is a fast, glanceable ±1-hour rain radar and nowcast app built for Pebble Time 2 (Emery). See the last hour of rainfall and the next hour of forecast across 9 color-coded 15-minute…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/9b20c579b0344422ab8ea24e" data-search-exclude><img src="../images/apps/9b20c579b0344422ab8ea24e.png" alt="Raise to Wake" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-9b20c579b0344422ab8ea24e"><a href="https://apps.repebble.com/9b20c579b0344422ab8ea24e">Raise to Wake</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.0</span></h2>
@@ -141,6 +152,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2016-03-28</span> <span title="Latest release in the app store">Updated 2016-04-01</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Control Vu+ Solo satelite receiver and Raspberry Pi Internetradio. See Github for more information (link to source code) Satellitenreceiver Vu+Solo und Internetradio steuern. Weitere Informationen…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/fb5cb9616fa147e38239bf9f" data-search-exclude><img src="../images/apps/fb5cb9616fa147e38239bf9f.png" alt="Ravebble" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-fb5cb9616fa147e38239bf9f"><a href="https://apps.repebble.com/fb5cb9616fa147e38239bf9f">Ravebble</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/spydon/ravebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/lukas-klingsbo.html" title="More from this developer">Lukas Klingsbo</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Shows pretty visualizations, maybe turn this on while dancing at a rave?</p>
 </div>
 </div>
 <div class="app-card">
@@ -737,6 +759,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/6b1d3c66460715000af3ad7e" data-search-exclude><img src="../images/apps/6b1d3c66460715000af3ad7e.png" alt="Round Timer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-6b1d3c66460715000af3ad7e"><a href="https://apps.repebble.com/6b1d3c66460715000af3ad7e">Round Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.0</span></h2>
+<a class="app-source" href="https://github.com/rmtsrc/pebble-round-timer" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/rmt-src.html" title="More from this developer">rmt/src</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-12</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">A multi-timer app for the Pebble Round 2 built around its touch screen. Timers are started from a circular digit dial instead of the Up and Down buttons, and the main screen keeps a list of every…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/68a759a7652aec0009f26c41" data-search-exclude><img src="../images/apps/68a759a7652aec0009f26c41.png" alt="Rozkład jazdy pociągów Polish Trains" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-68a759a7652aec0009f26c41"><a href="https://apps.repebble.com/68a759a7652aec0009f26c41">Rozkład jazdy pociągów Polish Trains</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
@@ -882,10 +915,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/df51d55d06774252bd995f65" data-search-exclude><img src="../images/apps/df51d55d06774252bd995f65.png" alt="RunLog" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-df51d55d06774252bd995f65"><a href="https://apps.repebble.com/df51d55d06774252bd995f65">RunLog</a> <span class="app-version" title="Latest version" data-search-exclude>v4.2.0</span></h2>
+<h2 class="app-name" id="app-df51d55d06774252bd995f65"><a href="https://apps.repebble.com/df51d55d06774252bd995f65">RunLog</a> <span class="app-version" title="Latest version" data-search-exclude>v4.3.0</span></h2>
 <a class="app-source" href="https://codeberg.org/beppi/pebble-runlog" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/beppi.html" title="More from this developer">beppi</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-02</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Record runs, walks, bike rides and hikes on Pebble Time 2 using your phone&#x27;s GPS. See distance, pace or cycling speed, ascent and heart rate on your wrist. Review routes and splits in the Pebble…</p>
 </div>

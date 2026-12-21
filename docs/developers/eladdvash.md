@@ -13,7 +13,7 @@ hide:
 
 # EladDvash
 
-*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eladdvash_68f79f1ed3c6e4000885b87b) · [GitHub (EladDv)](https://github.com/EladDv)
 
@@ -26,15 +26,15 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/eladdvash_68f79f1ed
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="modernanalogwatch" data-released="2026-07-15" data-updated="2026-07-17">
+<div class="app-card" data-type="watchface" data-title="modernanalogwatch" data-released="2026-07-15" data-updated="2026-12-21">
 <a class="app-shot" href="https://apps.repebble.com/6a57546ab6d159000924963b" data-search-exclude><img src="../images/apps/6a57546ab6d159000924963b.png" alt="ModernAnalogWatch" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6a57546ab6d159000924963b"><a href="https://apps.repebble.com/6a57546ab6d159000924963b">ModernAnalogWatch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.3</span></h2>
+<h2 class="app-name" id="app-6a57546ab6d159000924963b"><a href="https://apps.repebble.com/6a57546ab6d159000924963b">ModernAnalogWatch</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
 <a class="app-source" href="https://github.com/EladDv/ModernAnalog" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface · <a href="https://forum.rebble.io/t/1158" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-07-15</span> <span title="Latest release in the app store">Updated 2026-07-17</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Modern Analog is a configurable hybrid digital watchface for Pebble Time 2. It keeps the visual rhythm of a classic clock face without using hands: the current hour is highlighted in white, while…</p>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-07-15</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Modern Analog is a configurable hybrid digital watchface for Pebble Time 2 and Pebble Round 2. It keeps the visual rhythm of a classic clock face without using hands: the current hour is…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="buspebbil" data-released="2026-06-29" data-updated="2026-07-15">

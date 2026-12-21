@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · **R** · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*112 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*114 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -795,12 +795,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/a7797bb326db4106bbff51fb" data-search-exclude><img src="../images/apps/a7797bb326db4106bbff51fb.png" alt="Rolex: Relax" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-a7797bb326db4106bbff51fb"><a href="https://apps.repebble.com/a7797bb326db4106bbff51fb">Rolex: Relax</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<h2 class="app-name" id="app-a7797bb326db4106bbff51fb"><a href="https://apps.repebble.com/a7797bb326db4106bbff51fb">Rolex: Relax</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.1</span></h2>
 <a class="app-source" href="https://github.com/ctrl-githero/Pebble-watchface-rolex-relax" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/caliperman.html" title="More from this developer">Caliperman</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Rolex: Relax — a Rolex-style parody watchface for Pebble. The crown on this dial broke off and floated away, and honestly, it looks better that way. Analog Datejust-style dial, white dial, baton…</p>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-30</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Rolex: Relax — a Rolex-style parody watchface for Pebble Time 2 and Pebble Round 2 only. The crown on this dial broke off and floated away, and honestly, it looks better that way. Analog…</p>
 </div>
 </div>
 <div class="app-card">
@@ -980,6 +980,28 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/9ba02e44625c45b98ac75cb3" data-search-exclude><img src="../images/apps/9ba02e44625c45b98ac75cb3.gif" alt="Round Seven – Retro Digital" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-9ba02e44625c45b98ac75cb3"><a href="https://apps.repebble.com/9ba02e44625c45b98ac75cb3">Round Seven – Retro Digital</a> <span class="app-version" title="Latest version" data-search-exclude>v1.12.0</span></h2>
+<a class="app-source" href="https://github.com/nmunen/round-seven" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/nmunen.html" title="More from this developer">nmunen</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-18</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Round Seven is a retro digital watchface for Pebble Round 2. Pair large seven-segment digits with your own logo, a short label or a clean dial. Try it before you install See your local time…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/ed0ca32f646b4618af65b468" data-search-exclude><img src="../images/apps/ed0ca32f646b4618af65b468.png" alt="Round Timeline" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ed0ca32f646b4618af65b468"><a href="https://apps.repebble.com/ed0ca32f646b4618af65b468">Round Timeline</a> <span class="app-version" title="Latest version" data-search-exclude>v1.4.1</span></h2>
+<a class="app-source" href="https://github.com/joshspicer/pebble-round-timeline" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/josh-spicer.html" title="More from this developer">Josh Spicer</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-19</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Your next 12 hours, around the edge of the dial. Built for Pebble Round 2. The hour hand points at now, and the ring runs from there round to the same place 12 hours on: - The sky, outside…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/273afcf8d8fe48629f136b43" data-search-exclude><img src="../images/apps/273afcf8d8fe48629f136b43.png" alt="round-nightscout" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-273afcf8d8fe48629f136b43"><a href="https://apps.repebble.com/273afcf8d8fe48629f136b43">round-nightscout</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
@@ -1147,10 +1169,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bba7d202634a4bb2bab52b85" data-search-exclude><img src="../images/apps/bba7d202634a4bb2bab52b85.png" alt="RUNNER // MONITOR" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bba7d202634a4bb2bab52b85"><a href="https://apps.repebble.com/bba7d202634a4bb2bab52b85">RUNNER // MONITOR</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.5</span></h2>
+<h2 class="app-name" id="app-bba7d202634a4bb2bab52b85"><a href="https://apps.repebble.com/bba7d202634a4bb2bab52b85">RUNNER // MONITOR</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0</span></h2>
 <a class="app-source" href="https://github.com/InsanityOnABun/RunnerMonitor" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/rosaaen-dev.html" title="More from this developer">Rosaaen.DEV</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-26</span> <span title="Latest release in the app store">Updated 2026-08-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-26</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Based on the UI and design style of the 2026 Bungie game, Marathon. Follows system 12h/24h option, and indicates bluetooth disconnection, quiet mode, and charging status. Color is as close to…</p>
 </div>
@@ -1169,12 +1191,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/620f8b6abe64458caa59fdef" data-search-exclude><img src="../images/apps/620f8b6abe64458caa59fdef.gif" alt="Runtime" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-620f8b6abe64458caa59fdef"><a href="https://apps.repebble.com/620f8b6abe64458caa59fdef">Runtime</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.1</span></h2>
+<h2 class="app-name" id="app-620f8b6abe64458caa59fdef"><a href="https://apps.repebble.com/620f8b6abe64458caa59fdef">Runtime</a> <span class="app-version" title="Latest version" data-search-exclude>v3.0.0</span></h2>
 <a class="app-source" href="https://github.com/AKlitbo/pebble-watchfaces/tree/main/watchfaces/runtime" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/null-syntax.html" title="More from this developer">Null Syntax</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-26</span> <span title="Latest release in the app store">Updated 2026-11-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-06-26</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">Runtime is a retro computing watchface for the Pebble Time 2 that puts the time on six old and new desktops, from a VS Code editor to a DOS prompt. Pick one in settings and the whole face redraws…</p>
+<p class="app-desc">Runtime puts the time on an old or new computer screen on your Pebble Time 2, from a VS Code editor to a DOS prompt. Choose from six desktops, each in several looks, and fill four slots with over…</p>
 </div>
 </div>
 <div class="app-card">

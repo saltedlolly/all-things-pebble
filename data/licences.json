@@ -1451,6 +1451,11 @@
   "exists": true,
   "checked": "2026-10-06"
  },
+ "https://github.com/882352340891237/last-light": {
+  "licence": "GPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/8a22a/ArtDeco": {
   "licence": null,
   "exists": true,
@@ -2241,6 +2246,11 @@
   "exists": true,
   "checked": "2026-10-12"
  },
+ "https://github.com/CATEIN/noname-watchface": {
+  "licence": "Other",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/CATEIN/one-and-only-time-2": {
   "licence": "Other",
   "exists": true,
@@ -2746,6 +2756,11 @@
   "exists": true,
   "checked": "2026-10-06"
  },
+ "https://github.com/DesertDwarf/PillPulse": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/DestroyCom/StroyCommute": {
   "licence": "GPL-3.0",
   "exists": true,
@@ -3224,6 +3239,11 @@
   "licence": "Apache-2.0",
   "exists": true,
   "checked": "2026-10-06"
+ },
+ "https://github.com/Granitosaurus/celebratetoday-pebble": {
+  "licence": "AGPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/GreenHex/Pebble.Anery": {
   "licence": "MIT",
@@ -4824,6 +4844,11 @@
   "exists": false,
   "checked": "2026-10-06"
  },
+ "https://github.com/NicolasDaLuzDuque/pantry-for-pebble": {
+  "licence": "GPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/NicolasDaLuzDuque/shield-remote-pebble": {
   "licence": "GPL-3.0",
   "exists": true,
@@ -4843,6 +4868,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-06"
+ },
+ "https://github.com/Norulab/pebble-collection": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/Norulab/pebble-papier": {
   "licence": "MIT",
@@ -5093,6 +5123,11 @@
   "exists": true,
   "checked": "2026-10-06"
  },
+ "https://github.com/Portavion/pebble-rainwatch": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/ProggroP/91StepsHeart": {
   "licence": "Other",
   "exists": true,
@@ -5342,6 +5377,16 @@
   "licence": "Apache-2.0",
   "exists": true,
   "checked": "2026-10-06"
+ },
+ "https://github.com/RevMikeG/Almanac": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
+ "https://github.com/Revise0592/watchraid": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/RichardGG/DayWidget2": {
   "licence": null,
@@ -5817,6 +5862,11 @@
   "licence": "MIT",
   "exists": true,
   "checked": "2026-11-23"
+ },
+ "https://github.com/Sitwon/pebble-turn-timer": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/Skipstone/Skipstone": {
   "licence": "MIT",
@@ -6503,6 +6553,11 @@
   "exists": true,
   "checked": "2026-10-19"
  },
+ "https://github.com/TranquilMarmot/bussin": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/Traumlewis/Driving-license-planner-for-Pebble": {
   "licence": "MIT",
   "exists": true,
@@ -6757,6 +6812,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-06"
+ },
+ "https://github.com/Workbench-Classics/orange-kid-redux": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/Wowfunhappy/Pebble-RSS-Reader": {
   "licence": "GPL-3.0",
@@ -7633,6 +7693,16 @@
   "exists": true,
   "checked": "2026-11-30"
  },
+ "https://github.com/anna-filou/pebble-carbon-weather": {
+  "licence": "GPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
+ "https://github.com/anna-filou/pebble-notes": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/ansonl/next-meal-pebble": {
   "licence": null,
   "exists": true,
@@ -8181,6 +8251,11 @@
   "exists": true,
   "checked": "2026-10-06"
  },
+ "https://github.com/b123400/pebble-gradient": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/b123400/pebble-gravity": {
   "licence": "GPL-3.0",
   "exists": true,
@@ -8190,6 +8265,16 @@
   "licence": "GPL-3.0",
   "exists": true,
   "checked": "2026-10-06"
+ },
+ "https://github.com/b123400/pebble-tide": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
+ },
+ "https://github.com/b123400/pebble-world-clock": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/b123400/sam": {
   "licence": "GPL-3.0",
@@ -8604,6 +8689,11 @@
   "licence": "MIT",
   "exists": true,
   "checked": "2026-10-06"
+ },
+ "https://github.com/boltgolt/interpebble": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/booski/fuzzyFace": {
   "licence": null,
@@ -9325,6 +9415,11 @@
   "exists": false,
   "checked": "2026-12-07"
  },
+ "https://github.com/chrisdiana/pebbletosh": {
+  "licence": "AGPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/chriseilander/TetoAnalogBaguette": {
   "licence": null,
   "exists": false,
@@ -9845,6 +9940,11 @@
   "exists": true,
   "checked": "2026-10-12"
  },
+ "https://github.com/cruble/find-my-pebble": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/csaldias/pebble-chilesismos": {
   "licence": null,
   "exists": true,
@@ -9879,6 +9979,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-11-30"
+ },
+ "https://github.com/ctrl-githero/honda-speedometer": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/ctrl-githero/pebble-brainrot-brake": {
   "licence": null,
@@ -10434,6 +10539,11 @@
   "licence": "MIT",
   "exists": true,
   "checked": "2026-10-12"
+ },
+ "https://github.com/diarmaidlindsay/sigenwatch": {
+  "licence": "Other",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/diced-k/hirake-goma": {
   "licence": "MIT",
@@ -11040,6 +11150,11 @@
   "exists": true,
   "checked": "2026-10-12"
  },
+ "https://github.com/edv-bartl/wrist01": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/edward88/pebbletime-fuzzy": {
   "licence": "MIT",
   "exists": true,
@@ -11535,6 +11650,11 @@
   "exists": true,
   "checked": "2026-10-12"
  },
+ "https://github.com/famichu/PebbleArc": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/fcbsd/Pebble": {
   "licence": "ISC",
   "exists": true,
@@ -11653,6 +11773,11 @@
  "https://github.com/flipcards": {
   "licence": "unsupported",
   "checked": "2026-10-12"
+ },
+ "https://github.com/flipsticks/pebble-toolbox-carousel": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/flocsy/HebrewFuzzyPlus": {
   "licence": null,
@@ -12299,6 +12424,11 @@
   "exists": true,
   "checked": "2026-10-12"
  },
+ "https://github.com/gromanjakub/mapy-pebble": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/groyoh/easter_egg": {
   "licence": null,
   "exists": true,
@@ -12668,6 +12798,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-12"
+ },
+ "https://github.com/idumych/carpal": {
+  "licence": "GPL-2.0",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/iginoc/igi-assistant": {
   "licence": null,
@@ -13712,6 +13847,16 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-19"
+ },
+ "https://github.com/joshspicer/pebble-round-pilot-gmt": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
+ },
+ "https://github.com/joshspicer/pebble-round-timeline": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/joyofdata/pebble-slide-puzzle": {
   "licence": "GPL-3.0",
@@ -16737,6 +16882,11 @@
   "exists": true,
   "checked": "2026-10-19"
  },
+ "https://github.com/nmunen/round-seven": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/noah95/DigitalLive": {
   "licence": "GPL-2.0",
   "exists": true,
@@ -16797,6 +16947,11 @@
   "exists": true,
   "checked": "2026-10-19"
  },
+ "https://github.com/not-inept/pebble-labs": {
+  "licence": null,
+  "exists": false,
+  "checked": "2026-12-21"
+ },
  "https://github.com/not-phoeniix/dots": {
   "licence": "MIT",
   "exists": true,
@@ -16851,6 +17006,11 @@
   "licence": "MIT",
   "exists": true,
   "checked": "2026-12-14"
+ },
+ "https://github.com/novatorem/SkyRing": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/noxytrux/Gyro-Maze": {
   "licence": "MIT",
@@ -17546,6 +17706,11 @@
   "exists": true,
   "checked": "2026-10-19"
  },
+ "https://github.com/phamson02/pebble-dots": {
+  "licence": "AGPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/phardy/DualTZ": {
   "licence": "Other",
   "exists": true,
@@ -17600,6 +17765,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-19"
+ },
+ "https://github.com/pikaring/cyberpunk-zodiac-watch": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/pikaring/ubiquitous-space-broccoli": {
   "licence": null,
@@ -18496,6 +18666,16 @@
   "exists": false,
   "checked": "2026-10-26"
  },
+ "https://github.com/rmtsrc/pebble-round-timer": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
+ "https://github.com/rmtsrc/pebble-sports-watch-gt": {
+  "licence": "Other",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/robbederks/eight-pebbles": {
   "licence": "MIT",
   "exists": true,
@@ -18550,6 +18730,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-26"
+ },
+ "https://github.com/robotfishe/pebble-arcdot": {
+  "licence": "Other",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/rockjob/PebbleSunrise-set": {
   "licence": null,
@@ -19509,6 +19694,11 @@
   "exists": true,
   "checked": "2026-10-26"
  },
+ "https://github.com/spydon/ravebble": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/srabuini/btc-simple": {
   "licence": "MIT",
   "exists": true,
@@ -19819,6 +20009,11 @@
   "exists": false,
   "checked": "2026-12-14"
  },
+ "https://github.com/supchris86/breadcrumb": {
+  "licence": "Other",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/supchris86/earth": {
   "licence": null,
   "exists": false,
@@ -19828,6 +20023,11 @@
   "licence": null,
   "exists": false,
   "checked": "2026-12-14"
+ },
+ "https://github.com/supchris86/mailflare/tree/main/pebble/post": {
+  "licence": null,
+  "exists": false,
+  "checked": "2026-12-21"
  },
  "https://github.com/supchris86/mailflare/tree/main/pebble/tasks-notes": {
   "licence": null,
@@ -19938,6 +20138,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-26"
+ },
+ "https://github.com/syzygyhack/voxnote": {
+  "licence": "MIT",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/szendo/pebble--fuzzy-time": {
   "licence": null,
@@ -20098,6 +20303,11 @@
   "licence": "MIT",
   "exists": true,
   "checked": "2026-10-26"
+ },
+ "https://github.com/tedcook94/pebble-patches": {
+  "licence": "GPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/teddyfrozevelt/robostangs-team-548": {
   "licence": null,
@@ -20464,6 +20674,11 @@
   "exists": true,
   "checked": "2026-10-26"
  },
+ "https://github.com/timwienk/pebble-daybreak": {
+  "licence": "Other",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/tinnvec/tinntime": {
   "licence": null,
   "exists": false,
@@ -20688,6 +20903,10 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-26"
+ },
+ "https://github.com/tskisd": {
+  "licence": "unsupported",
+  "checked": "2026-12-21"
  },
  "https://github.com/tstein4/random-pebble": {
   "licence": "MIT",
@@ -20994,6 +21213,11 @@
   "exists": true,
   "checked": "2026-10-26"
  },
+ "https://github.com/vhladiienko/pebble-image-faces": {
+  "licence": "Other",
+  "exists": true,
+  "checked": "2026-12-21"
+ },
  "https://github.com/vhoen/pebble-boxing-timer": {
   "licence": null,
   "exists": true,
@@ -21213,6 +21437,11 @@
   "licence": null,
   "exists": true,
   "checked": "2026-10-26"
+ },
+ "https://github.com/warpr/tiid": {
+  "licence": "AGPL-3.0",
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://github.com/watollop/qr-viewer": {
   "licence": null,
@@ -22098,6 +22327,11 @@
   "licence": "gpl-3.0",
   "exists": true,
   "checked": "2026-11-02"
+ },
+ "https://gitlab.com/eigenbau-dev/pebble-squared": {
+  "licence": null,
+  "exists": true,
+  "checked": "2026-12-21"
  },
  "https://gitlab.com/freecrtstream/music-plus": {
   "licence": null,

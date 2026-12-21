@@ -13,7 +13,7 @@ hide:
 
 # Fullmono
 
-*3 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/fullmono_f337572cef4e9221cecbab5c) · [GitHub (coredevices)](https://github.com/coredevices) · [GitHub (Fullmono)](https://github.com/Fullmono)
 

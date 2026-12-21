@@ -13,7 +13,7 @@ hide:
 
 # DangerBlack
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/dangerblack_1136a16c6801902ec13640e9) · [GitHub (DangerBlack)](https://github.com/DangerBlack)
 

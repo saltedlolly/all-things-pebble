@@ -13,7 +13,7 @@ hide:
 
 # MinMin
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/minmin_481294e1c9b5f79ad03f9cd3) · [GitHub (minmin9911)](https://github.com/minmin9911)
 

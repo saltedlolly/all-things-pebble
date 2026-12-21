@@ -13,7 +13,7 @@ hide:
 
 # ricky xu
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/ricky-xu_1d1bcac966dbb82f7b8e181d) · [GitHub (rickyxu83)](https://github.com/rickyxu83)
 

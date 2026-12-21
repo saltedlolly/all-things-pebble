@@ -13,7 +13,7 @@ hide:
 
 # Rosaaen.DEV
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/rosaaen-dev_483499bd55b325bb5eb807ec) · [GitHub (InsanityOnABun)](https://github.com/InsanityOnABun)
 
@@ -21,13 +21,13 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/rosaaen-dev_483499b
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
-<div class="app-card" data-type="watchface" data-title="runner // monitor" data-released="2026-07-26" data-updated="2026-08-23">
+<div class="app-card" data-type="watchface" data-title="runner // monitor" data-released="2026-07-26" data-updated="2026-12-16">
 <a class="app-shot" href="https://apps.repebble.com/bba7d202634a4bb2bab52b85" data-search-exclude><img src="../images/apps/bba7d202634a4bb2bab52b85.png" alt="RUNNER // MONITOR" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bba7d202634a4bb2bab52b85"><a href="https://apps.repebble.com/bba7d202634a4bb2bab52b85">RUNNER // MONITOR</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.5</span></h2>
+<h2 class="app-name" id="app-bba7d202634a4bb2bab52b85"><a href="https://apps.repebble.com/bba7d202634a4bb2bab52b85">RUNNER // MONITOR</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0</span></h2>
 <a class="app-source" href="https://github.com/InsanityOnABun/RunnerMonitor" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">Watchface</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-26</span> <span title="Latest release in the app store">Updated 2026-08-23</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-07-26</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Based on the UI and design style of the 2026 Bungie game, Marathon. Follows system 12h/24h option, and indicates bluetooth disconnection, quiet mode, and charging status. Color is as close to…</p>
 </div>

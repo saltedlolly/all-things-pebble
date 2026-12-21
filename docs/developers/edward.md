@@ -13,7 +13,7 @@ hide:
 
 # Edward
 
-*3 watchfaces and 5 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*3 watchfaces and 5 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/edward_c476f03f63cabb0964fbce2e) · [GitHub (ewijaya)](https://github.com/ewijaya)
 

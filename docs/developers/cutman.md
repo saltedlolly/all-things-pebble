@@ -13,7 +13,7 @@ hide:
 
 # Cutman
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/cutman_563444ce716fdbf9c4000043) · [GitHub (cutman2002)](https://github.com/cutman2002)
 

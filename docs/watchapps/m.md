@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · **M** · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*109 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*110 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -141,6 +141,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">EUPL-1.2</span> <span title="First published in the app store">Released 2026-09-07</span> <span title="Latest release in the app store">Updated 2026-09-07</span> <span>Rebble App Store</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Google Maps walking and cycling directions on your wrist, with a map. Start directions in Google Maps on your Android phone and Maps Navigation opens on the watch: Google&#x27;s own turn arrow, the…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/aa5f8012c3a3454fa829496a" data-search-exclude><img src="../images/apps/aa5f8012c3a3454fa829496a.png" alt="Mapy.com navigation" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-aa5f8012c3a3454fa829496a"><a href="https://apps.repebble.com/aa5f8012c3a3454fa829496a">Mapy.com navigation</a> <span class="app-version" title="Latest version" data-search-exclude>v0.1.1</span></h2>
+<a class="app-source" href="https://github.com/gromanjakub/mapy-pebble" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/jakub-groman.html" title="More from this developer">Jakub Groman</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time</div>
+<p class="app-desc">Mapy.com navigation puts turn-by-turn directions from the Mapy.com app on your Pebble. NEW TO MAPY.COM? Mapy.com is a free maps and navigation app, popular with hikers and cyclists for its…</p>
 </div>
 </div>
 <div class="app-card">
@@ -707,12 +718,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/a6afc81d58194fa6969f0c34" data-search-exclude><img src="../images/apps/a6afc81d58194fa6969f0c34.gif" alt="MirrorMsg" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-a6afc81d58194fa6969f0c34"><a href="https://apps.repebble.com/a6afc81d58194fa6969f0c34">MirrorMsg</a> <span class="app-version" title="Latest version" data-search-exclude>v0.96</span></h2>
+<h2 class="app-name" id="app-a6afc81d58194fa6969f0c34"><a href="https://apps.repebble.com/a6afc81d58194fa6969f0c34">MirrorMsg</a> <span class="app-version" title="Latest version" data-search-exclude>v0.98</span></h2>
 <a class="app-source" href="https://github.com/killdano/mirrormsg" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/dan-o.html" title="More from this developer">dAN-o</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-07-07</span> <span title="Latest release in the app store">Updated 2026-12-05</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">AGPL-3.0</span> <span title="First published in the app store">Released 2026-07-07</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Time</div>
-<p class="app-desc">MirrorMsg is the most advanced messaging client for Pebble. Log in to your accounts and see all your live conversations in chat threads that scroll through the entire chat, with rich modern…</p>
+<p class="app-desc">Read the whole conversation behind a notification. Start a new chat, react to the exact message that made you laugh, watch a clip or call someone back from your Pebble. YOUR CHATS IN ONE PLACE…</p>
 </div>
 </div>
 <div class="app-card">

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · **T** · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*180 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*183 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -498,10 +498,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6cf8f7bacdc041dbae6deda9" data-search-exclude><img src="../images/apps/6cf8f7bacdc041dbae6deda9.png" alt="Tesla Remote" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6cf8f7bacdc041dbae6deda9"><a href="https://apps.repebble.com/6cf8f7bacdc041dbae6deda9">Tesla Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.1</span></h2>
+<h2 class="app-name" id="app-6cf8f7bacdc041dbae6deda9"><a href="https://apps.repebble.com/6cf8f7bacdc041dbae6deda9">Tesla Remote</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.2</span></h2>
 <a class="app-source" href="https://github.com/TomBolger/tesla-remote" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/tombolger.html" title="More from this developer">TomBolger</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-11</span> <span title="Latest release in the app store">Updated 2026-11-12</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-11-11</span> <span title="Latest release in the app store">Updated 2026-12-15</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Lock and unlock, open the frunk and trunk, set the climate and seat heat, and check charging, all from your wrist. - Battery, range, inside temperature, and distance and direction to your car …</p>
 </div>
@@ -938,10 +938,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/55b6cd955e0716cd6b0000a1" data-search-exclude><img src="../images/apps/55b6cd955e0716cd6b0000a1.gif" alt="Timer" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-55b6cd955e0716cd6b0000a1"><a href="https://apps.repebble.com/55b6cd955e0716cd6b0000a1">Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.7</span></h2>
+<h2 class="app-name" id="app-55b6cd955e0716cd6b0000a1"><a href="https://apps.repebble.com/55b6cd955e0716cd6b0000a1">Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.9</span></h2>
 <a class="app-source" href="https://github.com/coredevices/pebble-apps/tree/main/timer" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/pebble.html" title="More from this developer">Pebble</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-07-28</span> <span title="Latest release in the app store">Updated 2026-10-02</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-07-28</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Pebble&#x27;s first official timer! Set up to eight different timers and watch them run down. Timers longer than fifteen minutes also push a pin to your timeline.</p>
 </div>
@@ -971,10 +971,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/2f8f8cfd4e7e442fb724dac7" data-search-exclude><img src="../images/apps/2f8f8cfd4e7e442fb724dac7.png" alt="Timer" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-2f8f8cfd4e7e442fb724dac7"><a href="https://apps.repebble.com/2f8f8cfd4e7e442fb724dac7">Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.4</span></h2>
+<h2 class="app-name" id="app-2f8f8cfd4e7e442fb724dac7"><a href="https://apps.repebble.com/2f8f8cfd4e7e442fb724dac7">Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.5</span></h2>
 <a class="app-source" href="https://github.com/xefensor/pebble-app-timer" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/xefensor.html" title="More from this developer">xefensor</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-13</span> <span title="Latest release in the app store">Updated 2026-12-10</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-11-13</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Reusable countdowns, right on your Pebble. Save up to eight timers and control them with the watch buttons. Choose hours, minutes and seconds, start a countdown, then keep its duration ready for…</p>
 </div>
@@ -1180,10 +1180,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/567d260de84f4a4298c6a368" data-search-exclude><img src="../images/apps/567d260de84f4a4298c6a368.png" alt="Tiny Agent" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-567d260de84f4a4298c6a368"><a href="https://apps.repebble.com/567d260de84f4a4298c6a368">Tiny Agent</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.1</span></h2>
+<h2 class="app-name" id="app-567d260de84f4a4298c6a368"><a href="https://apps.repebble.com/567d260de84f4a4298c6a368">Tiny Agent</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.2</span></h2>
 <a class="app-source" href="https://github.com/jmsunseri/tiny-agent" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/industrial-bytes.html" title="More from this developer">Industrial Bytes</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">Apache-2.0</span> <span title="First published in the app store">Released 2026-11-28</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
 <p class="app-desc">Features - Conversation is the whole UI: no home screen, no menus. - Right-hand accent bar with a microphone. Select starts dictation, up/down scrolls, back exits. - Messaging: send texts/chats…</p>
 </div>
@@ -1398,6 +1398,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/193e37188d9341e7b19720a3" data-search-exclude><img src="../images/apps/193e37188d9341e7b19720a3.gif" alt="Toolbox Carousel (FlipUtils)" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-193e37188d9341e7b19720a3"><a href="https://apps.repebble.com/193e37188d9341e7b19720a3">Toolbox Carousel (FlipUtils)</a> <span class="app-version" title="Latest version" data-search-exclude>v2.2.0</span></h2>
+<a class="app-source" href="https://github.com/flipsticks/pebble-toolbox-carousel" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/flips-13371f.html" title="More from this developer">flips</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-11-29</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">I missed the &quot;Tiles&quot; feature after moving from a Pixel watch, so this widget carousel keeps all your important tools quickly accessible. Just start scrolling from the main watchface and either…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/54f53b23a8d073ffd7000004" data-search-exclude><img src="../images/apps/54f53b23a8d073ffd7000004.png" alt="Toothbrush Buddy" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-54f53b23a8d073ffd7000004"><a href="https://apps.repebble.com/54f53b23a8d073ffd7000004">Toothbrush Buddy</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0</span></h2>
@@ -1453,17 +1464,6 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/692194cf23bdbb000998b007" data-search-exclude><img src="../images/apps/692194cf23bdbb000998b007.png" alt="TOPTer" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-692194cf23bdbb000998b007"><a href="https://apps.repebble.com/692194cf23bdbb000998b007">TOPTer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3</span></h2>
-<a class="app-source" href="https://github.com/ClusterM/pebble-totper" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">by <a href="../developers/alexey-cluster.html" title="More from this developer">Alexey Cluster</a> · <a href="https://forum.rebble.io/t/789" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2025-11-22</span> <span title="Latest release in the app store">Updated 2026-03-23</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">A powerful, standalone Time-based One-Time Password (TOTP) authenticator for Pebble smartwatches that doesn&#x27;t require a companion app on your phone. Features: - No Companion App Required: TOTPer…</p>
-</div>
-</div>
-<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/52cf043c988ec1b9bb00007f" data-search-exclude><img src="../images/apps/52cf043c988ec1b9bb00007f.png" alt="Torch/Flash Light" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-52cf043c988ec1b9bb00007f"><a href="https://apps.repebble.com/52cf043c988ec1b9bb00007f">Torch/Flash Light</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3</span></h2>
@@ -1505,6 +1505,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-06-22</span> <span title="Latest release in the app store">Updated 2014-06-22</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Control your torrent client from your wrist !</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/692194cf23bdbb000998b007" data-search-exclude><img src="../images/apps/692194cf23bdbb000998b007.png" alt="TOTPer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-692194cf23bdbb000998b007"><a href="https://apps.repebble.com/692194cf23bdbb000998b007">TOTPer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3</span></h2>
+<a class="app-source" href="https://github.com/ClusterM/pebble-totper" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/alexey-cluster.html" title="More from this developer">Alexey Cluster</a> · <a href="https://forum.rebble.io/t/789" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2025-11-22</span> <span title="Latest release in the app store">Updated 2026-03-23</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A powerful, standalone Time-based One-Time Password (TOTP) authenticator for Pebble smartwatches that doesn&#x27;t require a companion app on your phone. Features: - No Companion App Required: TOTPer…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1631,10 +1642,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/bd1149292c64436c938840dc" data-search-exclude><img src="../images/apps/bd1149292c64436c938840dc.png" alt="Train 2 Time" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-bd1149292c64436c938840dc"><a href="https://apps.repebble.com/bd1149292c64436c938840dc">Train 2 Time</a> <span class="app-version" title="Latest version" data-search-exclude>v2.20.0</span></h2>
+<h2 class="app-name" id="app-bd1149292c64436c938840dc"><a href="https://apps.repebble.com/bd1149292c64436c938840dc">Train 2 Time</a> <span class="app-version" title="Latest version" data-search-exclude>v2.21.0</span></h2>
 <a class="app-source" href="https://github.com/tc5206/pebble_Train2Time" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/tc5206.html" title="More from this developer">tc5206</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-03-18</span> <span title="Latest release in the app store">Updated 2026-08-19</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-03-18</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Inspired by &quot;TrainTime&quot; by otoone_dev: https://apps.rebble.io/en_US/application/5904a0c90dfc329df8000706 I created this app to improve its usability for my own needs. It is a simple app that…</p>
 </div>
@@ -1725,6 +1736,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-05-30</span> <span title="Latest release in the app store">Updated 2026-09-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">You&#x27;re three blocks from the platform. Do you run? MTA Arrivals answers the only question that matters to the new yorker on the go: how long until the next train. Pin your stations (Home, Work…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/ca85830e13af4bb48574405a" data-search-exclude><img src="../images/apps/ca85830e13af4bb48574405a.png" alt="Transit Ring" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-ca85830e13af4bb48574405a"><a href="https://apps.repebble.com/ca85830e13af4bb48574405a">Transit Ring</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<a class="app-source" href="https://github.com/imdaddymc/pebble-pilot-chrono" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/imdad-junejo.html" title="More from this developer">Imdad Junejo</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-17</span> <span title="Latest release in the app store">Updated 2026-12-19</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Live Toronto transit on your wrist, made for the round screen of the Pebble Round 2. - Opens on the stop nearest you, with the next departure counting down in big numbers. Every departure in the…</p>
 </div>
 </div>
 <div class="app-card">
@@ -1890,6 +1912,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2013-12-04</span> <span title="Latest release in the app store">Updated 2026-11-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">See the line status of the London Underground from your wrist! Unofficial app using the TfL Unified API.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/1c4678500aac4c4292acf997" data-search-exclude><img src="../images/apps/1c4678500aac4c4292acf997.png" alt="Turn Timer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-1c4678500aac4c4292acf997"><a href="https://apps.repebble.com/1c4678500aac4c4292acf997">Turn Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.2</span></h2>
+<a class="app-source" href="https://github.com/Sitwon/pebble-turn-timer" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/sitwon.html" title="More from this developer">Sitwon</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-17</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Minimalist chess-clock for Pebble that counts up. Two players alternate turns and each accumulates their own total time — no time limit, no clutter. The active clock is highlighted; one button…</p>
 </div>
 </div>
 <div class="app-card">

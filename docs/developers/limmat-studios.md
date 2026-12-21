@@ -13,7 +13,7 @@ hide:
 
 # Limmat Studios
 
-*1 watchface and 1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface and 1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/limmat-studios_084d805d53dfc43bb0b4e5c6) · [GitHub (Limmat-Studios)](https://github.com/Limmat-Studios)
 

@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · **C** · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*228 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*230 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -276,6 +276,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/b344feeafe1b4f578b918229" data-search-exclude><img src="../images/apps/b344feeafe1b4f578b918229.png" alt="Carbon Weather" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-b344feeafe1b4f578b918229"><a href="https://apps.repebble.com/b344feeafe1b4f578b918229">Carbon Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/anna-filou/pebble-carbon-weather" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/pet-projects.html" title="More from this developer">PET Projects</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-15</span> <span title="Latest release in the app store">Updated 2026-12-15</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">Carbon Weather puts a plain-language forecast above a large clock and a meteogram of the next 12 to 48 hours below it. The weather line says what matters most right now, in order: rain now (&quot;Rain…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/5563583a32fe79e321000090" data-search-exclude><img src="../images/apps/5563583a32fe79e321000090.png" alt="Cardiff Giant Simulator (inspired by AMC&#x27;s Halt and Catch Fire AKA HCF)" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-5563583a32fe79e321000090"><a href="https://apps.repebble.com/5563583a32fe79e321000090">Cardiff Giant Simulator (inspired by AMC&#x27;s Halt and Catch Fire AKA HCF)</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8</span></h2>
@@ -421,10 +432,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/58fcfcc22c37487f815520db" data-search-exclude><img src="../images/apps/58fcfcc22c37487f815520db.png" alt="CasioCGM" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-58fcfcc22c37487f815520db"><a href="https://apps.repebble.com/58fcfcc22c37487f815520db">CasioCGM</a> <span class="app-version" title="Latest version" data-search-exclude>v2.5.1</span></h2>
+<h2 class="app-name" id="app-58fcfcc22c37487f815520db"><a href="https://apps.repebble.com/58fcfcc22c37487f815520db">CasioCGM</a> <span class="app-version" title="Latest version" data-search-exclude>v2.7.0</span></h2>
 <a class="app-source" href="https://github.com/sgitaize/casiocgm" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/sgitaize.html" title="More from this developer">sgitaize</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-26</span> <span title="Latest release in the app store">Updated 2026-10-20</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-26</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Casio-style LCD watchface for Pebble Time 2 with live Nightscout CGM (blood glucose). As a diabetic you want a cool watchface too – that&#x27;s why CasioCGM exists. - Glucose value with trend arrow in…</p>
 </div>
@@ -683,12 +694,12 @@ hide:
 </div>
 </div>
 <div class="app-card">
-<a class="app-shot" href="https://apps.repebble.com/29549dd8ba2c481ebc1cb760" data-search-exclude><img src="../images/apps/29549dd8ba2c481ebc1cb760.png" alt="Cifra" loading="lazy"></a>
+<a class="app-shot" href="https://apps.repebble.com/29549dd8ba2c481ebc1cb760" data-search-exclude><img src="../images/apps/29549dd8ba2c481ebc1cb760.gif" alt="Cifra" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-29549dd8ba2c481ebc1cb760"><a href="https://apps.repebble.com/29549dd8ba2c481ebc1cb760">Cifra</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
+<h2 class="app-name" id="app-29549dd8ba2c481ebc1cb760"><a href="https://apps.repebble.com/29549dd8ba2c481ebc1cb760">Cifra</a> <span class="app-version" title="Latest version" data-search-exclude>v1.3.0</span></h2>
 <a class="app-source" href="https://github.com/Rucolastico/pebble-cifra" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/rucolastico.html" title="More from this developer">Rucolastico</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
 <p class="app-desc">Inspired by Bold Hour, a watchface for the original Pebbles that I loved, but that sadly never got updated for the new models. So we made this tribute. Inspirada en Bold Hour, una carátula para…</p>
 </div>
@@ -2225,10 +2236,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/ffdc822b40d24c16b4247eb4" data-search-exclude><img src="../images/apps/ffdc822b40d24c16b4247eb4.png" alt="Crisp Weather" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-ffdc822b40d24c16b4247eb4"><a href="https://apps.repebble.com/ffdc822b40d24c16b4247eb4">Crisp Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.2</span></h2>
+<h2 class="app-name" id="app-ffdc822b40d24c16b4247eb4"><a href="https://apps.repebble.com/ffdc822b40d24c16b4247eb4">Crisp Weather</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.3</span></h2>
 <a class="app-source" href="https://github.com/nick1udwig/crisp-weather" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/nick1udwig.html" title="More from this developer">nick1udwig</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-11</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-09-11</span> <span title="Latest release in the app store">Updated 2026-12-18</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Built starting from the excellent Crisp watchface - Hour ticks are temperature or weather type, if there&#x27;s a change (e.g. sunny -&gt; cloudy displays a cloud) - The end of the hour hand displays the…</p>
 </div>
@@ -2473,6 +2484,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-2.0</span> <span title="First published in the app store">Released 2015-06-22</span> <span title="Latest release in the app store">Updated 2017-04-28</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">The perfect watch for the dystopian future! Flickering neon, worn text, and visual glitches to change hour and minute! This supports 12 hour time (am/pm) and 24 hour time! and more colors coming…</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/079ad5bf5d484200a53f8e4e" data-search-exclude><img src="../images/apps/079ad5bf5d484200a53f8e4e.png" alt="Cyberpunk Zodiac" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-079ad5bf5d484200a53f8e4e"><a href="https://apps.repebble.com/079ad5bf5d484200a53f8e4e">Cyberpunk Zodiac</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.1</span></h2>
+<a class="app-source" href="https://github.com/pikaring/cyberpunk-zodiac-watch" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/pikaring.html" title="More from this developer">pikaring</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-21</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">Cyberpunk Zodiac v1.0.0 A cyberpunk-style zodiac watchface for Pebble Round 2 (gabbro). The 12 zodiac signs (子 to 亥) are drawn in brush script around the dial. The current two-hour sign is shown…</p>
 </div>
 </div>
 <div class="app-card">

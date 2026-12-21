@@ -8,7 +8,7 @@ hide:
 
 [← All Pebble Watchfaces](../watchfaces.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · **L** · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*89 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*92 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
@@ -111,6 +111,17 @@ hide:
 </div>
 </div>
 <div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/dfbc05f2b2034286945d1d53" data-search-exclude><img src="../images/apps/dfbc05f2b2034286945d1d53.png" alt="Last Light" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-dfbc05f2b2034286945d1d53"><a href="https://apps.repebble.com/dfbc05f2b2034286945d1d53">Last Light</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.4</span></h2>
+<a class="app-source" href="https://github.com/882352340891237/last-light" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/987643987659853.html" title="More from this developer">987643987659853</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">GPL-3.0</span> <span title="First published in the app store">Released 2026-12-21</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
+<p class="app-desc">A live world map with tides for your wrist. Last Light shows day, night and graded twilight sweeping across the globe, with snow by season, mountain relief, the sun, and the moon in its real…</p>
+</div>
+</div>
+<div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/1f224e24fc2a4938a84d7f70" data-search-exclude><img src="../images/apps/1f224e24fc2a4938a84d7f70.jpg" alt="Last Time" loading="lazy"></a>
 <div class="app-info">
 <h2 class="app-name" id="app-1f224e24fc2a4938a84d7f70"><a href="https://apps.repebble.com/1f224e24fc2a4938a84d7f70">Last Time</a> <span class="app-version" title="Latest version" data-search-exclude>v1.8.0</span></h2>
@@ -157,12 +168,12 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/69139dc57a004424b6109c20" data-search-exclude><img src="../images/apps/69139dc57a004424b6109c20.gif" alt="LCARS Stardate" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-69139dc57a004424b6109c20"><a href="https://apps.repebble.com/69139dc57a004424b6109c20">LCARS Stardate</a> <span class="app-version" title="Latest version" data-search-exclude>v2.0.0</span></h2>
+<h2 class="app-name" id="app-69139dc57a004424b6109c20"><a href="https://apps.repebble.com/69139dc57a004424b6109c20">LCARS Stardate</a> <span class="app-version" title="Latest version" data-search-exclude>v2.1.1</span></h2>
 <a class="app-source" href="https://github.com/AKlitbo/pebble-watchface-lcars" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/null-syntax.html" title="More from this developer">Null Syntax</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-06-15</span> <span title="Latest release in the app store">Updated 2026-12-11</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2</div>
-<p class="app-desc">LCARS Stardate is a Star Trek inspired LCARS digital watchface for the Pebble Time 2, with a live stardate under the clock. Pick from twelve layouts, nine with a mirrored version, and fill up to…</p>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">Other</span> <span title="First published in the app store">Released 2026-06-15</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2</div>
+<p class="app-desc">LCARS Stardate is a Star Trek-inspired LCARS watchface for the Pebble Time 2 and Pebble Round 2, with a live stardate right beside the clock. Choose from twelve layouts (nine with mirrored…</p>
 </div>
 </div>
 <div class="app-card">
@@ -471,6 +482,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2016-01-21</span> <span title="Latest release in the app store">Updated 2016-01-30</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Time</div>
 <p class="app-desc">Lights - shows time and battery status and each seconds turns on a lightbulb.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/5af3df6c45d944b78b409965" data-search-exclude><img src="../images/apps/5af3df6c45d944b78b409965.png" alt="Ligne de fuite by Norulab" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-5af3df6c45d944b78b409965"><a href="https://apps.repebble.com/5af3df6c45d944b78b409965">Ligne de fuite by Norulab</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/Norulab/pebble-collection" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/norulab.html" title="More from this developer">Norulab</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence" title="Licence">MIT</span> <span title="First published in the app store">Released 2026-12-20</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">A pixel coupe drives toward the setting sun. Its rear lights pulse below the digital time. Tap your watch to replay the short animation. Runs offline with no phone connection or settings required…</p>
 </div>
 </div>
 <div class="app-card">
@@ -806,10 +828,10 @@ hide:
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/6b09cb08d0da3200097e7cae" data-search-exclude><img src="../images/apps/6b09cb08d0da3200097e7cae.gif" alt="Loupe - a zoomed in watchface" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-6b09cb08d0da3200097e7cae"><a href="https://apps.repebble.com/6b09cb08d0da3200097e7cae">Loupe - a zoomed in watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.1.0</span></h2>
+<h2 class="app-name" id="app-6b09cb08d0da3200097e7cae"><a href="https://apps.repebble.com/6b09cb08d0da3200097e7cae">Loupe - a zoomed in watchface</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.0</span></h2>
 <a class="app-source" href="https://github.com/astosia" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/astosia.html" title="More from this developer">astosia</a> · <a href="https://forum.rebble.io/t/1558" title="Discuss this app on the Rebble forum" data-search-exclude>Forum thread</a></div>
-<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-27</span> <span title="Latest release in the app store">Updated 2026-11-30</span></div>
+<div class="app-tags" data-search-exclude><span title="First published in the app store">Released 2026-11-27</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Loupe shows a zoomed in close-up of a single-handed dial. Inspired by Hop Picker&#x27;s zoom watch. The hand moves across a magnified section of the dial. Complications show alongside the hand, turning…</p>
 </div>
@@ -944,6 +966,17 @@ hide:
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2014-08-26</span> <span title="Latest release in the app store">Updated 2014-08-26</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
 <p class="app-desc">Luna is a fledgeling opensource Watchface that shows you the current phase of the moon, using almost the entire screen to display the moon. The time and date are also shown below.</p>
+</div>
+</div>
+<div class="app-card">
+<a class="app-shot" href="https://apps.repebble.com/1ac9a847a0344a8084c1e819" data-search-exclude><img src="../images/apps/1ac9a847a0344a8084c1e819.png" alt="Lunar Chrono" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-1ac9a847a0344a8084c1e819"><a href="https://apps.repebble.com/1ac9a847a0344a8084c1e819">Lunar Chrono</a> <span class="app-version" title="Latest version" data-search-exclude>v1.0.0</span></h2>
+<a class="app-source" href="https://github.com/imdaddymc/pebble-pilot-chrono" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">by <a href="../developers/imdad-junejo.html" title="More from this developer">Imdad Junejo</a></div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-17</span> <span title="Latest release in the app store">Updated 2026-12-17</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2</div>
+<p class="app-desc">A classic 1960s-style chronograph for the Pebble Round 2. Matte black dial, black bezel with a white tachymeter scale, white baton markers and hands, and three subdials at 3, 6 and 9. Subdials you…</p>
 </div>
 </div>
 <div class="app-card">

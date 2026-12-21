@@ -13,7 +13,7 @@ hide:
 
 # Justin Sunseri
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/60b941541342ae00a7b63a91/1) · [GitHub (jmsunseri)](https://github.com/jmsunseri)
 

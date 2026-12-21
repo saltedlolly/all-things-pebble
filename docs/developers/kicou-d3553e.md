@@ -13,7 +13,7 @@ hide:
 
 # Kicou
 
-*1 watchface · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 watchface · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/kicou_b5c50c2e25385f0ffa3d6c2a) · [GitHub (rohitchannazhi)](https://github.com/rohitchannazhi)
 

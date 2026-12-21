@@ -13,7 +13,7 @@ hide:
 
 # Pebble
 
-*20 watchfaces and 9 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*20 watchfaces and 9 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pebble_52d8a44faef8d590d3000029) · [GitHub (coredevices)](https://github.com/coredevices) · [GitHub (pebble)](https://github.com/pebble) · [GitHub (pebble-hacks)](https://github.com/pebble-hacks) · [GitHub (pebble-examples)](https://github.com/pebble-examples) · [Website (getpebble.com)](https://getpebble.com)
 
@@ -26,6 +26,39 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pebble_52d8a44faef8
 </div>
 
 <div class="app-grid dev-apps" data-search-exclude>
+<div class="app-card" data-type="watchapp" data-title="find my phone" data-released="2026-10-26" data-updated="2026-12-21">
+<a class="app-shot" href="https://apps.repebble.com/4770d12a965e489eb6116b7b" data-search-exclude><img src="../images/apps/4770d12a965e489eb6116b7b.png" alt="Find My Phone" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-4770d12a965e489eb6116b7b"><a href="https://apps.repebble.com/4770d12a965e489eb6116b7b">Find My Phone</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.2</span></h2>
+<a class="app-source" href="https://github.com/coredevices/pebble-apps/tree/main/find-my-phone" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-12-21</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Lost your phone? Pick Find My Phone in your watch&#x27;s launcher and hit select to start ringing your phone</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="timer" data-released="2015-07-28" data-updated="2026-12-20">
+<a class="app-shot" href="https://apps.repebble.com/55b6cd955e0716cd6b0000a1" data-search-exclude><img src="../images/apps/55b6cd955e0716cd6b0000a1.gif" alt="Timer" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-55b6cd955e0716cd6b0000a1"><a href="https://apps.repebble.com/55b6cd955e0716cd6b0000a1">Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.9</span></h2>
+<a class="app-source" href="https://github.com/coredevices/pebble-apps/tree/main/timer" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-07-28</span> <span title="Latest release in the app store">Updated 2026-12-20</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
+<p class="app-desc">Pebble&#x27;s first official timer! Set up to eight different timers and watch them run down. Timers longer than fifteen minutes also push a pin to your timeline.</p>
+</div>
+</div>
+<div class="app-card" data-type="watchapp" data-title="google home" data-released="2026-10-15" data-updated="2026-12-16">
+<a class="app-shot" href="https://apps.repebble.com/d2a60c2764ca44d380042dcc" data-search-exclude><img src="../images/apps/d2a60c2764ca44d380042dcc.png" alt="Google Home" loading="lazy"></a>
+<div class="app-info">
+<h2 class="app-name" id="app-d2a60c2764ca44d380042dcc"><a href="https://apps.repebble.com/d2a60c2764ca44d380042dcc">Google Home</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.7</span></h2>
+<a class="app-source" href="https://github.com/coredevices/pebble-apps/tree/main/googlehome" title="Source code" data-search-exclude>View source</a>
+<div class="app-dev">App</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-15</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
+<p class="app-desc">Control your Google Home devices from your Pebble watch or Index ring. Turn lights on and off, set brightness and colour temperature, lock and unlock locks, set the thermostat, change speaker…</p>
+</div>
+</div>
 <div class="app-card" data-type="watchapp" data-title="nyc subway" data-released="2026-12-08" data-updated="2026-12-08">
 <a class="app-shot" href="https://apps.repebble.com/9dedd13f35204dd29463ac95" data-search-exclude><img src="../images/apps/9dedd13f35204dd29463ac95.png" alt="NYC Subway" loading="lazy"></a>
 <div class="app-info">
@@ -35,17 +68,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pebble_52d8a44faef8
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-08</span> <span title="Latest release in the app store">Updated 2026-12-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time</div>
 <p class="app-desc">Live departures from the subway stations near you, on the watch and as a plugin source.</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="google home" data-released="2026-10-15" data-updated="2026-12-03">
-<a class="app-shot" href="https://apps.repebble.com/d2a60c2764ca44d380042dcc" data-search-exclude><img src="../images/apps/d2a60c2764ca44d380042dcc.png" alt="Google Home" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-d2a60c2764ca44d380042dcc"><a href="https://apps.repebble.com/d2a60c2764ca44d380042dcc">Google Home</a> <span class="app-version" title="Latest version" data-search-exclude>v0.2.6</span></h2>
-<a class="app-source" href="https://github.com/coredevices/pebble-apps/tree/main/googlehome" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-15</span> <span title="Latest release in the app store">Updated 2026-12-03</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo</div>
-<p class="app-desc">Control your Google Home devices from your Pebble watch or Index ring. Turn lights on and off, set brightness and colour temperature, lock and unlock locks, set the thermostat, change speaker…</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="what&#x27;s playing" data-released="2026-11-05" data-updated="2026-11-08">
@@ -68,17 +90,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pebble_52d8a44faef8
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-27</span> <span title="Latest release in the app store">Updated 2026-11-08</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A demo watchface built on the Pebble plugin API: time, current temperature with the day&#x27;s high and low, a condition picture, UV index, chance of rain and your location, all read from the phone&#x27;s…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="find my phone" data-released="2026-10-26" data-updated="2026-11-08">
-<a class="app-shot" href="https://apps.repebble.com/4770d12a965e489eb6116b7b" data-search-exclude><img src="../images/apps/4770d12a965e489eb6116b7b.png" alt="Find My Phone" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-4770d12a965e489eb6116b7b"><a href="https://apps.repebble.com/4770d12a965e489eb6116b7b">Find My Phone</a> <span class="app-version" title="Latest version" data-search-exclude>v1.5.1</span></h2>
-<a class="app-source" href="https://github.com/coredevices/pebble-apps/tree/main/find-my-phone" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-26</span> <span title="Latest release in the app store">Updated 2026-11-08</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Lost your phone? Pick Find My Phone in your watch&#x27;s launcher and hit select to start ringing your phone</p>
 </div>
 </div>
 <div class="app-card" data-type="watchface" data-title="complication face (plugin demo)" data-released="2026-10-27" data-updated="2026-11-05">
@@ -112,17 +123,6 @@ Links: [Pebble App Store](https://apps.repebble.com/apps/dev/pebble_52d8a44faef8
 <div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-10-05</span> <span title="Latest release in the app store">Updated 2026-10-27</span></div>
 <div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">Dashboard demo app: show data from any plugin in 2 pages of 4 slots each. Configure which sources to use in the app&#x27;s settings page. Tapping also allows taking actions (e.g. turning on lights…</p>
-</div>
-</div>
-<div class="app-card" data-type="watchapp" data-title="timer" data-released="2015-07-28" data-updated="2026-10-02">
-<a class="app-shot" href="https://apps.repebble.com/55b6cd955e0716cd6b0000a1" data-search-exclude><img src="../images/apps/55b6cd955e0716cd6b0000a1.gif" alt="Timer" loading="lazy"></a>
-<div class="app-info">
-<h2 class="app-name" id="app-55b6cd955e0716cd6b0000a1"><a href="https://apps.repebble.com/55b6cd955e0716cd6b0000a1">Timer</a> <span class="app-version" title="Latest version" data-search-exclude>v1.2.7</span></h2>
-<a class="app-source" href="https://github.com/coredevices/pebble-apps/tree/main/timer" title="Source code" data-search-exclude>View source</a>
-<div class="app-dev">App</div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2015-07-28</span> <span title="Latest release in the app store">Updated 2026-10-02</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
-<p class="app-desc">Pebble&#x27;s first official timer! Set up to eight different timers and watch them run down. Timers longer than fifteen minutes also push a pin to your timeline.</p>
 </div>
 </div>
 <div class="app-card" data-type="watchapp" data-title="compass" data-released="2014-09-09" data-updated="2026-07-27">

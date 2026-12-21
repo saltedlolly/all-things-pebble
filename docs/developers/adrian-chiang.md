@@ -13,7 +13,7 @@ hide:
 
 # Adrian Chiang
 
-*3 watchfaces · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*3 watchfaces · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/adrian-chiang_b944d7d3482009db609f13f3) · [GitHub (ajack2001my)](https://github.com/ajack2001my) · [Website (facebook.com)](https://www.facebook.com/groups/pebble-junkies)
 

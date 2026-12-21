@@ -13,7 +13,7 @@ hide:
 
 # Andrew Brough
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/andrew-brough_321ec3a67985682b461463d9) · [GitHub (AndrewBrough)](https://github.com/AndrewBrough)
 

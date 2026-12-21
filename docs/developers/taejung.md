@@ -13,7 +13,7 @@ hide:
 
 # taejung
 
-*4 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*4 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Rebble App Store](https://apps.rebble.io/en_US/developer/6b17f6819337b30009f901f4/1) · [GitHub (notaejung-dev)](https://github.com/notaejung-dev)
 

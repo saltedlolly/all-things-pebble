@@ -8,17 +8,17 @@ hide:
 
 [← All Pebble Apps](../watchapps.md) · [A](a.md) · [B](b.md) · [C](c.md) · [D](d.md) · **E** · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P](p.md) · [Q](q.md) · [R](r.md) · [S](s.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [0–9 & other](other.md)
 
-*35 apps · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*35 apps · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 <div class="app-grid">
 <div class="app-card">
 <a class="app-shot" href="https://apps.repebble.com/268ce9c17f954be1bdb8f6ea" data-search-exclude><img src="../images/apps/268ce9c17f954be1bdb8f6ea.png" alt="Earth" loading="lazy"></a>
 <div class="app-info">
-<h2 class="app-name" id="app-268ce9c17f954be1bdb8f6ea"><a href="https://apps.repebble.com/268ce9c17f954be1bdb8f6ea">Earth</a> <span class="app-version" title="Latest version" data-search-exclude>v0.4.0</span></h2>
+<h2 class="app-name" id="app-268ce9c17f954be1bdb8f6ea"><a href="https://apps.repebble.com/268ce9c17f954be1bdb8f6ea">Earth</a> <span class="app-version" title="Latest version" data-search-exclude>v0.5.0</span></h2>
 <a class="app-source" href="https://github.com/supchris86/earth" title="Source code" data-search-exclude>View source</a>
 <div class="app-dev">by <a href="../developers/chris-williams.html" title="More from this developer">Chris Williams</a></div>
-<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-09</span></div>
-<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Time 2, Pebble 2 Duo, Pebble 2, Time, Classic</div>
+<div class="app-tags" data-search-exclude><span class="app-licence app-licence--none" title="Licence">No licence</span> <span title="First published in the app store">Released 2026-12-07</span> <span title="Latest release in the app store">Updated 2026-12-16</span></div>
+<div class="app-watches" title="Supported watches" data-search-exclude>Runs on: Round 2, Time 2, Pebble 2 Duo, Pebble 2, Time Round, Time, Classic</div>
 <p class="app-desc">A sleep, recovery and strain dashboard powered by FitBit Air Overview: the first card, with Sleep, Readiness and Strain as rings, a one-line read on the day, and tiles for heart rate and steps…</p>
 </div>
 </div>

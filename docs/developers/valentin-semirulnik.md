@@ -13,7 +13,7 @@ hide:
 
 # Valentin Semirulnik
 
-*1 app · Last updated 2026-12-14 · [About these lists](../about-app-lists.md)*
+*1 app · Last updated 2026-12-21 · [About these lists](../about-app-lists.md)*
 
 Links: [Pebble App Store](https://apps.repebble.com/apps/dev/valentin-semirulnik_28cf44c68d7916555db010e6) · [GitHub (7rulnik)](https://github.com/7rulnik)
 
